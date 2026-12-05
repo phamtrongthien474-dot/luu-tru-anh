@@ -1,0 +1,125 @@
+{
+  "id": "laville",
+  "name": "Laville",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/laville/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c30059d2dc46ed31b72a4b02aa9e61f75eb136829228d1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Laville",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04a252fe1bade19ca0afc2ce206f5beb5eb1369ea820a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04a252fe1bade19ca0afc2ce206f5beb5eb1369eb3c031.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Laville Tay đua đường phố",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1c51e0d1f5a95c8630555f9335c6bf925eb136dec6bb01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1c51e0d1f5a95c8630555f9335c6bf925eb136ded56661.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Laville Tay súng diệt thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/70191d08f21401aa9b70bba357d7c81a5fbcba571f73c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/70191d08f21401aa9b70bba357d7c81a5fbcba57303291.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Laville Tay súng vô địch",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9f47b36aa9189e712e7e5d072e098445fbcc5c04c7871.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9f47b36aa9189e712e7e5d072e098445fbcc5c05c71d1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Laville Xạ Thần Tinh Vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1414627905f429e1d088d74ef5f8fd1e627e4e225262b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1414627905f429e1d088d74ef5f8fd1e627e4e22619bc1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Laville Kim quy thần vương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/42428642e9e39196f079dd48488340146597bb9675f6e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/42428642e9e39196f079dd48488340146597bb967d66c1-e1718876488495.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Laville Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9867cb91343ec6aab89872be2bffc12e6597bb9fe46741.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9867cb91343ec6aab89872be2bffc12e6597bb9fec3761-e1718876475974.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Laville Sắc màu Holi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fe55e2db7a3f5113007b75706f311ff36597bba8a64cc1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fe55e2db7a3f5113007b75706f311ff36597bba8adba41-e1718876467114.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Laville Chiến thần MOBA",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12d5b66ab2adeeb02017b6a990e5ced86597bbb2548681.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12d5b66ab2adeeb02017b6a990e5ced86597bbb25b8de1-e1718876459286.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Laville Vệ binh giáng sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9be3b9baf407f6d62bee6a258cb31b016597bbbc104b91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9be3b9baf407f6d62bee6a258cb31b016597bbbc17d411-e1718876451596.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Laville Thám tử học đường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53310.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53310s.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Laville S-Quang vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53312.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3053312head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Laville Thợ Săn Truy Ảnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53311.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3053311head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Laville Cơn Lốc Đường Biên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53313.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3053313head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Đạn liên châu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b76661f92471b3ed091c8124b5e4fa75eb1371715d2d1.png",
+      "description": "Mỗi đòn đánh thường trúng đích của Laville lên mục tiêu sẽ giúp bản thân tích lũy nội tại, tối đa tích lũy 3 tầng. Mỗi tầng nội tại giúp Laville tăng tốc đánh. Khi đạt đủ 3 tầng đòn đánh thường của hắn sẽ chuyển thành Đạn liên châu khiến mỗi đòn đánh bắn ra 3 phát đạn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đạn truy ảnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eeebbefa841f2c544b0eaf730b2501ba5eb1375cdbc991.png",
+      "description": "Laville cường hóa bản thân khiến mỗi đòn đánh gây sát thương vật lý. Nếu bản thân đang trong trạng thái Đạn liên châu, mỗi phát đạn đồng thời gây sát thương lên 2 kẻ địch khác trong phạm vi."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Khiên phản tốc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9e349ef6a32f686840b5e79de3dad52d5eb13791bab9d1.png",
+      "description": "Laville nhận 1 lá chắn đỡ chiêu và tăng tốc chạy cho bản thân. Đồng thời đòn đánh thường trong 3 giây kế sẽ khiến mục tiêu bị làm chậm, tối đa cộng dồn 3 lần."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Đạn thần quang",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/215bd4a1b6d3fb2d95d4eb49cac578485eb137d1a09a01.png",
+      "description": "Laville kết hợp đôi súng thần quang bắn ra phát đạn ánh sáng có thể bay xuyên bản đồ gây sát thương vật lý bùng nổ trong phạm vi lên tướng địch và khiến chúng bị choáng. Tướng địch trực tiếp trúng chiêu này sẽ bị choáng."
+    }
+  ]
+}

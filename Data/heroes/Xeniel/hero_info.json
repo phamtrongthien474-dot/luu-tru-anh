@@ -1,0 +1,113 @@
+{
+  "id": "xeniel",
+  "name": "Xeniel",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/xeniel/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a56369ce162e24700689527a54d89b755a179e8628f391.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Xeniel",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81f4a6d7c3f6bce399233e13f984bfe45a17a07e712b11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81f4a6d7c3f6bce399233e13f984bfe45a17a07e81e441.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Xeniel Thiên Sứ Hủy Diệt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9c5d076425687051a3eb523ebb1aefb05a17a09d383071.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9c5d076425687051a3eb523ebb1aefb05a17a09d469b31.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Xeniel Trung Vệ Thép",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d431291037597507ab37d2b20d5596215b1f9a4c3f9db1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d431291037597507ab37d2b20d5596215b1f9a4c4822b1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Xeniel Kim sí điểu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bd2414ce5bb59066b6815a233837857a5c2c715549ce31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bd2414ce5bb59066b6815a233837857a5c2c7155509491.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Xeniel Tổng lãnh tinh hệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1664dbc4dff5d89b02265d20e01717375d108525902c81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1664dbc4dff5d89b02265d20e01717375d1085259795a1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Xeniel Hóa thân Tengu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/90ba05ce90c55e947419deb27e641f9d6594dfcd525641.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/90ba05ce90c55e947419deb27e641f9d6594dfcd5cc1c1-e1718878516366.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Xeniel Thần thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e287c3438736123a27b65bbc7bc9c96d6594e0e5a547e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e287c3438736123a27b65bbc7bc9c96d6594e0e5ad1ef1-e1718878505843.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Xeniel Ma sứ tận thế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce90f8a37c55d87e1dbad3234e446ec86594e28037ce61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce90f8a37c55d87e1dbad3234e446ec86594e2803f56d1-e1718878496313.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Xeniel Shipper bánh mỳ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0a2ebb93c2657d4c30a1b0bca5ab4de6603980b7adb01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0a2ebb93c2657d4c30a1b0bca5ab4de6603980b822541-e1718878486474.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Xeniel Tay trống ngang tàng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/14910.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/14910s.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Xeniel Cấm vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14911.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3014911head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Xeniel Đại chiến đỉnh cao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/14912.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/3014912head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Sách Thánh Tích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46e8c4740009ca31ce2e7954bb9cd16b5a179f1d105061.png",
+      "description": "Nội tại: Mỗi đòn đánh thường thứ ba gây thêm sát thương dựa trên máu tối đa bản thân thành sát thương phép."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Thần Hộ Thể",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0d10686f7bc4c3560a0ddf5e9292d48d5a179f6e7ca8c1.png",
+      "description": "Xeniel tự phủ một lớp bản hộ lên bản thân, giúp chặn sát thương. Sau thoáng chốc, Xeniel có thể tự hủy khiên, gây sát thương phép lên những kẻ địch lân cận và làm chậm nạn nhân trúng chiêu. Nếu lớp bảo hộ bị phá sẽ không thể gây sát thương."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Chùy Thần Lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d70060e371bfafc5cbe782809c5f0e415a17a02bebd9c1.png",
+      "description": "Xeniel nhảy đến một vùng chỉ định gây sát thương phép và hất tung những kẻ địch trúng chiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Sứ Mệnh Cứu Thể",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d430e7572c6a3d6f5aba143ce46f42b5a17a06fbde3c1.png",
+      "description": "Xeniel chọn một tướng đồng minh để tặng lá chắn. Sau khi tặng lá chắn, Xeniel sẽ niệm chú rồi phòng lên trời bay đến mục tiêu sau một thời gian ngắn. Khi Xeniel giáng trần, hắn gây sát thương phép và giúp đồng mình được chọn hồi một phần máu tối đa. Nếu lá chắn mà Xeniel tặng cho đồng minh bị phá vỡ hoặc hết thời gian, bản thân lá chắn sẽ gây sát thương phép lên kẻ địch trong phạm vi."
+    }
+  ]
+}

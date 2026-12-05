@@ -1,0 +1,113 @@
+{
+  "id": "maloch",
+  "name": "Maloch",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/maloch/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/752c4c954aa4a8f05a1b0be72aa5dc895c0def4d435aa1.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Maloch",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/55b9bf4fb03f6003cfd70c03f75075b25c0def90947e01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/55b9bf4fb03f6003cfd70c03f75075b25c0def909b2161.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Maloch Tiệc hóa trang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5f9961c48b8e706d66c6f2b0db56881458cb97a1348191.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5f9961c48b8e706d66c6f2b0db56881458cb97a14ebd91.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Maloch Ác Ma Địa Ngục",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f1cb5b3e3c0003c231afdbba9d31b00e595f5f72e29ee1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f1cb5b3e3c0003c231afdbba9d31b00e595f5f72f32d71.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Maloch Samurai Tử Sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c808c311e0aeedfc4e39e25a53de72259f830b48dac61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c808c311e0aeedfc4e39e25a53de72259f830b4a37831.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Maloch Đại Tướng Robot",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eff1c39886b58631b79b8cbc0d29b2e95c3c3ef3e539b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eff1c39886b58631b79b8cbc0d29b2e95c3c3ef3ec5b01.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Maloch Ông kẹ bí ngô",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02368019fb58e76efdbca577335c34105db588fbd54871.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02368019fb58e76efdbca577335c34105db588fbe46471.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Maloch Quỷ nhãn ma thể",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f21b57e8cbbf5e9471930c0cb6f0fbcc6596389ebd4e41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f21b57e8cbbf5e9471930c0cb6f0fbcc6596389ec4aa61-e1718879264886.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Maloch Đại ca Mukbang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae4ea69157f770202f5e4878c9dbf52065963a654dac01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae4ea69157f770202f5e4878c9dbf52065963a655531d1-e1718879254833.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Maloch Vũ hội Bóng đêm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b3f57f577f680c7e705eecb984bda5665963e740144c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02cf6e1ab15203992ca7c55180039c0165963e7408c2f1-e1718879244308.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Maloch Ác nhân vô tuyến",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1fb750e3bd331669a568a6615d5878a165963ee0caddf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1fb750e3bd331669a568a6615d5878a165963ee0d24b51.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Maloch Đao phủ Dạ Ưng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12310.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3012310head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Maloch Đấu Sĩ Đoạt Thẻ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12312.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3012312head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ma Vương",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/73e54b1f8df0eb381adfbad790f113a458cb94ff75f2c1.png",
+      "description": "Chiêu của Maloch trảm trúng đích sẽ khiến Quỷ kiếm được cường hóa. Dưới trạng cường hóa, Maloch sẽ gây sát thương chuẩn đồng thời hồi máu cho bản thân."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Quỷ Kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/24b62183a512a387d2e219da08ce582058cb955d336261.png",
+      "description": "Maloch vung Quỷ kiếm chém về hướng chỉ định và gây sát thương. Tung chiêu không trúng đích sẽ mất trạng thái cường hóa."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Đoạt hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f0a0eae7b27866c5256dfefcc92a31bd58cb961cace651.png",
+      "description": "Maloch gây sát thương và làm chậm địch trong phạm vi chỉ định. Ngoài ra hắn còn nhận thêm lá chắn giúp tự chuyển hóa thành máu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Luyện ngục",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/42c95ae0e99b6058e15ad49b6333f76758cb966fc93941.png",
+      "description": "Maloch chỉ định một khu vực rồi phóng vút lên không và lao xuống gây sát thương đồng thời hất tung địch kèm cường hóa phòng thủ cho bản thân."
+    }
+  ]
+}

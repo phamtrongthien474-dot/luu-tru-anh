@@ -1,0 +1,89 @@
+{
+  "id": "paine",
+  "name": "Paine",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/paine/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/47861c6d53d72d0dbea2d1dba0b0e0365e8ade6f180931.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Paine",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ac573ac740f322af334f248108f37fe45e8adea44437b.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0be29b0b5ef9fd3fa5fe590c07fa43df5e8adea50874d1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Paine khúc nhạc tử vong",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/edc6c047edd0999ca90c7f5f3cf2363f5e8adf27c7a291.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/edc6c047edd0999ca90c7f5f3cf2363f5e8adf27d71421.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Paine Phi vụ thế kỷ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce825e97f26c0d247e4c76a1c253d3aa5fbcb84bd7f811.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce825e97f26c0d247e4c76a1c253d3aa5fbcb84be79d51.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Paine Công tước máu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9c3f8a77a0139fb475771bc78ecc18bc6593e3c55c8671.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9c3f8a77a0139fb475771bc78ecc18bc6593e3c56400a1-e1718876524676.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Paine Ô Thước Đại hiệp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b0214320d937e1a8c1986e128c805216593e411b569b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b0214320d937e1a8c1986e128c805216593e411bca611-e1718876511643.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Paine Tử xà Bá tước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b0134d65fa37c65a97738f99a89e1bef660397f5d3c9c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b0134d65fa37c65a97738f99a89e1bef660397f5db9f51-e1718876503406.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Paine Megumi Fushiguro",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13706.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13706-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Paine Cửu Sơn Tương Liễu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13707.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301377head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Trảm hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3dc827986c6355d90753e6649e1f2a715e8ae047a91601.png",
+      "description": "Sau mỗi lần tung chiêu, trong 4 giây kế các đòn đánh thường của Paine sẽ gây sát thương phép. Trong đó đòn đánh thường đầu tiên sẽ chuyển thành đột kích sau lưng kẻ địch và gây gấp đôi sát thương."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Hồn gọi xác",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e433d4f7599e82bd55a108c35a47d4295e8ae0728c0271.png",
+      "description": "Paine xuất hồn theo hướng chỉ định và gây sát thương phép cho kẻ địch trên đường xuyên qua đồng thời được miễn khống chế. Khi chiêu kết thúc hoặc ấn kết thúc, thể xác Paine sẽ lao nhanh đến vị trí linh hồn của hắn và gây tiếp sát thương phép lên kẻ địch trên đường lao đồng thời làm chậm kẻ địch."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Vong hồn trận",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d6eaacb471e184500b55a6a777638dff5e8ae092591651.png",
+      "description": "Paine tung ra một vòng sáng ma hồn gây sát thương phép lên kẻ địch trong phạm vi và khiến chúng câm lặng. Nếu 2 giây sau khi tung chiêu Paine vẫn còn trong vòng sáng ma hồn thì hắn sẽ được hồi nội năng. \n\nNội tại chiêu: Khi Paine chịu sát thương phép, trong 5 giây sẽ chuyển hóa lượng sát thương này thành máu cho bản thân"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Diệt hồn truy",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5c7ac666880b55ee8cbdc99d61633a55e8ae106d998b1.png",
+      "description": "Sau khi tụ lực, Paine trong thời gian ngắn nhận miễn thương và lao đến điểm chỉ định đồng thời gây sát thương phép. Ngoài ra những kẻ địch đứng trên đường lao sẽ phải chịu thêm sát thương phép."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "enzo",
+  "name": "Enzo",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/enzo/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81d7c827262287ce87639f3bfa048f5a5d149a6d571091.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Enzo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/829bb771c29c1cc0bd2019cab9e101ec5d149a837935f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/829bb771c29c1cc0bd2019cab9e101ec5d149a83802c51.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Enzo Phẩm chất quý tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a4848c6e366c2e4fbf6519379b41afcc5d149a955fe021.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a4848c6e366c2e4fbf6519379b41afcc5d149a956719d1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Enzo Chiến binh trăng khuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/feb3d1f62fbb59743e379033d4fa05a25d9d58f696c231.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/feb3d1f62fbb59743e379033d4fa05a25d9d58f69dc761.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Enzo Thần thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/720503a4b22b4b70a3062475e2469b205fa8b8589ac201.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/720503a4b22b4b70a3062475e2469b205fa8b858a91a81.png"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Enzo Kurapika",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2c575b6c52dc5cab05caf0aaae56de3465964271ea9bf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2c575b6c52dc5cab05caf0aaae56de3465964271f25151-e1718877089323.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Enzo Sát quỷ đoàn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b1d7c1e1d74dbdbd33ba975f0f0e6962659642c1823791.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b1d7c1e1d74dbdbd33ba975f0f0e6962659642c189ab01-e1718877077921.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Enzo Leo núi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e3bdc0d28ae94a3fbb7525a7bb40509b659643148d5c71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e3bdc0d28ae94a3fbb7525a7bb40509b65964314952ef1-e1718877066179.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Enzo Hồng hạc thị vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f8d21dd9447a32e52c1547f19dcf4f8b6596476cacd621.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f8d21dd9447a32e52c1547f19dcf4f8b6596476cb497e1-e1718877052412.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Enzo Sát thần Bạch Hổ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ff29e6bb69e73551993cb7f1fe23aa965b37e5c360c61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ff29e6bb69e73551993cb7f1fe23aa965b37e5c3db0a1-e1718877040845.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Enzo Cá heo bảnh chọe",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19510.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19510-1.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Enzo Shinobi Đoạt mệnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19511.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3019511head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Tín niệm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ba313101bb31ca0084902289baaea1d35d149b499c6881.png",
+      "description": "Enzo tiến vào trạng thái Tín niệm, được tăng phúc năng lực thần thánh lên vũ khí, gây sát thương vật lý lên địch ở gần. Đánh xa gây thêm sát thương, đánh trúng tướng địch giúp bản thân tăng tốc chạy (hiệu quả phụ thuộc vào Truy bức)."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Truy bức",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2ee397d65db4af16fc8425adc1fcc6eb5d149b67984ad1.png",
+      "description": "Enzo lướt nhanh và được tăng công vật lý. Nếu đánh trúng địch ở xa sẽ làm chậm địch và tăng tốc chạy cho bản thân. Nếu kích hoạt Câu hồn, Truy bức khiến mục tiêu chịu Câu hồn bị kéo theo một đoạn nhỏ theo hướng Enzo di chuyển"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Câu hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aa9f621027746a40fb28b2bade64b3b35d149ba19964e1.png",
+      "description": "Enzo tụ lực rồi tung theo hướng chỉ định, gây sát thương vật lý đồng thời trói buộc kẻ địch thứ nhất khi tỏa liêm quay về và gây hiệu ứng Câu hồn; tụ lực càng lâu tỏa liêm bay càng xa.\n\nKhi tụ lực được tăng tốc chạy, hủy tụ lực khiến Câu hồn giảm thời gian hồi chiêu; khi Câu hồn được kích hoạt, Enzo có thể tiếp tục dùng chiêu này kéo địch về sau đồng thời xóa hiệu ứng Câu hồn.  Dưới trạng thái Câu hồn, Enzo được tăng sát thương và giảm sát thương phải chịu từ tướng địch đang đánh; nếu kẻ địch tử vong, Câu hồn giảm thời gian hồi chiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hành quyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d1888bf81be1273552f4cac4a5295a225d149bd225f791.png",
+      "description": "Enzo lướt cực nhanh theo tỏa liêm hiện phía sau lưng địch bị dính Câu hồn, gây sát thương vật lý lên các mục tiêu trên đường lướt; trong quá trình lướt Enzo được miễn thương; Hành quyết chỉ có thể dùng khi mục tiêu bị dính Câu hồn. \n\nNội tại: Enzo diệt hoặc phụ diệt tướng địch đều kích hoạt trạng thái máy chém tăng tốc chạy, tốc đánh."
+    }
+  ]
+}

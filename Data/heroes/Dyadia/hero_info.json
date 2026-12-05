@@ -1,0 +1,47 @@
+{
+  "id": "dyadia",
+  "name": "Dyadia",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/dyadia/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2026/01/SeaTalk_IMG_20260119_104427.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Dyadia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/01/SeaTalk_IMG_20260119_104243.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/01/SeaTalk_IMG_20260119_104427.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Phúc Duyên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/01/SeaTalk_IMG_20260119_104157.png",
+      "description": "Nội tại:\n\n(1) Mỗi 7.5-6 giây (giảm theo cấp), đòn đánh thường kế tiếp được cường hóa: Lao đến mục tiêu bằng động tác đu xích đu, đá gây sát thương phép và hất lùi; nếu trúng, bật ngược ra sau.\n\n(2) Thưởng vàng & tăng tốc cường hóa: Khi đồng minh nhận Chúc Phúc Lương Duyên hoặc kẻ địch dính Lời Nguyền Ác Duyên: +20 vàng và giảm 50% thời gian hồi cho đòn đánh cường hóa tiếp theo."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Trao Lương Duyên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/01/SeaTalk_IMG_20260119_104201.png",
+      "description": "Gắn cho 1 đồng minh: Gắn Lương Duyên để hồi máu cho một đồng minh. Tái kích hoạt lên cùng người đó: Dyadia lướt tới, kích Chúc Phúc, hồi nhiều máu cho cả hai.\n\nGắn cho 2 đồng minh khác nhau: Tăng tốc khi lại gần, khi chạm nhau -> Chúc Phúc + hồi máu + kéo dài tăng tốc 2s.\n\nThời gian tái kích hoạt kéo dài 5 giây."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Gắn Ác Duyên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/01/SeaTalk_IMG_20260119_104204.png",
+      "description": "Ác Duyên: Địch bị hiện hình 5s, chịu damage mỗi giây và bị phạt 2 vàng; hết thời gian nhận thêm sát thương lớn.\n\nHai mục tiêu mang Ác Duyên: Lại gần thì chậm, chạm nhau thì kết thúc hiệu ứng sớm và trả lại vàng.\n\nTái kích hoạt: Dyadia lao tới gây sát thương lớn, trói 0.75s và nhận giảm sát thương (hiệu lực mạnh hơn nếu mục tiêu đang chịu Ác Duyên).\n\nThời gian tái kích hoạt kéo dài 5 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Tụ Nhân Duyên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/01/SeaTalk_IMG_20260119_104151.png",
+      "description": "Dyadia phóng đàn tinh linh theo hướng chọn:\n\n- Đồng minh trúng: nhận Lương Duyên + hồi máu.\n\n- Kẻ địch trúng: bị Ác Duyên + sát thương phép.\n\nĐối với mục tiêu đã có hiệu ứng:\n\n- Đồng minh: làm mới Lương Duyên, hồi thêm máu + tăng tốc 2s.\n\n- Kẻ địch: làm mới Ác Duyên, chịu thêm sát thương + trói 1s.\n\nNội tại chiêu: Mỗi 1 vàng Dyadia kiếm từ bộ chiêu tăng hồi máu và sát thương phép cho Chiêu 3."
+    }
+  ]
+}

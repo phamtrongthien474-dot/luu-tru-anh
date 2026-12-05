@@ -1,0 +1,95 @@
+{
+  "id": "stuart",
+  "name": "Stuart",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/stuart/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aaba7b63f6e2f5577fbb3465925c8026658d3d704767f1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Stuart",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/adbf6c46a0a33999cf187726ec876538658d3d2928408-scaled.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/adbf6c46a0a33999cf187726ec876538658d3d2999faf1-e1718878680568.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Stuart Trò đùa tử vong",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7875ea4bbc4de3a54e3308a3364dc22159d1ac328e70a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7875ea4bbc4de3a54e3308a3364dc22159d1ac32a04291.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Stuart Vua hề",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f2603572b00409079bb7a8933c0d9ba25ac73df8de91e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f2603572b00409079bb7a8933c0d9ba25ac73df8e50391.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Stuart Gã hề",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d2ae66a7ba745b0019982c53b8b7d4b9658d3da09eb251.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d2ae66a7ba745b0019982c53b8b7d4b9658d3da0a57881.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Stuart Đạo tặc tử quang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/aa8337943b5337114a98a1a6739222db658d3dbf856f5-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ede76ee764b86e5fc2e31feac6d35152658d3dc01203c1-e1718878668692.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Stuart Đêm kinh hoàng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d8ce863053a4b317befef1c8fb5e244659515c155d9d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d8ce863053a4b317befef1c8fb5e244659515c15d23a1-e1718878659750.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Stuart Dạ Xoa thiếu chủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17407.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17407-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Stuart Siêu trùm phản diện",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17408.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301748head.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Stuart Đại chiến đỉnh cao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/17410.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/3017410head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thể năng cường hóa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b415411193a3e45e49f8ce00aa8c400565af79ef2cb131.png",
+      "description": "Nội tại: Đánh thường và dùng chiêu 1, chiêu 3 sẽ nhận được năng lượng, tối đa 4 cộng dồn. Khi đạt tối đa, hắn được cường hóa."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Phi đạn tử vong",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3df3edfb8555b9b8ecd43ee93a171e1565af7a1d159881.png",
+      "description": "Bắn phi đạn trên đường thẳng và gây sát thương lên mọi mục tiêu trên đường bay"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Huyết ảnh ma nhãn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0f3516de36f3284298f07019edf6300e65af7a4250e211.png",
+      "description": "Miễn thương vật lý và tăng tốc chạy"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hủy diệt bộc phá",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/36d7c694111060366927a9a8c48c672a65af7a66ecde81.png",
+      "description": "Stuart lướt đến mục tiêu, làm chậm và gây sát thương hắn."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "arthur",
+  "name": "Arthur",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/arthur/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/Honeyview_Arthur_111-e1718875297358.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Arthur",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/Honeyview_Arthur_1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/Honeyview_Arthur_111-e1718875297358.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Arthur Lãnh chúa xương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ef7c0a31ffd7d33b5d796204e1db83059df131e6f8701.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ef7c0a31ffd7d33b5d796204e1db83059df131e7f0531.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Arthur Hoàng kim cốt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/83494858109b6461b5ca1e7c020f0a6c59b291d4473d11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/83494858109b6461b5ca1e7c020f0a6c59b291d4589a71.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Arthur Si Tình Kiếm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5387e504a7c09ee30b49375e4512e4c5a7abf9c082671.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5387e504a7c09ee30b49375e4512e4c5a7abf9c15fae1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Arthur Siêu sao Cricket",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48cf87fd120dab5d767980ace5d4553e5bdbd0d0a41511.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48cf87fd120dab5d767980ace5d4553e5bdbd0d0ac21f1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Arthur Đặc cảnh băng lôi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1a3740d22f009e95f1918f9e9be6d14f5ecdf2d0508841.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1a3740d22f009e95f1918f9e9be6d14f5ecdf2d060dce1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Arthur Hiệp sĩ trăng khuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/825cb7804275efa1dc811303c57835025fa8bb6609b6d1-scaled.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/825cb7804275efa1dc811303c57835025fa8bb6671d691-e1718879166701.png"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Arthur Siêu Việt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/41d90ca2702d0ccf593b311f39b832f561175bf88acf01.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/96215d0803483c9455b0f6209677890361175bf90c7ad1.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Arthur Băng lam kiếm vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/35fe0807c863daef890b6fdf47dd16c065950cde977541.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/35fe0807c863daef890b6fdf47dd16c065950cde9edb41-e1718879148954.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Arthur Tôn Hổ vô song",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d3b9c45c33fb057a804456ca03d60bec65950f46f18a61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/193b4094591650cc0506bdd4df4a20e065950f4704f9e1-e1718879136123.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Arthur Pompompurin‘s Oath",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16612.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3016612head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Uy dũng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fdcebeca1125f9b15b5964d4add5bb7559b28fc2a86d71.png",
+      "description": "Nội tại: Arthur được thần thánh hộ mệnh, giúp bản thân sở hữu khả năng tự hồi máu mỗi giây dựa trên máu tối đa."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Gươm chính nghĩa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bd250e87a29673e1762e086cfcb399c459b28ffd4249e1.png",
+      "description": "\"Arthur tăng 30% tốc chạy, khiến đòn đánh kế tiếp áp sát kẻ địch, gây sát thương vật lý và làm câm lặng mục tiêu, đồng thời kết thúc tăng tốc chạy của Arthur.\n\nChưa hết, nạn nhân trúng phải kỹ năng này sẽ bị thần linh trừng phạt, khiến mỗi đòn đánh thường và chiêu thức của Arthur lên hắn gây thêm 1% máu tối đa của nạn nhân thành sát thương phép.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Thần vật hộ thân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b2f962b7ad2f10618759a0bbba7b741459b290455e0a61.png",
+      "description": "Arthur triệu hồi gươm và khiên, gây sát thương phép mỗi 0.5 giây lên địch thủ xung quanh. Đồng thời, Arthur nhận lá chắn sát thương dựa trên máu tối đa của bản thân."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Công lý phán quyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4fd7aa04e10867bcbc79a11cc1e5911c59b290902df361.png",
+      "description": "\"Arthur giơ cao thanh kiếm của chính nghĩa, nhảy về mục tiêu tạo ra sát thương phép dựa trên máu tối đa của bản thân lên mục tiêu và gây hiệu ứng hất tung cho tất cả kẻ địch trong khu vực.\n\nUy lực còn lại của thanh kiếm chính nghĩa sẽ tạo ra sát thương phép mỗi giây lên kẻ trúng phải, kéo dài 5 giây.\""
+    }
+  ]
+}

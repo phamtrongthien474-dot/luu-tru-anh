@@ -1,0 +1,101 @@
+{
+  "id": "errol",
+  "name": "Errol",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/errol/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5067bb53ba6435e11cc8777645d8de115cc136a9ca3b31.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Errol",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4f1fac31ccf43069c43da3c95af27ead5cc134b34b3ab1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3d7beab0904b2c5dc6f1962b565bbde35cc136d356ef31.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Errol Vượt ngục",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c9ce1a345bd631e307dbf68b5022de95cc134d49a3d91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/49cd968039d46b7fb5ea43c9a0af694a5cc136dd21fab1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Errol Diệt nguyệt tiên phong",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7add3522bd4f02bf6cb35aefb3bf4eb85d9d59111350f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7add3522bd4f02bf6cb35aefb3bf4eb85d9d59111a78b1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Errol Đêm ác mộng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/394157c206e2d86a35dd30d0dddb334d6597b0dfcb8841.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/394157c206e2d86a35dd30d0dddb334d6597b0dfd363c1-e1718877312193.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Errol Sát thủ Mafia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1c5fe09ec0057ed97d751965f8000aa26597b589a54821.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1c5fe09ec0057ed97d751965f8000aa26597b589acd611-e1718877238437.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Errol Stream đến bao giờ?",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/38d6d898b0340e3ddf018ab3ed2804b16597b5de612b71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/38d6d898b0340e3ddf018ab3ed2804b16597b5de689981-e1718877211538.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Errol Huyết thủ Tu La",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17e729bb590d5f0233b8a785644c1c616597b67d4fc9a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17e729bb590d5f0233b8a785644c1c616597b67d56ec91-e1718877200306.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Errol Genos",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b166c0cccf5fe0e660cdfd21150ff8ca6597b6c9cb9451.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b166c0cccf5fe0e660cdfd21150ff8ca6597b6c9d35581-e1718877190993.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Errol Dị nhân tinh hệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52209.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52209-1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Errol Dũng sĩ Pixel",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52210.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052210head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Tay ác ma",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53896de7cbe73493f40a3a27d5fa669f5ccac5fd14ea81.png",
+      "description": "Đòn đánh thường trúng đích giúp Errol tăng 1 điểm Quỷ trảo, nhiều nhất 5 điểm, giúp tăng tốc chạy, tốc đánh, hút máu, nhưng giảm kháng phép và vật lý. Quỷ trảo kéo dài 5 giây.  Mỗi 3 lần công thường tay phải sẽ chuyển thành tay ác ma đột kích."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tay lưỡi liềm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25a3cdd058878621dfd704d5ab507d785ccac6c91291e1.png",
+      "description": "Errol lướt phía trước vung tay lưỡi liềm quét ngang kẻ địch, gây sát thương vật lý   Trong quá trình lướt trúng gặp địch sẽ khiến địch bị định thân, đồng thời Errol thuấn di cạnh kẻ địch và tung Tay lưỡi liềm chém ngang địch, giảm hồi chiêu và hồi 1 phần máu đã mất"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Tay đại đao",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4108c124b8ec0abc25b22f613e7406f45ccac6b2030b01.png",
+      "description": "Tay phải hóa thành đại đao, chém xuống những kẻ địch trên đường thẳng gây sát thương vật lý và làm chậm, kéo dài 1 giây. Trúng tướng địch hồi cho bản thân 1 phần máu đã mất. Nếu đang đầy điểm Quỷ trảo sẽ tiêu hao hết điểm để gây sát thương nhân đôi, hút máu gấp đôi và đánh bay kẻ địch."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Mắt ma",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/691835535f456061c988ffde20962b815ccac615847471.png",
+      "description": "Errol phóng lên không trung và trở nên bất tử trong 2 giây, suốt thời gian này hắn có thể tự do chọn điểm rơi. Khi kết thúc, Errol hóa thành vòng xoáy xuyên thủng mặt đất gây sát thương vật lý và hất tung địch."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "dirak",
+  "name": "Dirak",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/dirak/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ab0b68ebd2e8df3116d91231ec0e55fc5e16e1f05c8701-1.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Dirak",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ab0b68ebd2e8df3116d91231ec0e55fc5e16e1f05c8701.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ab0b68ebd2e8df3116d91231ec0e55fc5e16e1f05c8701-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Dirak Cảnh vệ bầu trời",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b09b18011a25828e323874458798a1325e16e2166dbc81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b09b18011a25828e323874458798a1325e16e2167ca201.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Dirak Pháp sư trăng khuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10f19fe8834b3cfc3958fdbd5c0fc8a95fa8bb8bc5d61-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13ae4ea5c64e2845277bc875721207e95fa8bb8c3dbad1-e1718876726348.png"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Dirak Quý tộc Norman",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53003.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305303head.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Dirak Ông bầu Showbiz",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6edf6b905bee94b87752824faa15f4226597c3736b1e51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6edf6b905bee94b87752824faa15f4226597c37372ac11-e1718876713223.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Dirak Đường chủ yêu giới",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/91376ad2e960ef7f70bc230dd4ccaaf46597c3b3490781.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/91376ad2e960ef7f70bc230dd4ccaaf46597c3b3508f41-e1718876704430.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Dirak Lốp trưởng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53009.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305309head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Giáp năng lượng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ed59c99ae3668f5ce3bcae58651a49f25e16e24f02aa91.png",
+      "description": "Khi máu sắp cạn, Dirak sẽ tiêu hao năng lượng để chống đỡ sát thương, mỗi 1 năng lượng sẽ chống đỡ được 1 sát thương"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Kim quang ấn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cdac62817c03f0ce68bd3949b50d8a305e16e2c72e5251.png",
+      "description": "Dirak triệu hồi ra Kim quang ấn đánh về phía trước, đẩy lùi tướng địch trong thoáng chốc."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Thiên hoả trận",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9f745f903d2cc423d203c560e9dfb9735e16e326c4fd91.png",
+      "description": "Dirak dựng lên một pháp trận tại khu vực chỉ định. Trong thoáng chốc, thiên thạch sẽ rơi xuống đẩy lùi địch. Đồng thời, Dirak cũng có thể chọn hướng rơi cho thiên thạch."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Lô cốt tử quang",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fca1ebc235843a3a92a8fcb89f08c8465e16e37f40d491.png",
+      "description": "Dirak gọi ra một tấm chắn năng lượng chặn đứng mọi phát đạn của kẻ địch và sau đó giúp hắn thi triển Pháo tử quang.\n\nPháo tử quang: Gây sát thương cực lớn cho kẻ địch trên phạm vi bắn thẳng."
+    }
+  ]
+}

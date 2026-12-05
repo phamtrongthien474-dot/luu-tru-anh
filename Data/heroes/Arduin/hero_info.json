@@ -1,0 +1,107 @@
+{
+  "id": "arduin",
+  "name": "Arduin",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/arduin/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8ac7305489de39cfaa10eb13f5a7824559bb7d0c7f2cc1.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Arduin",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d2fbd3a426cf020c1e2e6ad564e50e8c59bb7ee4047461.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d2fbd3a426cf020c1e2e6ad564e50e8c59bb7ee41553e1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Arduin Cận Vệ Hoàng Gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cae93a1b59ff9cf28c81a1c420b00a5559bb7ef7b976f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cae93a1b59ff9cf28c81a1c420b00a5559bb7ef7c91e81.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Arduin Tà linh hiệp sỹ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/80d30c74fb781aa33ea886f72dd36e085cc1349e744131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2aea4ded76924503285010568567cd435cc136c446a191.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Arduin Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0ea3f47a644f79232229cacd34c0b49b5d8b5c379004b1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/981033d55c44c5f6b1290c933a2018d65d8b5c3807a551.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Arduin Bạch vệ chiến giáp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d92c7bbbaa5f2ee4870f1d6e0ab3fceb6596635fa34411.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d92c7bbbaa5f2ee4870f1d6e0ab3fceb6596635faab231-e1718878709579.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Arduin Đường vào tim em",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d8892e7cdfa748acad24d94ea61ed828659663b1e08f81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d8892e7cdfa748acad24d94ea61ed828659663b1e81b01-e1718878701466.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Arduin Chiến binh cổ đại",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d217e86b0c9a063442a3a4b7becf8f86596640ce47151.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d217e86b0c9a063442a3a4b7becf8f86596640ceba921-e1718878690248.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Arduin Organ cổ quái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/12607.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/12607s.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Arduin Ngạo Hổ Hàn Đao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12608.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12608s.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Arduin Nhà vô địch",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12609.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301269head.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Arduin Cự thần Biển Mây",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12610.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3012610head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Hồn huyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3d5de4f79e1fa9460374c0912bb8189e59bb7d715cf081.png",
+      "description": "Nội tại: Khi máu của Arduin còn xuống thấp và đang trong trạng thái giao tranh, hắn sẽ tiến vào trạng thái Hồn huyết trong 1 thời gian. Suốt thời gian này, Arduin được hồi máu dựa theo máu tối đa mỗi khi đòn đánh thường hoặc chiêu thức của hắn gây sát thương lên kẻ địch."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Hồn trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f8faf6a889c6693c6c869df6e275543759bb7dee68e671.png",
+      "description": "Arduin vung rìu chém ra một vòng cung năng lượng gây sát thương vật lý và làm chậm tốc chạy của nạn nhân trúng chiêu đi. Nếu có tướng địch trúng chiêu, Arduin có thể tiếp tục nện rìu xuống đất gây sát thương vật lý và hất văng kẻ địch lên không trung."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hồn giáp",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/875ad531a1aa119b92a10a7c2671942759bb7e3f20cf81.png",
+      "description": "Arduin tạo ra một lá chắn theo máu tối đa. Ngay khi kích hoạt lá chắn gây sát thương phép lên những kẻ địch lân cận. Trong 1 thời gian sau khi tạo lá chắn, 3 đòn đánh thường kế của Arduin gây thêm sát thương chuẩn, đồng thời mỗi đòn trúng đích giảm thời gian hồi của Câu hồn Rìu đi 1 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Câu hồn rìu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8633bfab8234064c0e52dca73f52587859bb7e9b23bb41.png",
+      "description": "\"Arduin phóng rìu lên phía trước gây sát thương vật lý diện rộng và làm choáng kẻ địch trúng chiêu đầu tiên. Sau đó, hắn phóng đến vị trí chiếc rìu, gây sát thương vật lý lên các kẻ địch lân cận.\n\nKhi Câu hồn rìu được kích hoạt, các trạng thái khống chế sẽ không thể cản Arduin hoàn tất chiêu.\""
+    }
+  ]
+}

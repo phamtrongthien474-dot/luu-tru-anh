@@ -1,0 +1,89 @@
+{
+  "id": "azzenka",
+  "name": "Azzen’Ka",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/azzenka/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12700_B51-1.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Azzen'Ka",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/10/12700_B51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/10/azzenka-icon.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Azzen'Ka Linh Hồn Lữ Khách",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0ffd9626a663ebad9045e6cdcfdee438597b602411ae31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0ffd9626a663ebad9045e6cdcfdee438597b602420d5b1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Azzen'ka Ghẹo hay kẹo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7c58757a3ecc4c1c8fe1a33e3605efea5ef5b7a07fecc1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/47260783c37c1d6f4ccd9ac4933dd9f25be144f2ee5d61.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Azzen'ka Quang Vinh 2.0",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e17c848e6c54041be804c6aeaf8c360265966477b57081.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e17c848e6c54041be804c6aeaf8c360265966477bd0de1-e1718879653891.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Azzen'ka Quỷ diện lãng khách",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/01a0e6ddb266f526dd64780e5db62f24659664b79725c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/01a0e6ddb266f526dd64780e5db62f24659664b79e8f51-e1718879644627.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Azzen'Ka Giáng sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12706.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12706-1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Azzen'Ka U hồn sa mạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12707-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301277head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Azzen'Ka Tông đồ thần miếu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12708.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301278head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Sa mạc thần lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1-1.png",
+      "description": "Nội tại: Các mục tiêu bị tướng đánh thường hoặc trúng chiêu sẽ bị ngâm tẩm bởi Sa mạc hóa, chịu thêm sát thương phép"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Nghi thức Sa Ngưng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4-1.png",
+      "description": "Azzen'Ka tạo nghi thức Sa Ngưng gây sát thương phép và hất tung kẻ địch trong phạm vi chỉ định đồng thời liên tục làm chậm chúng.\n\nKhi bản thân ở trong phạm vi này, Azzen'ka sẽ được vô địch trong 3 giây"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Thần sa luân chuyển",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3-1.png",
+      "description": "Azzen'Ka tung Thần Sa vào mục tiêu chỉ định khiến nó nảy giữa các kẻ địch và gây sát thương phép"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thần phạt vĩnh hằng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2-1.png",
+      "description": "Azzen'Ka tung Thần trảo trừng phạt theo hướng chỉ định đẩy lùi kẻ địch trên đường đi và gây sát thương phép. Khi chiêu thức kết thúc tại điểm cuối, nó sẽ tạo thành một vùng cát lún sa lầy gây sát thương phép cho kẻ địch trong phạm vi và làm chậm tốc chạy của chúng."
+    }
+  ]
+}

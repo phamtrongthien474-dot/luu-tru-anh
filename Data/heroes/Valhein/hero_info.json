@@ -1,0 +1,137 @@
+{
+  "id": "valhein",
+  "name": "Valhein",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/valhein/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4b36c6e5e2d1ce9dd9e2841d2902043c5ee04efeb2f2d1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Valhein",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/83d9de6ce9963f9ea406db2edd81707f5ee04e75516431-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/83d9de6ce9963f9ea406db2edd81707f5ee04e755f2a71-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Valhein Hoàng tử Quạ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8e95764aba543c343346346aa59adcce5c4938eca7cdf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8e95764aba543c343346346aa59adcce5c4938ecaea3d2.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Valhein Vũ khí tối thượng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/509cdb7439130fd0f9a21070f3c35bf65ef5c0ee02d3d2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/509cdb7439130fd0f9a21070f3c35bf65ef5c0ee116301.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Valhein Đại Công Tước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0a45ad90483db97aca43d58f916f48335a20d7dddbba71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0a45ad90483db97aca43d58f916f48335a20d7ddec7591.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Valhein Số 7 Thần Sầu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cdf91413fe4e299b6d0689d4293d33a85b1f97c0322161.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cdf91413fe4e299b6d0689d4293d33a85b1f97c03aa5c2.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Valhein Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f101e51144e1a9f6891e4bd7a3da3b25b399f679b9b51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ef67fa8c619ea5a0a6541633e9af33a75b39df89e57101.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Valhein Khiêu chiến",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ff16760bce9bf99298ece3da2384c9445e413ddbae4372.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ff16760bce9bf99298ece3da2384c9445e413ddbbd6a71.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Valhein Cá mập",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6e495e602d02a66436880df337ea624d5ef5b921af0b91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6e495e602d02a66436880df337ea624d5ef5b921c04f91.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Valhein Đệ nhất thần thám",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3bee398f3405547491ab02db89c1536d6593d289496061.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3bee398f3405547491ab02db89c1536d6593d28950edf2-e1718880055751.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Valhein S-Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4328160f45df323f177435160c6613036593d2db5b2632.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4328160f45df323f177435160c6613036593d2db629661-e1718880044307.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Valhein Xạ thần Kagutsuchi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aeabcb95ae4c3df43b90c0dba0fa9fdc6593d684d781a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aeabcb95ae4c3df43b90c0dba0fa9fdc6593d684df44c1-e1718880034910.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Valhein Thần tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52102378c4446b91271809d29c33157d6593d6ef664162.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52102378c4446b91271809d29c33157d6593d6ef6e1221-e1718880020998.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Valhein Hoàng tử Băng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d314769795539774d8b17158554037bc6593d78bceeb11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d314769795539774d8b17158554037bc6593d78bd66801-e1718880007444.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Valhein Thứ nguyên vệ thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13314.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013314head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Valhein Mã Hành Vạn Lý",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13316.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013316head.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Valhein Chiến Thần Ẩm Thực",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/13317.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/3013317head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ám khí",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b3fccac3d3894113f82174d3ec963500583e9cb3ac80c1.png",
+      "description": "Nội tại: Mỗi đòn đánh thường thứ ba bắn một đoản kiếm ngẫu nhiên kèm hiệu ứng đặc biệt. Valhein nhận một điểm cộng dồn \"Thợ săn\" giúp tăng tốc chạy trong thời gian ngắn, cộng dồn tối đa 6 lần."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Chuyến săn mạo hiểm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c40655d6952c05bcb1e43aec3037328e583e9d0761f741.png",
+      "description": "Valhein ném một phi tiêu đặc biệt vào kẻ thù trong phạm vi, gây sát thương phép, đồng thời giúp tăng một điểm hiệu ứng \"Thợ săn\"."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Lời nguyền tử vong",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1ec3d200fd56cb45b716d1d5ee94a746583e9d4397bca1.png",
+      "description": "Valhein ném một phi tiêu hoàng kim vào mục tiêu, gây sát thương phép, và làm choáng mục tiêu, đồng thời giúp tăng một điểm hiệu ứng \"Thợ săn\"."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Bão đạn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0fd55b686edc386f5f1937a09de2d1f1583e9d6a7fcc51.png",
+      "description": "Valhein bắn sáu viên đạn bạc gây sát thương phép lên kẻ địch. Mỗi phát đạn trúng đích giúp tăng 1 cộng dồn Ám khí và tốc đánh. Nếu như kẻ địch trúng nhiều hơn một viên đạn, kẻ đó chỉ phải chịu ít sát thương hơn từ viên thứ hai."
+    }
+  ]
+}

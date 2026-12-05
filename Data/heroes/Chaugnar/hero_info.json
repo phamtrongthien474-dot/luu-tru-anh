@@ -1,0 +1,71 @@
+{
+  "id": "chaugnar",
+  "name": "Chaugnar",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/chaugnar/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3eb3c69cef807c5706a98cc4b799619b5b3456990e6501.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Chaugnar",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11300.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/113_120.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Chaugnar Ác Mộng Sinh Hóa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2abb3c66aaa36a0d6386a87eb806d08058cf62a1945661.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25fb7638a4b2cd9306e99cc1fc67e8f658cf626892af51.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Chaugnar Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d377cfea4bfbf93a2269d1ac8cee1915ab9fa12c51d11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d377cfea4bfbf93a2269d1ac8cee1915ab9fa12cbf1a1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Chaugnar Quân cảnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/868beaacd2893de10a8800be780401226593c5b633dd51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/868beaacd2893de10a8800be780401226593c5b63b2841-e1718879723245.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Chaugnar Ác Mộng Arcade",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11307.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301137head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Đại dương sâu thẳm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c05f01160ebc39a2f5f31593c0115332583f94ab3b6441.png",
+      "description": "Nội tại: Mỗi khi tung chiêu 1 sẽ giúp Chaugnar hóa giải tất cả hiệu ứng khống chế, đồng thời tăng miễn thương và tốc chạy."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Thủy triều",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ede6e773ba9578bbad32f60bc4535736583f94c4188121.png",
+      "description": "Chaugnar triệu hồi một luồng năng lượng công kích kẻ địch, gây sát thương phép lên bất kỳ kẻ địch nào trúng chiêu và giảm 50% tốc chạy của nạn nhân."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Nước xoáy",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/29b04043c51909a37edfefa6a8cc7661583f94de863d01.png",
+      "description": "\"Chaugnar rung động cả cơ thể gây sát thương phép lên tất cả kẻ địch lân cận. \n\nĐồng thời, giảm 1 giây hồi chiêu Thủy triều và cường hóa sát thương của đòn Nước xoáy kế tiếp, cộng dồn tối\n\nđa 4 lần.\""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Vực hỗn loạn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b6a0ace14b74a33e038ff259c57c7e2f583f94fb4c0d01.png",
+      "description": "\"Chaugnar gọi ra một luồng năng lượng hỗn độn giúp hóa giải mọi hiệu ứng khống chế trên đồng minh.\n\nKỹ năng này còn tăng kháng hiệu ứng, miễn thương và tăng tốc chạy trong 1 giây cho đồng minh, 3 giây cho bản thân.\n\nĐồng thời giảm thời gian hồi chiêu của Nước xoáy còn 1 giây, kéo dài 6 giây và sử dụng không tốn năng lượng.\""
+    }
+  ]
+}

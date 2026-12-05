@@ -1,0 +1,65 @@
+{
+  "id": "biron",
+  "name": "Biron",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/biron/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/biron-artwork-1.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Biron",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/biron-artwork.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/biron-artwork-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Biron Yuji Itadori",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/59702.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/59702-1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Biron Võ sĩ Giác đấu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/59701.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/59701-1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Biron Deathmerc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/59703.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/305973head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Quyết chiến không lùi",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/biron2.jpg",
+      "description": "Đòn đánh thường và chiêu chưa được cường hóa của Biron trúng địch sẽ nạp nội năng cho vũ khí của mình. Khi tích lũy >= 30 điểm, mỗi đòn đánh thường sẽ gây thêm sát thương vật lý và được hồi  máu đồng thời chiêu thức sẽ nhận được hiệu ứng cường hóa khác nhau nhưng không thể nhận nội năng từ việc tấn công kẻ địch vào khi này.\n\nĐòn đánh thường và chiêu thức trúng đích giúp hồi nội năng, tối đa có thể dự trữ 90 điểm"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Điện chùy xuất kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/biron1.jpeg",
+      "description": "Biron vung vũ khí về phía trước, mỗi lần gâysát thương vật lý và hồi máu cho bản thân.\n\nCường hóa: Tăng sát thương vật lý gây ra và tăng hồi máu\n\nKhi gây sát thương lên đơn vị không phải tướng, hiệu quả hồi máu giảm một nửa."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Đột kích vũ bão",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/biron3.jpg",
+      "description": "Biron xông thẳng về phía trước gây sát thương vật lý lên kẻ địch trên đường đi. Khi kết thúc sẽ cường hóa đòn đánh thường kế và gây sát thương vật lý cùng làm chậm tốc chạy của kẻ địch.\n\nCường hóa: Khi sử dụng đòn đánh cường hóa nếu nội năng >30, Biron sẽ gây sát thương vật lý, hất tung và làm choáng kẻ địch bị đánh trúng đồng thời làm chậm tốc chạy của chúng tiếp 1 giây ngay sau đó.\n\nNếu nội năng nhiều khi tung đòn đánh cường hóa sẽ tiêu hao nội năng."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Trọng lực từ trường",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/biron4.jpg",
+      "description": "Biron đập vũ khí xuống mặt đất, gây sát thương vật lý và làm chậm tốc chạy của địch đồng thời tạo lá chắn cho bản thân.\n\nCường hóa: Tăng sát thương vật lý và lá chắn đồng thời tạo ra một lưới điện, gây sát thương vật lý cho đơn vị địch và cướp đoạt tốc chạy từ mỗi tướng địch cho bản thân Biron\n\nPhạm vi lưới điện sẽ tăng lên theo mỗi cấp chiêu 3"
+    }
+  ]
+}

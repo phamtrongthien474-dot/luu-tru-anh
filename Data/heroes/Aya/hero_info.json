@@ -1,0 +1,89 @@
+{
+  "id": "aya",
+  "name": "Aya",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/aya/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d4510fa53f153c5e259543597c96bb88658d3efcbcd0f1.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Aya",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b34ed5ce773e49a1dd2e3f4d126c946f658d3f10b6bf7-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8decfe0a19adf4c0db504a34dedb271e658d3f1133b0a1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Aya Hoạt náo viên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea4408de26b25e684372f0298d838837658d3f256a9ce-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea4408de26b25e684372f0298d838837658d3f25dcd591-e1718875827517.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Aya MC Sóc nhỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd2b156398607463ee79574e08b49fde658d3f38ba409-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/68bf93d6990cf6159b9e60894116428d658d3f3a3143e1-e1718875814412.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Aya Thủy thủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a011fa8e78c4c65862dbb2125a947f16658d3f4e2b84d-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a011fa8e78c4c65862dbb2125a947f16658d3f4e9b55a1-e1718875799222.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Aya Điệp viên ký ức",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0479032c49e64f87186c9d735942e1d658d3f64a1da2-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/77b6a3061a53238b7fcf11bbd317c146658d3f651a7121-e1718875779252.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Aya Công chúa cầu vồng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Aya-Cong-chua-cau-vong-bg.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Aya-Cong-chua-cau-vong-thumb.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Aya Hỏa Hồ Tiên Ngư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54308.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54308-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Aya Cinnamoroll's Dream",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54309.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305439head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Linh hồn sóc nhỏ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7b7a9758645dcbb4da402a3bcf55df8d658d438e3695e1.png",
+      "description": "Dưới 40% máu, Aya biến thành sóc nhỏ trong 5 giây, không bị chọn làm mục tiêu và nhận bộ chiêu thức mới."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Nốt nhạc ánh sáng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6a64666569b09ee27814113455e03330658d43cce2b5b1.png",
+      "description": "Bắn ra quang cầu gây sát thương phép và làm chậm kẻ địch đồng thời khiến địch lộ diện"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Rừng sâu bảo hộ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2c16a441a77ef0d629b8e0ea5f6c2914658d443158c501.png",
+      "description": "Aya bay đến biến thành lớp giáp ảo bảo vệ đồng đội chỉ định. Nếu đã trong trạng thái giáp ảo, Aya lập tức tạo thêm lá chắn cho đồng đội. Kéo chiêu để nhảy ra khỏi đồng đội."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Khúc nhạc rừng sâu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aaa53e7c45352b1194d90df281716fd8658d44aeca0771.png",
+      "description": "Tạo pháp trận quanh đồng đội có lá chắn linh hồn giúp đồng đội tăng tốc chạy và gây sát thương lên địch trong phạm vi khiến địch bị biến hình"
+    }
+  ]
+}

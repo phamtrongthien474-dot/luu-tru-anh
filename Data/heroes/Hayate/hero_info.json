@@ -1,0 +1,137 @@
+{
+  "id": "hayate",
+  "name": "Hayate",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/hayate/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02c8e3d1db8ee8f32913b478884f33e05c8f254a7686f1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Hayate",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0c33087d442efacbb2b543cee4527c45c8f29a4c7a521.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0c33087d442efacbb2b543cee4527c45c8f29a4ceeb81.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Hayate Bạch ảnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d36947e14ceaa3c38ee7bb42666c56565c8f320e0e45a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d36947e14ceaa3c38ee7bb42666c56565c8f320e1539c1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Hayate chiến binh trăng khuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6c967aaa8a93a9c61a0c1627ccb6e19f5d9d58e82b2df1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6c967aaa8a93a9c61a0c1627ccb6e19f5d9d58e83256a1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Hayate Ngân lang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18dc4b6f5547796cfcc342290556a5cd5e453147cb24e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46869562d61894e9cd631dac898592ae5e453200584e81.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Hayate Quỷ diện",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/557e41d2286699a8293e2b3b9d9d57b85ed4c6443a6261.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/557e41d2286699a8293e2b3b9d9d57b85ed4c6444a1191.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Hayate Tử thần vũ trụ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e2b54af092b6c680b33c91efffbf39a55fbcbef2bf9941.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e2b54af092b6c680b33c91efffbf39a55fbcbef2cf4ec1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Hayate Mãnh hổ kim cang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/021e1aee80dea323b454dbfc83fe78b96593cd46e92ae1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/021e1aee80dea323b454dbfc83fe78b96593cd46f04831-e1718877653112.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Hayate Tu Di Thánh Đế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f7e6ce579d42aac342a15f7c2a3cf8106593cd9711a661.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f7e6ce579d42aac342a15f7c2a3cf8106593cd97191c11-e1718877644599.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Hayate Bóng người dưới trăng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/487be40eb7bfebb92c63b5adfb8bfebd6593d0ba5da4a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/487be40eb7bfebb92c63b5adfb8bfebd6593d0ba650be1-e1718877636207.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Hayate Bạch vô thường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/be4ef216ff37ea6629dc5487993170716593d15e2bcbf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/be4ef216ff37ea6629dc5487993170716593d15e338fc1-e1718877600245.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Hayate Bạch lang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cfdf5faec35c664e291e74f9990604766593d1b2bac161.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cfdf5faec35c664e291e74f9990604766593d1b2c29371-e1718877490378.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Hayate Kim ưng sát thủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/09fc3d840a3e271b934b63f2e29970f96593d20c81c111.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/09fc3d840a3e271b934b63f2e29970f96593d20c898c11-e1718877472307.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Hayate Thống soái Dạ Ưng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13212.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013212head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Hayate Siêu đạo chích Kid",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13213.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013213head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Hayate Đầu bếp Yakitori",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13214.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013214head.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Hayate Thứ nguyên vệ thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13215.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013215head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Phản ứng dây chuyền",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1d904ee6746be249c50bc3ae5d02f3de5c8f25c91ac421.png",
+      "description": "Nội tại: Các đòn đánh thường trúng đích khiến một nạn nhân lân cận mục tiêu chính chịu sát thương vật lý, bù lại Hayate gây giảm sát thương lên quái rừng (tăng dần lại theo cấp tướng). Đặc biệt sau 6 lần công kích (tính cả đánh thường lẫn chiêu thức) trúng đích cùng mục tiêu, Hayate sẽ được hồi nội năng, đồng thời khiến các đợt tấn công trong vòng 4 giây kế gây thêm sát thương chuẩn lên nạn nhân."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Chuỗi phi tiêu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5178f7bfaca92a7408df2416ec5985d55c8f26a66a7d31.png",
+      "description": "Hayate liên tục phóng phi tiêu về phía trước và được tăng tốc chạy suốt thời gian này; mỗi phi tiêu gây sát thương vật lý đồng thời kích hoạt nội tại. Đặc biệt phi tiêu có thể xuyên thấu các đơn vị không phải tướng, bù lại gây giảmsát thương sau mỗi đơn vị xuyên qua."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Ảnh biến",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/af00ce5685ebd57209d003139755027c5c8f26d9590791.png",
+      "description": "Hayate lướt đi theo hướng chỉ định (có thể vượt địa hình).\n\nNội tại: Hayate được tăng sát thương gây ra và tốc chạy khi có tướng địch trong vòng 5m quanh bản thân."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Bão phi tiêu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16fdd9e9f58817e4e8e1898da3e2a18e5c8f2987cb9d21.png",
+      "description": "Hayate biến đến điểm đã chọn đồng thời liên tục ném phi tiêu công kích các kẻ địch lân cận, gây sát thương vật lý và kích hoạt nội tại."
+    }
+  ]
+}

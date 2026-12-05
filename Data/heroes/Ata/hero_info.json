@@ -1,0 +1,89 @@
+{
+  "id": "ata",
+  "name": "Ata",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ata/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/71f7a36c0dd250ce0affeffcf14360f45e57c0420b4b61.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Ata",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/206f1bf38f4e3caf5dcf853618e17a1f5e57c0578a9db1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/206f1bf38f4e3caf5dcf853618e17a1f5e57c057965c71.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Ata Tân thủy thủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3016655774a3bd05fc47594e28f701075e57c0f3cada51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3016655774a3bd05fc47594e28f701075e57c0f3d9a561.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Ata Cao bồi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/868c689e18c67d02d746e4976d156cde5fbcbfe6321a31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/868c689e18c67d02d746e4976d156cde5fbcbfe6433161.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Ata Chiến Binh Hải Tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d29b048c6478a6353a2be0774c2e7f0d6596950e690ed1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d29b048c6478a6353a2be0774c2e7f0d6596950e705df1-e1718876575172.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Ata Mèo đi mưa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d80f104653426e6269277ee41c7cdba16596954d9bbbd1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d80f104653426e6269277ee41c7cdba16596954da31f51-e1718876562396.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Ata Quang vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/72b1547efd395a1ca9b3d90b8ccda4ce65969a8073c551.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/72b1547efd395a1ca9b3d90b8ccda4ce65969a807b96c1-e1718876553873.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Ata Gà mờ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/679a2a6f09c8f106fb3c0a15536aa2e96603977b5ae281.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/679a2a6f09c8f106fb3c0a15536aa2e96603977b62ac41-e1718876545556.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Ata Giao long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51109.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51109s.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Biển sâu chúc phúc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8000cd14d644ae999d3c2d32f294e4525fc55793e295f1.png",
+      "description": "Ata khi mất máu sẽ kích hoạt thanh máu ảo. Trong thời gian máu ảo còn tồn tại, hắn sẽ hồi lại phần máu ảo đó dựa trên sát thương gây ra."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đạp sóng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d36cf53cb28bba9a11b33214c7d39c385fc5579e160131.png",
+      "description": "Ata tung người lên rồi rơi xuống vị trí chỉ định lần 1 gây sát thương vật lý. Kế đó hắn nhảy thêm một lần nữa gây sát thương tương tự và làm choáng địch. Trong thời gian này Ata sẽ miễn khống chế."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Bá vương trảo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/792bcf4c2650cdaed77bff58f54d1c9c5fc557a8c73721.png",
+      "description": "Ata vung mỏ neo xương cá vào kẻ địch phía trước gây sát thương vật lý và làm chậm địch, đồng thời kéo chúng một đoạn ngắn. Nếu mỏ neo đâm trúng địa hình, Ata sẽ lướt tới địa hình và lôi theo toàn bộ những kẻ trên đường lướt, gây sát thương vật lý và làm choáng địch."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thuyền bạch tuộc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/adb8e14105515c873579f40bf98380e55fc557b35bcb01.png",
+      "description": "Ata triệu hồi ra con thuyền khổng lồ trong 4 giây khiến các tướng hai phe không thể vượt qua và lập tức gây sát thương vật lý lên những kẻ địch trước mặt. Khi tung chiêu Ata sẽ miễn khống chế, và kích hoạt lần nữa sẽ huỷ chiêu."
+    }
+  ]
+}

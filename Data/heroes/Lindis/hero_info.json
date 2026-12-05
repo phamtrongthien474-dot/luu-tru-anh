@@ -1,0 +1,95 @@
+{
+  "id": "lindis",
+  "name": "Lindis",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/lindis/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4b2928793044600d4ca60ec95fb31f205a73d88927ca01.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Lindis",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/741faa9b25ae476cda4ade9402d9498f5a617bf350b501.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/741faa9b25ae476cda4ade9402d9498f5a617bf35f64e1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Lindis Thám Tử Tư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e136ed5ca549503dc0c955fc291820c5a617c08599451.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e136ed5ca549503dc0c955fc291820c5a617c086a6da1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Lindis Quang thánh tiễn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a674ac1c60af29c4e5bd432d78c4ef9a5bc5a7e0bc2fa1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a674ac1c60af29c4e5bd432d78c4ef9a5bc5a7e0c33fb1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Lindis Nữ vương pháo hoa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/62a0f4b0b68ed6423c639c5f75f9d5c05d10855cf01f31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a6c1afaf890d1b23a905eef9453d751e5d10855d038a91.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Lindis Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9ce5b62537a37dc4c53122f62ed9216f5ed4c05087c9d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9ce5b62537a37dc4c53122f62ed9216f5ed4c05096ad01.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Lindis Dạ tiệc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d3a5b191ed49c4171b31a0a77572516e5fa8b88d580571.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d3a5b191ed49c4171b31a0a77572516e5fa8b88d676151.png"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Lindis Đặc vụ thần thám",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/62e9bb776c57613f1d0c95d9e8a03a6265951d95bfdc61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/62e9bb776c57613f1d0c95d9e8a03a6265951d95c75411-e1718878379257.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Lindis Đồng phục Shihakusho",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/74e91c448db52918da58afdf38424a7f65951e0793e951.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/74e91c448db52918da58afdf38424a7f65951e079b53b1-e1718878372804.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Lindis Linh Hoa tiễn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/17709.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/301779head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Phục kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5655f3a63b12b4fb6323c81f899ee785a61c0669e8f71.png",
+      "description": "Nội tại: Di chuyển giữa các bụi cỏ giúp Lindis tăng tốc chạy thoáng chốc, đồng thời khiến đòn đánh thường kế tiếp bắn hai lần, mỗi lần gây thêm sát thương vật lý."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Nguyệt Quang",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3af16fdd29f8abb9ef6ba8df82cf005a5a61c0c835c0e1.png",
+      "description": "\"Nội tại: Đòn đánh thứ 3 trúng cùng mục tiêu sẽ gây thêm sát thương vật lý.\n\nLindis triệu hồi mặt trăng giúp soi sáng xung quanh và phát hiện kẻ địch trong 5 giây, tối đa dự trữ 2 điểm cộng dồn.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Nguyệt Vực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50239f9433a5b986616eea9c275efb155a61c115efca01.png",
+      "description": "Lindis tạo ra một cái bẫy tồn tại tối đa 2 phút tại điểm đã chọn. Khi tiếp xúc với kẻ địch chiếc bẫy sẽ làm mục tiêu lộ diện đồng thời bộc phát tạo ra một vùng\n\nlàm chậm tốc chạy và gây sát thương vật lý sau thoáng chốc. \n\nLindis tối đa dự trữ được 2 bẫy. Những chiếc bẫy này nếu không bị kích hoạt bởi kẻ địch sẽ trở nên tàng hình sau 2 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Nguyệt Ảnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4dc8f451d8703c7444fa829f9e81e3b75a61c15bc637d1.png",
+      "description": "Lindis triệu hồi ảo ảnh tấn công kẻ địch, gây sát thương vật lý kèm các hiệu ứng trên đòn đánh. Lindis có thể dự trữ tối đa 5 ảo ảnh, và thời gian hồi giữa hai lần dùng ảo ảnh liên tiếp là 2 giây."
+    }
+  ]
+}

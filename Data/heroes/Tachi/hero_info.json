@@ -1,0 +1,101 @@
+{
+  "id": "tachi",
+  "name": "Tachi",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/tachi/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea94a6f76e867283974c8ced9d3aa2c5658d3150230cf1.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Tachi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_8c3022ef9a08c13742633d33ff24bbc7658d3166d78f4.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ec0a81792c19067b2fa4c1be12df1f85658d31672d2391-e1718875866325.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Tachi Lãng khách",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_0e28c84bf5154f4510bf3adefb7334bf658d368ca2aef.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e08fcfd16f1efc71019125d8a975f12a658d368d212661-e1718875847415.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Tachi Đao khách vô tình",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_aeec226c42fab3cb6fbc2b81a63691e8658d31adbf28c.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/df6333d7fabc4db3d6c6b0f5bd84504a658d31ae6f8751.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Tachi Xích long hỏa diệm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_4670a85788dbf295b19d79525925c8c4658d31d7bdfae.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6b61831c0096b7692017889a464f81a2658d31d83f4ec1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Tachi S-Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54204-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305424head.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Tachi Thần phong Hộ vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54205.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54205s.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Tachi Hỗn mang đao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54206.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54206-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Tachi Cần thủ Cyborg",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54209.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305429head.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Tachi Đao Khách Trừ Yêu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/54210.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3054210head.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Tachi Benimaru",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/54211.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/3054211head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Phong Ấn Của Rồng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7cd9b58e1e970271f44dc228c6e26903658d3631467ef1-1.png",
+      "description": "Nội tại: Tachi giao tranh với kẻ địch (tướng hoặc quái to) và tạo sát thương thì đồng thời cũng tỏa ra long khí lên mục tiêu gần bản thân nhất - gây sát thương vật lý. Lúc này Tachi được hồi máu đã mất và tăng tốc. Khi 4 dấu ấn đều nhận được năng lượng, phong ấn sẽ khai mở giúp Tachi tăng tốc đánh và lá chắn tương đương máu tối đa. Khi mở phong ấn, tất cả sát thương của Tachi đều là sát thương chuẩn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Long phá",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8c0817f6168d5f00a608560cbdec891e658d3644a84361-1.png",
+      "description": "Long Phá (chưa mở phong ấn) Tachi chém ra đao khí gây sát thương vật lý và làm chậm. \n\nLong Sát (mở phong ấn) Tachi tụ lực 1 giây rồi chém ra đao khí (tụ lực được miễn khống) gây sát thương chuẩn. Dưới trạng thái này 3 đòn đánh thường đầu tiên trúng đích sẽ khiến sát thương của đao khí tăng thêm."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Long Bộ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2e2b94c4fcace09d3572a62527d454df658d362a164811-1.png",
+      "description": "HTachi lướt về phía trước gây sát thương vật lý đồng thời khi kết thúc sẽ xoay tròn chém gây lượng sát thương như trên lên các mục tiêu trong phạm vi. \n\nDưới trạng thái mở phong ấn, 3 đòn đánh thường đầu tiên trúng đích sẽ khiến chiêu này giảm hồi chiêu. Chiêu 1 trong khi tụ lực có thể dùng chiêu này để đổi vị trí nhưng bù lại sẽ mất đi sát thương."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Long Toái",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/82f13998234732299acdfc3887efeb8d658d364f9a90e1-1.png",
+      "description": "Tachi nhanh chóng biến trên đầu đến vị trí mục tiêu và tung ra 2 đòn thập tự trảm. Mỗi luồng đao khí gây sát thương vật lý và làm chậm mục tiêu. Lần vung đao thứ 3 sẽ khiến tất cả mục tiêu trong phạm vi phải chịu sát thương vật lý. \n\nKhi đáp đất Tachi lập tức được mở phong ấn."
+    }
+  ]
+}

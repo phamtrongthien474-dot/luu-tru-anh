@@ -1,0 +1,101 @@
+{
+  "id": "allain",
+  "name": "Allain",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/allain/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3aa1f0f335f87801117dbfa1d69b072b5ef1f1c297fe21.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Allain",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0ca908065803d3600f0faa0dd7ac14d5ef1fa859abe71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0ca908065803d3600f0faa0dd7ac14d5ef1fa85a63c51.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Allain Kirito Hắc kiếm sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f7696367c10acf27c7b75ce22bf5a8f05f08440a7d0f11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f7696367c10acf27c7b75ce22bf5a8f05f08440a8ccb31.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Allain Kirito",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/821ef914d9346290ddd89ab4ed1c42e06597b5bc3abaa1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/821ef914d9346290ddd89ab4ed1c42e06597b5bc427a51-e1718876288433.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Allain Tuyết sơn song kiếm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1109d7bdf77baf0db232abf75ff311ff6597b5c8b88f41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1109d7bdf77baf0db232abf75ff311ff6597b5c8c07fd1-e1718876276449.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Allain Thần mặt trời",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/36fbde93b33fe7b41daa4c48a12a479b6597b5d7cec291.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/36fbde93b33fe7b41daa4c48a12a479b6597b5d7d63761-e1718876263314.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Allain Bạch kiếm sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/604d54f91b1f1fe124ef87f8ef45dcd56597b5e5579ea1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/604d54f91b1f1fe124ef87f8ef45dcd56597b5e55f2ec1-e1718876230469.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Allain Hạo thiên khuyển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ff08d779b758b3bbb5b7e2d23524ec296597b5f0602051.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ff08d779b758b3bbb5b7e2d23524ec296597b5f0677b91-e1718876219624.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Allain Tình yêu nổi loạn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/773e7f43af6633d471715a4e9b07d06b65b3808d226171.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/773e7f43af6633d471715a4e9b07d06b65b3808d29fc71-e1718876209809.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Allain Lân sư Vũ thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53708.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53708-1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Allain Cẩm y vệ Xích Hổ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53709.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305379head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Kiếm gầm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7789135118fa5c462d8bb84286ae12125ef1f471d61203.png",
+      "description": "Nội tại: Đòn đánh thường của Allain có hiệu ứng đột kích. Tung đón đánh thường và Kiếm lưu n gân trúng tướng đích sẽ giúp tăng Xuyên giáp và Xuyên giáp phép. Đạt đủ số lần đánh trúng địch sẽ giúp bản thân hồi máu."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Kiếm lưu ngân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ee1af6309a0779291bc62905134cbbb5ef1f961e15801-1.png",
+      "description": "Gây nhiều lần sát thương và hất tung địch."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Kiếm toả mệnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f58937ccb405488543127fa5ba25f93a5ef1fa2188c431-1.png",
+      "description": "Allain vung kiếm lướt theo hướng chỉ định và gây sát thương vật lý lên những kẻ địch trên đường lướt và làm chậm chúng."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Kiếm tất sát",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c3339f412a7e0b1cb93b049ac24712165ef1fa73195831-1.png",
+      "description": "Allain lập tức biến mất và khóa 1 tướng địch. Sau 1.5 giây, hắn phóng xuống vị trí kẻ địch và gây sát thương chuẩn trong phạm vi."
+    }
+  ]
+}

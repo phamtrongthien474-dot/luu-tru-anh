@@ -1,0 +1,131 @@
+{
+  "id": "yorn",
+  "name": "Yorn",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/yorn/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/44086d0bc26a170b21038a7cbf9413365c4938b95b2f91.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Yorn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/212b5120d63099d26da82b8ff1ed11875c49389ad616a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/212b5120d63099d26da82b8ff1ed11875c49389add4971.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Yorn Cung thủ bóng đêm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9ea6a9052c3398efcd4b8bc75fe3ae305c4938fe3f06c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9ea6a9052c3398efcd4b8bc75fe3ae305c4938fe459111.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Yorn Đặc Nhiệm Swat",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f914edcbee62195744b603b1b22a355d59c6227d5fab81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/60315c4d2109aef556ad2b3f425c977859c622a9c93d21.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Yorn Thế Tử Nguyệt Tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d1ed3f5e5ec0571aadb78a6f250f8c465a5837bced14f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/31c9c51abdc9e81332054eba6cf207745a5837bd0932c1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Yorn Long thần soái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19940bfcf0a81d06f2d9bee52780782f5c6240ad5d6e31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19940bfcf0a81d06f2d9bee52780782f5c6240ad64d7a1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Yorn Nam thần Giáng sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d20a60d620a9ae6479e6b546b9eb36e75e413c80a4dfd1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d20a60d620a9ae6479e6b546b9eb36e75e413c80b0c381.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Yorn Soái ca học đường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/e087c5a29ee197430a7e44819c1780485fbb6e3ebed37.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c1798ce4745268e778961de7b3c4bf315fbb6e3fcc2691.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Yorn Thần Thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5d3edf223004f53466f8f5410553ca576116cb58c9c7b1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cb3b27724593d2803c7a79c6bcebd0366116cb595c88e1.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Yorn Vệ Binh ngân hà",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a79fb285e2f307d974f35e75b79e87d6593c2bac65971.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a79fb285e2f307d974f35e75b79e87d6593c2bacf8281-e1718879599781.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Yorn Soái ca bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/afd046cf28ff938fcc17ecaa91baf4b86593c3cb54b841.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/afd046cf28ff938fcc17ecaa91baf4b86593c3cb5c0fb1-e1718879591269.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Yorn Lục nguyệt cung",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e28561d73053e73e3945700f16a122886593c44d6808b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e28561d73053e73e3945700f16a122886593c44d6fc9f1-e1718879578914.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Yorn Phá Vân tiễn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6f8581c8faede130c4367058230757436593c50200f2b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6f8581c8faede130c4367058230757436593c50208a551-e1718879568785.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Yorn Ký giả diệu kỳ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Yorn-Ky-gia-dieu-ky.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Yorn-Ky-gia-dieu-ky-1.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Yorn Conan Edogawa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11215.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011215head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Yorn Thương nhân Sa mạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11216.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011216head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Vô tận tên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aa96e30c88b285f5516964dafa2b7332583f9719003581.png",
+      "description": "\"Nội tại: Sau khi dùng chiêu, hoặc đánh thường 5 lần, Yorn bắn ra 7 mũi tên tầm xa công kích kẻ địch trước mặt gây sát thương vật lý và 1% máu tối đa kẻ địch sát thương chuẩn mỗi đợt. Lính, quái và trụ nhận nhiều sát thương vật lý hơn.\n\nSau khi dùng chiêu, Yorn tăng 30% tốc chạy trong 0.5 giây\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tên nổ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/453285b62a7c798941bdd9d641b5de92583f977907f001.png",
+      "description": "Yorn bắn một mũi tên nổ đến vùng chỉ định gây sát thương vật lý đồng thời khiến nạn nhân bị choáng."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Mưa tên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e890c128ee2533190bfdb6a4f7f2de37583f9799b1c8f1.png",
+      "description": "Yorn triệu hồi một vùng đặc biệt liên tục bắn phá kẻ địch bên trong, gây sát thương vật lý. Đòn đánh tiếp theo kích hoạt nội tại Vô tận tên."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Tên thần",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6d9603dd33ea12aaecc52ad81a480907583f97b0364911.png",
+      "description": "\"Yorn bắn một mũi tên cường hóa đến một mục tiêu gây sát thương vật lý lên tướng địch đầu tiên trúng phải, kèm theo lượng máu đã mất của mục tiêu thành sát thương phép thuật (tối đa 1000 sát thương lên quái).\n\nĐòn đánh sau đó kích hoạt nội tại Vô tận tên.\""
+    }
+  ]
+}

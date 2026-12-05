@@ -1,0 +1,107 @@
+{
+  "id": "max",
+  "name": "Max",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/max/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18000_B52-1.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Max",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18000_B52.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301800head_B52.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Max Hiệp Sĩ Nhí",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7b9bb21685a5208f40b5bf97ef1131f35abc9f99851a11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7b9bb21685a5208f40b5bf97ef1131f35abc9f998bc4e1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Max Găng Tay Vàng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aae68341887df1c9f1ad9b5864fe2e4e5b1f97f127d831.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aae68341887df1c9f1ad9b5864fe2e4e5b1f97f1306f71.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Max Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/524d932ad27fc6aa146bd17149c4be735e413be4ef3661.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f340830ad736f4977f18ea824fbc2bbb5e413be50a1471.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Max Thần đồng sinh hóa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3bfbdf0aee8071ea06375ef62fed194e5ed4c22d19d7d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3bfbdf0aee8071ea06375ef62fed194e5ed4c22d2d6d81.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Max Tiểu King Kong",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a3e2ff0824025d48426bbab8c94fe0ed65951e9b3a6ce1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a3e2ff0824025d48426bbab8c94fe0ed65951e9b4215a1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Max Chuyên gia đập hộp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b5571e8805afb8ec5678fb470da5993a65951ed6032901.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b5571e8805afb8ec5678fb470da5993a65951ed60af211-e1718878225117.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Max Thần thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0f1d185aa82623a8636f963ff277d2c265951f3cd7e881.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0f1d185aa82623a8636f963ff277d2c265951f3cdf8991-e1718878245902.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Max",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Max-Khong-treu-ban.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Max-Khong-treu-ban-1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Max Trà chanh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18009-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301809head-1.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Max Người đưa thư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/18010.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3018010head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Điện tích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/692d921e37648eda16e87791f4eb119b5abdee6eb6fe21.png",
+      "description": "Mọi sát thương của Max khiến các mục tiêu rơi vào trạng thái Điện tích, chịu sát thương chuẩn mỗi giây. Suốt thời gian này, khả năng hồi phục của nạn nhân bị giảm đi"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tay bán dẫn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e6d4c4ec181f0f224e6458bb331c41ee5abdef27ed5691-1.png",
+      "description": "Max vươn đôi tay máy xoay tròn tấn công kẻ địch lân cận, gây sát thương vật lý. Mỗi nạn nhân trúng chiêu giúp Max nhận tốc chạy."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Động cơ cao thế",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f6aca329860e80b70c06c9b2a0f6fda5abdef6c089191.png",
+      "description": "Max nhảy vọt qua mục tiêu và giật điện khiến nạn nhân bị choáng trong thoáng chốc, đồng thời Max tự tạo cho bản thân một lá chắn điện từ giúp tăng miễn thương. Chiêu thức có thể tung lần nữa sau 4s"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ra đa đạn đạo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7736387e470db99ef985b7c3a581b6b05abdefc6721d01.png",
+      "description": "Max kích hoạt Ra-đa quét kẻ địch, giúp phát hiện mọi tướng địch đồng thời ngắt quãng quá trình biến về của chúng. Kích hoạt lần 2 để chọn mục tiêu tướng địch. Sau đấy, Max liền cất cánh bay vút đến tấn công nạn nhân, gây sát thương vật lý kèm hiệu ứng đẩy lùi.\n\nSau khi đáp xuống Max nhận lá chắn điện từ giúp tăng miễn thương và kháng hiệu ứng, đồng thời tạo ra một vùng Điện Tích khiến những kẻ địch lân cận liên tục chịu ảnh hưởng trạng thái này. Suốt quá trình bay Max có thể kích hoạt lần nữa để hạ cánh, vẫn hưởng lá chắn điện từ\""
+    }
+  ]
+}

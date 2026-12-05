@@ -1,0 +1,83 @@
+{
+  "id": "iggy",
+  "name": "Iggy",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/iggy/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b4563fbfd5756caeea04b7ef488ee39f60fffd803e9ab1.jpeg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Iggy",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ac7db04e9ac98ca09584ce0b326d28260feffae629381.jpeg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ac7db04e9ac98ca09584ce0b326d28260feffae703b91-e1718875984116.jpeg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Iggy Tiểu Hoàng Đế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1ee7a5cedccfc5c0fd26c3ae90d50ff961001eafa2b841.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/98a09df1429833f936ba2c9c0f70296d61001eb02361d1-e1718875970500.png"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Iggy Thần Miêu thiếu chủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5d04b6838f300622ecd121f9f6965c5a6597b4d51ed471.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5d04b6838f300622ecd121f9f6965c5a6597b4d5263751-e1718875958111.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Iggy Bạch hồ ly",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ece94f35cc272aa7525d280d690ed6c6597b4df1ea3a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ece94f35cc272aa7525d280d690ed6c6597b4df261f11-e1718875945379.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Iggy Tiếng thét Hỗn mang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/53805.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/53805s.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Iggy Rimuru Tempest",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53806.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305386head.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Iggy Đại chiến bùng nổ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53807.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305387head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Điểm Hỏa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fa19d3fd1f2f8210a7f25dc35bdfc6e560feff5450d5e1.png",
+      "description": "Iggy có 5 nội năng và mỗi 4 giây hồi 1 nội năng (chịu ảnh hưởng cơ chế hồi chiêu) đồng thời chỉ có chiêu 1 hao nội năng. Khi bật chiêu 2 và dùng chiêu này đấnh trúng tướng địch, Iggy sẽ khiến mục tiêu bị cháy và lộ diện trong vòng 5 giây. Ngoài ra nếu trong thời gian này Iggy tung chiêu đánh trúng kẻ địch bị cháy, bản thân hắn sẽ được hồi 1 nội năng."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Hỏa Vũ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e3500c0fbf9591faba7aaab9b8712d6c60fefbecc20e11.png",
+      "description": "Iggy mỗi 0.75 giây oanh tạc ma pháp bùng nổ vào vị trí mục tiêu. Ma pháp bùng nổ gây sát thương phép trong phạm vi 3m. Kẻ địch đứng trong trung tâm vụ nổ bán kính 1.5m sẽ phải chịu sát thương phép. Hồi chiêu trong 3 giây."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hỏa Tốc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/92f4da3f04aaa4919d893c6c65ee30b660fefeb53a2e21.png",
+      "description": "Iggy tiến vào trạng thái tăng tốc chạy giảm dần, sẽ chuyển thành đạn lửa khóa cứng mục tiêu rồi kích nổ. Trong thời gian này bắn trúng sẽ khiến mục tiêu bị đẩy lùi và gây sát thương phép. Tiếp theo, kích nổ trên người mục tiêu và gây sát thương phép trong phạm vi."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hỏa bạo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fb50e93ba4a478abc1c5e778a0e4fa6960fefeeed958d1.png",
+      "description": "Sau khi vận chiêu, Iggy tung đôi mắt hủy diệt oanh kích vào vị trí kẻ địch. Chiêu thức sau khi bùng nổ gây sát thương phép trong phạm vi. Chiêu có thể tích lũy, mỗi lần tung chiêu sẽ mất 1 thời gian giãn cách và chịu ảnh hưởng cơ chế hồi chiêu."
+    }
+  ]
+}

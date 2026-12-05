@@ -1,0 +1,113 @@
+{
+  "id": "ishar",
+  "name": "Ishar",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ishar/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1009dcdfe78de2f6bc7fbdaea21cabc05df2198341d451.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Ishar",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1009dcdfe78de2f6bc7fbdaea21cabc05df21983343f81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1009dcdfe78de2f6bc7fbdaea21cabc05df2198341d451.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Ishar Giấc Mơ Ngọt Ngào",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/911055a5c16f08080b064f197873fe695df21a51d0bda1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/911055a5c16f08080b064f197873fe695df21a51dfa7b1-e1718876776288.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Ishar Tiểu thư kẹo ngọt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fa4b30e9ecb9a9ba2ab5b52ddd0840dd5e4534bbd0e201.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fa4b30e9ecb9a9ba2ab5b52ddd0840dd5e4534bbdfa191.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Ishar Tiểu thư gấu trúc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/36b541fc1608964140002bbef7f9359e5ed4c8aaed46a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7efac59f6d422769e8ee3d824dc374f5ed4c8ab091581.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Ishar Quận chúa sông Nile",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bfe6e38ea15d6823868c208cb2ae4eb36597bbfb011131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bfe6e38ea15d6823868c208cb2ae4eb36597bbfb08ac11-e1718876765867.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Ishar Rồng bé bự",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/97034ad3bfccdebcee2e1591a70182c56597bc79e46c71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/97034ad3bfccdebcee2e1591a70182c56597bc79ebd721-e1718876756670.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Ishar Gián điệp hacker",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ff0854eb742279a3ee2c1f3714f8ed86597bce8a75461.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ff0854eb742279a3ee2c1f3714f8ed86597bce8af1c71-e1718876747848.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Ishar Lễ hội ma quái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e1d51de96758873309223cd82ca498a36597bd57e1c3b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e1d51de96758873309223cd82ca498a36597bd57e98d61-e1718876737777.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Ishar Tiểu thư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52607.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305267head.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Ishar Capoo Boom",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52610.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052610head.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Ishar Đoàn trưởng tạp kỹ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52611.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052611head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Ishar Thuật Sư Săn Thẻ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52612.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052612head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Tí Nị",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cdf3e02c041839a7e26f3b3db9fa78055df21682c6e401.png",
+      "description": "Nội tại: Ishar tự động triệu hồi Tý Nị trợ chiến. Tý Nị có lực công kích, máu, giáp và giáp phép tính theo sát thương phép của chủ nhân và tự động bám sát Ishar."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đá Ma Thuật",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fbe74078d6ca3865e08700b9d20aea4a5df216904bddf1.png",
+      "description": "Ishar bắn ra 1 viên đá ma pháp gây ra sát thương phép lên địch trên đường bắn. Nếu bắn trúng 2 tướng địch chiêu này sẽ được cường hóa. Viên đá bắn trúng nạn nhân đầu tiên sẽ dựng lên nấm hương sau lưng mục tiêu và phát nổ gây sát thương phép.\n\nTí Nị: Chạy nhanh đến tấn công mục tiêu đầu tiên bị trúng đá ma pháp; nếu kẻ trúng đòn là tướng địch lẻ sẽ bị Tí Nị sẽ nhảy vồ đến đánh khiến tướng địch phải chịu sát thương phép."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Khiên Ma Thuật",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5463778f68959cf5e596c8d1cf482a7c5df217aa3a0691.png",
+      "description": "Ishar nhận được 1 tấm lá chắn chặn sát thương trong và tăng tốc chạy. \n\nTí Nị: Lập tức quay về bên cạnh chủ nhân và hất tung địch xung quanh Ishar và làm chậm."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Sa Bàn Ma Thuật",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/234c0c620162c0e98103c774edfdd8b55df217f2bc7051.png",
+      "description": "Ishar triệu hồi 1 lồng ma thuật khiến hình thành 1 kết giới giam giữ kẻ địch.\n\nTí Nị: Lập tức nhảy vào mục tiêu trong lồng ma thuật, khi đáp đất gây sát thương phép."
+    }
+  ]
+}

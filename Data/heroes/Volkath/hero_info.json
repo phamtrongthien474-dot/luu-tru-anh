@@ -1,0 +1,95 @@
+{
+  "id": "volkath",
+  "name": "Volkath",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/volkath/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/219b09a656af5274629409109ea2802d5d9472fe58bd81.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Volkath",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16727f5198e91db68433cb19b8bacc785d9479be738231.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16727f5198e91db68433cb19b8bacc785d9479be7a7731-e1718876925604.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Volkath Dạ Huyết Tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dc592b232cf9e3ecaace99a5d2ec392b5d947c5a8c10a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dc592b232cf9e3ecaace99a5d2ec392b5d947c5a92d961-e1718876908730.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Volkath Ma kỵ tử sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/61573ec523ca20cbcdc03b971838b94c5ed4c787aa1161.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/61573ec523ca20cbcdc03b971838b94c5ed4c787b8cc91.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Volkath Xung thiên thần tướng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/934c76582cdf7e90be9aa02d9c44ef646597c20d7e2e81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/934c76582cdf7e90be9aa02d9c44ef646597c20d856e21-e1718876892314.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Volkath Tư lệnh viễn chinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/03cd068c8aa38a7b7aa2cd8ce75ff6fb6597c26ded7d41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ab715dba1222c9c76657d03207cdf846597c26e00d881-e1718876881787.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Volkath Chiến thần Ai Cập",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eca098cefdabb5076debdb307d5481576597c2a67baa81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eca098cefdabb5076debdb307d5481576597c2a6831d61-e1718876867685.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Volkath Hắc kỵ thời không",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5f4c66a274b3a17d6bb74c8fdb9f6d46597c2f4a0d621.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5f4c66a274b3a17d6bb74c8fdb9f6d46597c2f4a87781-e1718876856762.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Volkath S - Quang vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52907.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52907-1.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Volkath Ma ảnh thần đao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52908.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305298head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ma Quân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9028882e6992247c2b75ab54d32e57805d947669674a81.png",
+      "description": "Volkath gây sát thương lên mục tiêu sẽ cộng dồn ấn ký ma quân, tích lũy đủ 4 tầng sẽ nổ tung gây sát thương vật lý đồng thời giúp Volkath nhận được lá chắn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Bá Vương Trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c8093b107821625255838756fab77e705d9476cc2d7ed1.png",
+      "description": "Volkath vung đao chém ngang gây sát thương vật lý lên địch trong phạm vi xung quanh, nếu đánh trúng mục tiêu dính ấn ký ma quân, hắn sẽ gây thêm sát thương và làm choáng."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Bá vương trảo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c6a9214656bf8ca09288125263c29bcf5d9477363544a1.png",
+      "description": "Volkath tung Bá vương trảo gây sát thương vật lý lên tướng địch khiến mục tiêu bị làm chậm thoáng chốc và đánh dấu mục tiêu, suốt thời gian này nạn nhân sẽ bị lộ diện. Trong lúc còn bị đánh dấu, Volkath có thể tái kích hoạt chiêu để biến đến cạnh mục tiêu và gây sát thương theo máu nạn nhân đã mất thành sát thương vật lý. Nạn nhân chịu đánh dấu bị hạ bởi chiêu này sẽ khiến Volkath lập tức hoàn tất thời gian hồi chiêu Bá vương trảo."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Bất tử ma thân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e7e996a58f8e328e7109d1bf45d14b345d9477eee21181.png",
+      "description": "Volkath triệu hồi sức mạnh hỗn mang giúp thoát khỏi các trạng thái khống chế đang gánh chịu và nhận miễn thương, đồng thời trở thành kỵ sĩ, khiến các đòn đánh thường gây thêm sát thương vật lý trong phạm vi hình tròn. Suốt thời gian này Volkath có thể tái kích hoạt chiêu để đẩy lui địch xung quanh và gây sát thương vật lý đồng thời biến thành Chúa tể hắc ám.\n\nSau khi biến thân Volkath được tăng tốc đánh, tốc chạy và được bất tử. Khi bất tử kết thúc Volkath sẽ được hồi máu. \n\nMa uy: trong trạng thái kỵ sĩ, mỗi đòn đánh thường trúng tướng địch sẽ cộng dồn 1 tầng ma uy, tối đa 3 tầng. Mỗi tầng ma uy sẽ giúp Volkath kéo dài thời gian bất tử."
+    }
+  ]
+}

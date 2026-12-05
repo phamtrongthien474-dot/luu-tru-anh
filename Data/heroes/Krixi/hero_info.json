@@ -1,0 +1,137 @@
+{
+  "id": "krixi",
+  "name": "Krixi",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/krixi/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7f04b1fd7f0520dd1ccbd1caad6faf1a5847d3f72e85b1.png",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Krixi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3fa6fb1c1695570e79df259229e7a6c9583ff18bcefb91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3fa6fb1c1695570e79df259229e7a6c9583ff18becc9f1.png"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Krixi Công chúa Bướm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b4bc153a67afaf90f4cec132ef3f55ff583ffbfbd5a141.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ecbf4af52d7e8dea8fd35e7cca7cd1f6583ff206709f51.png"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Krixi Xứ Sở Thần Tiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eeee1e5428969d0bdc7649dd95bcf39859225ea207a7b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eeee1e5428969d0bdc7649dd95bcf39859225ea21af4f1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Krixi Tiệc Bãi Biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bf70da385602cfc9d019fa1f7651a4fb5a0a94c5541041.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bf70da385602cfc9d019fa1f7651a4fb5a0a94c564d271.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Krixi Cô Tiên Thỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4d0e81fea06cfcdad9b9988f6cff8ba15a94d2ec3c4d01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4d0e81fea06cfcdad9b9988f6cff8ba15a94d2ec49f581.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Krixi Phó văn nghệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/512415c2ebfc9856de7dd6681f145fc25c0def6e150751.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/512415c2ebfc9856de7dd6681f145fc25c0def6e1c8c71.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Krixi Tiểu yêu nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0ab9d8f555dceb3b5f4f64a2e4a1df175d9d595edbf661.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0ab9d8f555dceb3b5f4f64a2e4a1df175d9d595ee2f8c1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Krixi Hồ Thiên Nga",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10607.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10607s.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Krixi Thần Thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e429fe77c51a1f5548e794d3f2371f46116b71af30ba1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/584afa74f2a1450aff2aec8b8a3aff8c6116b71b067c31.png"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Krixi Thủy Thủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10609.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10609s.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Krixi Terrible Tornado",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10611.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10611s.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Krixi Nàng tiên nổi loạn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12642d4a10679f5d3f4868e3b056f8796593f42ba2f891.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12642d4a10679f5d3f4868e3b056f8796593f42bd37a01-e1718879849250.png"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Krixi Quán quân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_f0193048564284709c368501837141036593f445d281b.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4f05de20cdb30be277fde6df15efc2716593f447896d01-e1718879838200.png"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Krixi Phù thủy thời không",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10620.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10620s.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Krixi Uyên Ương Mộng Điệp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10621.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10621-1.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Krixi Kimono",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10618.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3010618head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Tung cánh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7abdce75ba41db1cd1885528a94333b9583f8f0c775cf1.png",
+      "description": "Nội tại: Khi tung kĩ năng trúng đích, tốc chạy của cô sẽ được tăng lên trong thời gian ngắn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Bướm ảo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3fd35932afa8ccd33d19b5d76cb7828e583f8f2b47aab1.png",
+      "description": "Krixi tung ra một ảnh ảo bươm bướm bay đi bay về gây sát thương phép mỗi lượt. Mỗi đơn vị trúng đích sẽ giảm sát thương lên các đơn vị sau đó, tối đa giảm còn 40%."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Bão lá",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7444475377539d29711d05b3052d1ba583f8f4e924891.png",
+      "description": "Krixi kêu gọi sức mạnh thiên nhiên tấn công kẻ địch, hất tung chúng và gây sát thương phép."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Mưa sao băng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/87193cc0086f381baa431a3c5fa00789583f8f72544741.png",
+      "description": "\"Trong vòng 5 giây, Krixi gọi xuống mưa sao băng công kích kẻ địch lân cận, gây sát thương phép mỗi lần rơi trúng. Mỗi kẻ địch chỉ có thể bị trúng tối đa 4 lần. \n\nKrixi được tăng tốc chạy khi đang sử dụng chiêu cuối.\""
+    }
+  ]
+}

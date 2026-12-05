@@ -1,0 +1,131 @@
+{
+  "id": "alice",
+  "name": "Alice",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/alice/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9dd8e24c0fbad107475f6e31f5e36365847d373da15b1.png",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Alice",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b84b7e2b3f71361cc8d0178afb6696e58462fa58e8e01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b84b7e2b3f71361cc8d0178afb6696e58462fa5aeb001.png"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Alice Nhà chiêm tinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4994ed2f082a8bc5a271789f5629e0e058462f5b2a9391.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4994ed2f082a8bc5a271789f5629e0e058462f5b49ff31.png"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Alice Bé Gấu Tuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17c8dcdbde640ff14cfef0e8ee13db7c5b7d4a304c6541.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17c8dcdbde640ff14cfef0e8ee13db7c5b7d4a30541461.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Alice Xứ sở thần tiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48c5b767c0caaf9d1968232e19e6a9b95bfd1e68344c51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48c5b767c0caaf9d1968232e19e6a9b95bfd1e6839df51.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Alice Dạ hội",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5a14bb7c1cc1cf826fe3ace528cefd55ec8fd65dfb951.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5a14bb7c1cc1cf826fe3ace528cefd55ec8fd65f22391.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Alice Tiểu quỷ bí ngô",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/8405fe562ae1c3552b69e5f1160c867d5fbb6f364aa44.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1f7be320b0091cf21c5495a08ac8d3d65fbb6f376bb3b1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Alice bé du xuân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d35d103b35d1e9fa53bc9425697fc3016116ca28b8d8e1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a4e0a4a11ad4fe732cc9eaf283dddf266116ca293a7e01.png"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Alice Phi hành gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11802.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301182head.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Alice Tiểu tiên tử",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b768c6f75bb06cca1030589b56f69ce5659518b36694e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b768c6f75bb06cca1030589b56f69ce5659518b36e6d21.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Alice The Butterfly Mansion Girl",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/11810.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3011810head.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Alice - Eternal Sailor Chibi Moon",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce992e78104ead9f8af6d0596a68463b659518d9a4e071.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce992e78104ead9f8af6d0596a68463b659518d9acaf51.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Alice Xứ sở diệu kỳ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cf10b9f467d59666080b94fa188e26f7659518e7e68961.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cf10b9f467d59666080b94fa188e26f7659518e7edef11.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Alice Ốc quế tinh nghịch",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/11817.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/11817s.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Alice Quân nhạc Athanor",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11808.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301188head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Alice Tiên nữ mộng giới",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11818.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011818head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Bước chân thần tốc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0213a9d195a9085109b832dc77933e45a2a5f40c2c8c1.png",
+      "description": "Nội tại: Sử dụng một kỹ năng sẽ tăng tốc chạy trong 1 giây."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Vụ nổ thời không",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7dae9062d9c83673bb8f54745789f4b45a2a5f5abdc941.png",
+      "description": "Alice gọi đến áng sáng mặt trời, gây sát thương phép và làm choáng những kẻ thù trúng chiêu."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Lá chắn thời không",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5b1f357b3ef160f07e1d8b693e66beed5a2a5f775e5311.png",
+      "description": "Alice tạo ra một lá chắn cho đồng minh và làm tăng tốc chạy của họ."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Dòng chảy thời không",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59a46dfe54127c07a40e66299b5786265a2a5fdc81f251.png",
+      "description": "\"Alice tạo ra một vùng năng lượng ma thuật, mỗi 0.5 giây gây sát thương phép, đồng thời làm giảm giáp phép và tốc chạy của các nạn nhân trong vùng ảnh hưởng. \n\nNgoài ra những kẻ dại dột bước vào vùng năng lượng này sẽ phải chịu hiệu ứng câm lặng trong 1 giây.\""
+    }
+  ]
+}

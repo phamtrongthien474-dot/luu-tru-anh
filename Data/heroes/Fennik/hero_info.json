@@ -1,0 +1,119 @@
+{
+  "id": "fennik",
+  "name": "Fennik",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/fennik/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ab3f51a9731ffa085fd56a87139b8a775860e26837e191.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Fennik",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a00ae755390f1a8fbc90b078679647295ef5e8ff15ce61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/99ed6c82e2b81364cd83f9af4f6f8c195860e29cc74741.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Fennik Nhà thám hiểm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25175f5edb65931ec15fca3b631850735860e4bd8e6aa1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25175f5edb65931ec15fca3b631850735860e4bd97ebd1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Fennik Tiệc Bánh Kẹo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de82761cc17f0a5d724c5707b50655135a06943d3698d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de82761cc17f0a5d724c5707b50655135a06943d46ec41.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Fennik Tuần Lộc Láu Lỉnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/151e378eca956606d817b91c36d6103a5fb34308489df1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4313c8230c5d3113ad60232faec60fda5ef5b2d9a3ea01.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Fennik Tay đua F1",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/008e52f285ab021c845585bc7b9ae5985ee062b5660641.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/008e52f285ab021c845585bc7b9ae5985ee062b574fd91.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Fennik Phi hành gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0dab66d19411e66fa4fa0783af1b79115fbb7ad6d661a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0dab66d19411e66fa4fa0783af1b79115fbb7ad6e5dcf1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Fennik Phi hồ ẩn sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1db6a74b4d1a58587d5fd3a6182e8801659514760dd841.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1db6a74b4d1a58587d5fd3a6182e880165951476153101-e1718879400906.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Fennik Shipper Siêu thanh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1a2d2893a11d0666ba1625c85f48d405659514ca563a31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1a2d2893a11d0666ba1625c85f48d405659514ca5d4f71-e1718879387303.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Fennik Đội đặc nhiệm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e156f2e16d0aecdbc4112bc02015c043659515342037b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e156f2e16d0aecdbc4112bc02015c0436595153427fb51-e1718879377760.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Fennik Phong Tranh Thám Xuân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/edf7e78fd28dfbbada6f6fa37da85048660397d57e8e41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/edf7e78fd28dfbbada6f6fa37da85048660397d5863961-e1718879369475.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Fennik Rối Gỗ Tinh Quái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17310.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3017310head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Fennik Cáo chiêu tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17311.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3017311head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Fennik Sứ giả may mắn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/17312.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3017312head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ná thun",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/23a00cc52342a14c30038228de5854a25860e5da849661.png",
+      "description": "Nội tại: Fennik có thể lắng nghe các chuyển động xung quanh, truy tìm và bắt dấu vết của kẻ địch, khiến chúng lộ diện trong 1 giây và có hiệu lực sau mỗi 6 giây trên cùng 1 đơn vị."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Kíp nổ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b44efe73ed49f1e2b7b31adf991386945860e5fd383411.png",
+      "description": "\"Fennik đánh dấu kíp nổ lên kẻ địch hoặc công trình và 4 giây sau sẽ phát nổ gây sát thương vật lý. Nếu đánh thường tích đủ 4 kíp nổ cũng sẽ kích nổ trước thời hạn.\n\nKhi tung chiêu, Fennik có thể lướt thêm một đoạn (không xuyên tường), nhận tăng tốc đánh và tầm đánh trong 4 giây tiếp theo. Có thể ngắt nhảy nếu như dùng chiêu 2 hoặc chiêu cuối.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Nẹt điện",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52d30ec6446a5aefea18560adec8073d59707161085f01.png",
+      "description": "Fennik lộn về trước chạm vào dịch (không bị chọn làm mục tiêu) và gây sát thương vật lý kèm làm chậm nạn nhân. Ngoài ra, hắn còn để lại 1 vệt điện tích trong 1 thời gian, gây sát thương vật lý và làm chậm nạn nhân trúng phải."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Lốc siêu thanh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/227792039c96a09c5264216583dcac1d5860e634403501.png",
+      "description": "\"Fennik ném vũ khí đến nơi chỉ định tạo ra cơn bão siêu thanh gây sát thương vật lý. Bão này tồn tại 1 thời gian, mỗi 0.5 giây gây sát thương vật lý, làm chậm và tích lũy kíp nổ lên người nạn nhân trong phạm vi.\n\nSát thương vùng trung tâm bão sẽ tăng gấp đôi so với vùng ngoài.\""
+    }
+  ]
+}

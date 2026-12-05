@@ -1,0 +1,59 @@
+{
+  "id": "ming",
+  "name": "Ming",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ming/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/58ba051be8f5ab56c0ea840ceb29c489658d529e847cf1.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Ming",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/94b141b6a7a9f000afd4997de18796e1658d53c7eda711.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/daecfe589d186ab9025962aa8e625fe3658d53c801b631-e1718875547494.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Ming Thầy tướng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56801.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ming.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Ming Đại học giả",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/56803.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/305683head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Hồi huyết trảo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/00_9435406.webp",
+      "description": "Mỗi 5 giây, đón đánh thường kế tiếp sẽ gây sát thương phép và kích hoạt hiệu ứng đánh thường trên người địch về hồi máu cho bản thân và đồng đội được liên kết. Đánh mục tiêu không phải tướng sẽ hồi máu ít hơn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Bí thuật cường hóa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ming1.png",
+      "description": "Thời gian hồi chiêu 3s - Năng lượng tiêu hao 50+5/cấp chiêu\n\nNém pháp khí để kết nối với đồng đội, nếu không trúng mục tiêu, pháp khí sẽ tự động tìm kiếm một đồng minh trong phạm vi để kết nối và tăng: 20 + 4/cấp chiêu (+10% công phép) thuộc tính tấn công chính (1 thuộc tính tấn công chính = 1 công vật lý hoặc 2 công phép) & (10 + 2/cấp chiêu)% tốc đánh.\n\nKẻ địch chạm vào sợi dây liên kết sẽ phải chịu 30/cấp chiêu (+20% công phép) sát thương phép mỗi 0.5 giây.\n\nNội tại: Bản thân nhận thêm 30 + 6/cấp chiêu công vật lý, /75 + 15cấp chiêu công phép và (7.5 + 1.5/cấp chiêu)% tốc chạy"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Bí thuật phòng ngự",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ming2.png",
+      "description": "Thời gian hồi chiêu 3s - Năng lượng tiêu hao 50+5/cấp chiêu\n\nNém pháp khí kết nối kẻ địch, nếu không trúng sẽ tự động tìm kiếm tướng địch trong phạm vi để liên kết, giảm (15 + 2/cấp chiêu)% giáp và kháng phép của mục tiêu.\n\nKẻ địch chạm vào dây xích mỗi 0.5 giây sẽ chịu 30/cấp chiêu (+20% công phép) sát thương phép.\n\nNội tại: Bản thân tăng (15 + 3/cấp chiêu)% giáp và kháng phép.\n\nKẻ địch bị liên kết bởi pháp khí sẽ lộ diện."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Bí thuật trường sinh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/33_9927194.webp",
+      "description": "Thời gian hồi chiêu 40-5/cấp chiêu - Năng lượng tiêu hao 100+20/cấp chiêu\n\nSau 0.75 giây niệm chú, Ming sẽ gây sát thương chuẩn lên kẻ địch bị pháp khí liên kết hoặc hồi phục cho đồng đội được liên kết.\n\nNếu pháp khí liên kết với một mục tiêu: Ming tiêu hao 800 (+150% công phép) + 400/cấp chiêu máu của bản thân để gây lượng sát thương chuẩn tương đương lên kẻ địch bị liên kết hoặc hồi phục lượng máu tương đương sát thương chuẩn cho đồng đội được liên kết.\n\nNếu pháp khí liên kết với hai mục tiêu: Ming hút 800 (+150% công phép) + 400/cấp chiêu máu từ kẻ địch rồi chuyển lượng máu đó cho đồng đội.\n\nTrong thời gian niệm chú nếu tất cả mục tiêu liên kết bị hạ gục, Ming sẽ được hoàn trả 70% thời gian hồi chiêu. Lượng máu Ming đã tiêu hao sẽ dần hồi phục trong 5 giây."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "bright",
+  "name": "Bright",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/bright/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0045a9d59dc140647f4fa67b446c732c5fc55919650441.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Bright",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7628c4829025419770e545fe49e6ed95fc55aa8f2cf21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4afa684bad6a0a9c3bed7199921968de5fc55aa90a4c51.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Bright Soái ca thánh điện",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/894f58b3afe16f50d9885abce55df31a5fc55abad7a101.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/894f58b3afe16f50d9885abce55df31a5fc55abae63871.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Bright Toshiro Hitsugaya",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2ed8927cdf323a69881bc1148b2acd3d6597b3a6961871.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2ed8927cdf323a69881bc1148b2acd3d6597b3a69dbfb1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Bright Khiêu chiến",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fb7d4e210f6f903bc1e01c99458308e76597b3b207f951.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fb7d4e210f6f903bc1e01c99458308e76597b3b20fc521-e1718876010920.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Bright Mật vụ hacker",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/160634e2b8dc1e5bdaac8b1de74ca8766597b3bf4453d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/160634e2b8dc1e5bdaac8b1de74ca8766597b3bf4c11a1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Bright Kỳ Lân Soái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8f28d7fad9528dbee6d90bc5f342e72a6597b3cb669131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8f28d7fad9528dbee6d90bc5f342e72a6597b3cb6dab51.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Bright Vua về nhì",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5ea34fcb03a4cc7a1ccd37b94f41ad66603978e42a7b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5ea34fcb03a4cc7a1ccd37b94f41ad66603978e4a0b91-e1718875998487.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Bright Nhà thám hiểm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54005.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54005-1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thần lực ánh sáng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9e3e9dcf54acc81b592d7801188f42225fc559f6533ac1.png",
+      "description": "Bright sẽ căn cứ vào cự ly với kẻ địch để tự động quyết định đánh áp sát hay bắn xa. Dưới trạng thái bắn xa, mỗi đòn đánh thường sẽ gây cộng dồn 1 lần  trong 5 giây, tối đa cộng dồn 5 lần. Dưới trạng thái cận chiến, mỗi đòn đánh thường sẽ gây sát thương vật lý và khi tấn công kẻ địch mang theo , Bright sẽ gây thêm X số lần  thành sát thương chuẩn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tốc độ quang minh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b5a465715fb899c2203f7dbe1cac5625fc55a1fd83d61.png",
+      "description": "Bright bắn ra một luồng ánh sáng theo hướng chỉ định, cộng dồn 1 tầng  và gây sát thương vật lý đồng thời có thể dùng nút di chuyển để biến đến vị trị gần đó và phóng tiếp 1 thanh giáo ánh sáng gây lượng sát thương như trên. Bất cứ thanh giáo nào phóng trúng tướng địch đều sẽ giúp bản thân Bright tăng tốc chạy. Ngoài ra tướng địch đồng thời bị trúng 2 lần sát thương trên sẽ dính thêm 1 tầng , chịu sát thương vật lý và bị choáng. \n\nNội tại: Kẻ địch bị đánh trúng ở trên sẽ bị đánh dấu  và Bright sẽ nhìn thấy kẻ địch với tầm nhìn chuẩn."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Quang minh phán quyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9df13e9549bc147cbb366b151b42da3c5fc55a3f5c6fd1.png",
+      "description": "Bright vung đao ánh sáng đột kích vào kẻ địch và gây sát thương vật lý đồng thời 3 đòn đánh thường kế của bản thân được tăng % tốc đánh, hồi máu trong 3 giây.  \n\nNội tại 1: Nếu đánh thường cận chiến vào kẻ địch bị đánh dấu , Bright sẽ xóa hết dấu ấn và được giảm nửa thời gian hồi chiêu 2. \n\nNội tại 2: Bright hạ tướng sẽ lập tức làm mới chiêu 2."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ma súng phán quyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd97222b24eca727ce3461cbb388f55e5fc55a57a25201.png",
+      "description": "Sau khi bật Bất tử thánh thân, tất cả sát thương phải chịu sẽ bị dịch chuyển thời gian sau 3 giây mới bộc phát (cấm dùng chiêu 1). Nếu Bright hạ được kẻ gây sát thương, bản thân sẽ không phải chịu sát thương đến từ kẻ địch đó. Chiêu này kéo dài 6 giây. Mỗi đòn đánh thường xa sẽ mang tính xuyên thấu và đánh dấu  lên kẻ địch trong phạm vi. Mỗi đòn đánh thường cận chiến sẽ gây sát thương trong phạm vi và gây X  chuyển thành sát thương chuẩn."
+    }
+  ]
+}

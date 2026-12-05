@@ -1,0 +1,137 @@
+{
+  "id": "natalya",
+  "name": "Natalya",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/natalya/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a450850337d6a5d19250b1d1e39692f15eccc530c915e1.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Natalya",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8f90ee32d1d033379b0062f5388370045eccc50b0f8f71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8f90ee32d1d033379b0062f5388370045eccc50b1e13c1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Natalya Nghệ nhân lân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b3e06b2967ffd043882f883cb19bfc2058e1ba5ca6a131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b3e06b2967ffd043882f883cb19bfc2058e1ba5cce51b1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Natalya Quý Cô Thủy Tề",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0778faf4426f76588f813ab7b7737a2159351e631726c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0778faf4426f76588f813ab7b7737a2159351e63273601.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Natalya Quà Quái Quỷ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6e0162f0a81bf143cba0b3ac46cfb6475ef5b2ce5d54c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6e0162f0a81bf143cba0b3ac46cfb6475ef5b2ce6b9391.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Natalya Phó nháy nhí nhảnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a34bec3aabf512cc583ddbc1bddc05db5ab31ff14f1141.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a34bec3aabf512cc583ddbc1bddc05db5ab31ff155f101.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Natalya nữ quái công nghệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4cbefb55d440b1380f7fd84d3bb7ecb5611758a4cd49d1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9f3ad656c9c8dd4ab1321446a8a3aed611758a5346e51.png"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Natalya Biệt đội băng lam",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/949e39612e6487a9880d5e3810ebf1cd6594cf6d22b181.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/949e39612e6487a9880d5e3810ebf1cd6594cf6d2a7f41-e1718879328759.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Natalya Thần Phú Quý",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9f21cd18e52fb406c47dd2fba67331d76594cfee61d641.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9f21cd18e52fb406c47dd2fba67331d76594cfee693f91-e1718879319464.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Natalya Mị muốn đi chơi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4768c01b4524380fbf0e031682b384166594d03de7ee01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4768c01b4524380fbf0e031682b384166594d03def3511-e1718879308117.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Natalya Băng tâm thần nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/63b63ee36702dbf6887fdd70b71143bb6594d31d7036c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/63b63ee36702dbf6887fdd70b71143bb6594d31d7877c1-e1718879294412.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Natalya Nghệ sĩ ma mị",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/68541636e6fe97b39599295423fb84aa6594d3b0c499f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/68541636e6fe97b39599295423fb84aa6594d3b0cc1771-e1718879285700.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Natalya Nguyệt Ảnh Kiếm Tiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14213.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14213s.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Natalya Nghiệp hỏa yêu hậu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14206.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301426head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Natalya Kuromi's Heart",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14214.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3014214head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Natalya Phù thủy bóng đêm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14215.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3014215head.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Natalya Băng lam nữ soái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14212.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3014212head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Âm hoả",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f090bb49a72d9232a3cbbe2da6ca40aa587c405691ffa1.png",
+      "description": "Nội tại: dùng kỹ năng sẽ gây thêm sát thương phép cho địch, có thể cộng dồn tối đa 10 lần trong 3 giây."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Ác Quỷ Tụ Hội",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/96017805bfd414e83b290913a9940801587c40dac72c41.png",
+      "description": "Natalya triệu hồi 5 bóng ma tấn công nơi chỉ định, gây sát thương phép. Mục tiêu trúng nhiều bóng ma sẽ phải chịu thêm sát thương với các bóng ma sau. Các bóng ma trúng tướng địch sẽ biến mất ngay sau đó, giúp Natalya giảm hồi chiêu và hồi lại 1 phần năng lượng."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Quả Cầu Hắc Ám",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/332cd5695f5a9e92a4df857c9738e159587c4138795151.png",
+      "description": "Natalya tung ra một quả cầu năng lượng gây choáng nếu bay hết tầm hoặc trúng kẻ địch đầu tiên, rồi tiếp tục lơ lửng thêm thoáng chốc khiến các nạn nhân trong tầm ảnh hưởng chịu sát thương phép liên tục 5 lần và bị làm chậm tốc chạy."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Tia sáng tử vong",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fad56c9d6ce4f59fdac2c9450dbc7132587c41cdc751e1.png",
+      "description": "Natalya tập trung năng lượng phóng ra một luồng năng lượng chết chóc gây sát thương phép mỗi 0.25 giây, đồng thời nhận được một lớp lá chắn giúp miễn dịch trạng thái khống chế và chặn sát thương thời gian hiệu lực. Natalya sẽ xóa toàn bộ hiệu ứng khống chế trên bản thân, đồng thời miễn nhiễm với chúng chừng nào chiếc khiên còn tồn tại."
+    }
+  ]
+}

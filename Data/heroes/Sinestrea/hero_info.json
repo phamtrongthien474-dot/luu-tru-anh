@@ -1,0 +1,107 @@
+{
+  "id": "sinestrea",
+  "name": "Sinestrea",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/sinestrea/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/680ef284724e077237f33cfc2d8fa72d5fa194bad60f31.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Sinestrea",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d7d0372a94df56d5a0dd83f2a5980365fbcc4432bd961.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d7d0372a94df56d5a0dd83f2a5980365fbcc44336f9b1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Sinestrea Giấc mơ trưa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cdff76845baf0b4f577fc0385d08b4045fbcc456260921.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cdff76845baf0b4f577fc0385d08b4045fbcc45636a341.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Sinestrea Tiểu thư băng giá",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4f1290e0e0b1fee2d1e7eb251afaa29b6597b7644a77c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4f1290e0e0b1fee2d1e7eb251afaa29b6597b76451b6b1-e1718876176341.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Sinestrea WaVe",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f34f8bce11b43a4aafb2d81402ecf4c6597b76fd63a71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f34f8bce11b43a4aafb2d81402ecf4c6597b76fddad41-e1718876167797.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Sinestrea Đại tiểu thư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/66ca7e4ecd388411e6d66b11450abdd86597b783a29041.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/66ca7e4ecd388411e6d66b11450abdd86597b783aa2af1-e1718876142460.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Sinestrea Lữ khách sa mạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b827379a4b29d80b17c337408927cfed6597b7957e7651.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b827379a4b29d80b17c337408927cfed6597b795861db1-e1718876131431.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Sinestrea Giấc mộng biển xanh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3da0806f47e82cc5d571c42ecf91d75a66039846823901.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3da0806f47e82cc5d571c42ecf91d75a660398468a0e61-e1718876118204.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Sinestra Điệp viên cánh cụt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1be436834f73b17d8e686675a475cf406597b77a628531.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1be436834f73b17d8e686675a475cf406597b77a69d4d1-e1718876153934.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Sinestrea S-Quang vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Sinestrea-S-Quang-vinh.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Sinestrea-S-Quang-vinh-1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Sinestrea Nữ quỷ say ngủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53512.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3053512head.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Sinestrea Định Vị Tuyệt Đối",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53513.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3053513head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Huyết hoa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0b146512f795a344b6f807ea1a945465fa1a0538f93b1.png",
+      "description": "Mỗi đòn đánh thường trúng mục tiêu của Sinestrea sẽ tăng tầm đánh và tốc đánh, sau 4 lần liên tiếp cô sẽ chuyển sang trạng thái bắn xa. Mỗi khi đổi trạng thái, cô sẽ làm mới thời gian hồi chiêu 1 và chiêu 2.\n\nSau khi vào trận, nút Biến về sẽ được thay thế bằng Huyết tế.\n\nHuyết tế: Sinestrea hy sinh 50% máu hiện tại để gây sát thương cho địch trong phạm vi và làm choáng chúng 0.5 giây đồng thời khiến bản thân không thể bị chọn làm mục tiêu. Ngoài ra mỗi tướng địch bị trúng chiêu giúp cô hồi 10% máu tối đa (Hồi chiêu 150 giây)."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Huyết đột (Huyết tiễn, khi đánh xa)",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e7ccb6ae0dc5d35470936654ee62b61b5fa19c6081d721.png",
+      "description": "Đánh gần: Trong trạng thái cận chiến, Sinestrea lướt về phía trước và lập tức chìm vào giấc ngủ. Đòn đánh kế tiếp sẽ biến thành đột kích gây sát thương vật lý cho mục tiêu và các đơn vị xung quanh. Ngoài ra nếu Sinestrea không di chuyển trong 2.5 giây cô cũng sẽ chìm vào giấc ngủ.\n\nĐánh xa: Sinestrea lướt theo hướng chỉ định và bắn một huyết tiễn. Nếu bắn trúng tướng địch đầu tiên, huyết tiễn sẽ gây sát thương tương đương và đẩy lùi. Nếu phía sau hắn có tường trong phạm vi 4m thì tướng địch này sẽ bị trói buộc (không thể rời khỏi phạm vi chỉ định)."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Huyết sát (Huyết bão, khi đánh xa)",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/77b68f6f87eab58d39931dd4b14d04165fa19cb580d1d1.png",
+      "description": "Đánh gần: Trong trạng thái cận chiến, Sinestrea vung kiếm theo hình nón về phía trước gây sát thương vật lý.\n\nĐánh xa: Trong trạng thái đánh xa, Sinestrea ngắm chuẩn hướng chỉ định và khóa tất cả các đơn vị địch trong phạm vi trong một khoảng thời gian. Sau khi kết thúc việc ngắm chuẩn, cô bắn chùm huyết tiễn vào tất cả các đơn vị đó và gây sát thương vật lý gấp đôi."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Huyết ảnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/89e44aa63095d912e088158a57d2771a5fa19f60bc8421.png",
+      "description": "Sinestrea tiến vào trạng thái đánh xa và mỗi đòn đánh thường trong thời gian này sẽ bắn ra 3 huyết tiễn đồng thời bản thân nhận 10 - 20% hiệu ứng hút máu vật lý kèm tăng 30% tốc chạy và miễn làm chậm."
+    }
+  ]
+}

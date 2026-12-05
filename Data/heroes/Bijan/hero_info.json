@@ -1,0 +1,83 @@
+{
+  "id": "bijan",
+  "name": "Bijan",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/bijan/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/856d30cb10953b9480dce5c5470bf81c658d50d87305a1.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Bijan",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c8d05c3314999644164ba2ea4fd6ef8658d51ffb29831.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c8d05c3314999644164ba2ea4fd6ef8658d51ffba5451-e1718875595956.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Bijan Chiến binh sa mạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10779dce454486485ebbb483f96737c965968a5beb2571.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10779dce454486485ebbb483f96737c965968a5bf2a5f1-e1718875410681.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Bijan Hoàng kim cơ giáp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5771c9be716c22a1c127627fed1be72f65968aae415a91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5771c9be716c22a1c127627fed1be72f65968aae48db91-e1718875575774.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Bijan Kình thiên Long Kỵ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/161ba6e5aebd3e834e17d3c8ad8323e06603970536e021.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/161ba6e5aebd3e834e17d3c8ad8323e066039705408241-e1718875560324.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Bijan Đập vỡ Cây đàn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/54803.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/54803s.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Bijan Lữ Hành Thời Không",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54805.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305485head.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Bijan Giai điệu Giáng Sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54806.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305486head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Sa mạc thần lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1.png",
+      "description": "Sau mỗi đoạn thời gian, Bijan cường hóa đòn đánh thường kế gây sát thương vật lý và hồi máu cho bản thân. Khi nhận sát thương vật lý hoặc sát thương chuẩn hoặc tung chiêu trúng mục tiêu, Bijan sẽ được tăng thêm giáp"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Sa mạc mãnh kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2.png",
+      "description": "Lướt về phía trước vung chùy bổ xuống mục tiêu, gây sát thương và tạo pháp trận hất tung mục tiêu"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Sa mạc thần âm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3.png",
+      "description": "Lướt về phía trước gây sát thương và làm chậm mục tiêu, đồng thời được tung chiêu quét ngang 3 lần."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Sa mạc thần thú",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4.png",
+      "description": "Gọi ra thần địa sa thú để điều khiển theo hướng chỉ định, nhận miễn khống. Khi trúng địa hình, tướng địch hoặc tài kích hoạt chiêu này, Bijan sẽ dừng lại, gây sát thương vật lý, hất tung địch đồng thời giảm giáp của chúng. Bijan có thể chở 1 đồng đội khi dùng chiêu này."
+    }
+  ]
+}

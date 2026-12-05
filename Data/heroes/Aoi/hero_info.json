@@ -1,0 +1,101 @@
+{
+  "id": "aoi",
+  "name": "Aoi",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/aoi/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f1db425eba8ea88e5d4d8427c1706bcf6100183de1cc11.jpeg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Aoi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/903116d41657ef05bd406f336674d7166100211c25e9f1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f1db425eba8ea88e5d4d8427c1706bcf6100183de1cc11.jpeg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Aoi Sát Thủ Đô Thị",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0d8a42f088eeb22ed16aff8cf310cfcb610021a301bed1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eca3db4934c452261e4ad5e0b3b20e8f6100223be0c7f1-e1718875931797.png"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Aoi Hoàng kim công chúa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b12e3849968a910bd641d3213419f3986597b67bbeda61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b12e3849968a910bd641d3213419f3986597b67bc64ca1-e1718875915540.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Aoi Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f0042ba9f002ed206b98aa2286bc33f6597b68b6c1fc1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f0042ba9f002ed206b98aa2286bc33f6597b68b73e5f1-e1718875904702.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Aoi Lam Hải quận chúa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4d854c978e09c832d10cae7d853386f36597b6949e8381.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4d854c978e09c832d10cae7d853386f36597b694a61b31-e1718875891822.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Aoi Tiểu thư Mafia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3f5813e77f9d4f8ab999d419b7b07d46597b69f0bd371.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3f5813e77f9d4f8ab999d419b7b07d46597b69f133841-e1718875877146.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Aoi Sát thủ Dạ Ưng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53608.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305368head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Aoi Quán quân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53609.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305369head.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Aoi Mikasa Ackermann",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53612.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3053612head.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Aoi Đại chiến đỉnh cao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/53613.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/3053613head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Long Lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d090723f6839411cd883b00a59e6b0e5610003228d5b91-1.png",
+      "description": "Sau mỗi lần tung chiêu, Aoi sẽ tích lũy 1 lần Long lực (tối đa 4 lần) đồng thời cường hóa đòn đánh thường kế thành đột kích khiến đòn này được tăng tầm đánh và tốc đánh - gây sát thương vật lý lên mục tiêu.  Đòn đánh thướng thứ 4 nhất định sẽ gây chí mạng và khiến bản thân giảm hồi chiêu."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Long Trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/03cf07846d820b35c5807245d2d162b5610004030ecb01.png",
+      "description": "Aoi tung trảo đột kích về phía trước và gây sát thương vật lý lên kẻ địch trong phạm vi. Đánh trúng địch giúp bản thân được hồi máu.  Trạng thái phi hành: Aoi bổ nhào xuống vị trí chỉ định gây sát thương vật lý và hất tung tất cả các mục tiêu trong phạm vi. Đánh trúng kẻ địch giúp bản thân nhận lá chắn."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Long Trảo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/934f022f6377ad5e3528a1607d3b917c610004fe7e68f1.png",
+      "description": "Aoi phóng trảo vào chướng ngại vật, dùng nút di chuyển tiến vào trạng thái Xung kích hoặc Phi hành. Có thể dự bị 2 lần (chịu ảnh hưởng hồi chiêu); Khi xung kích và phi hành, bản thân Aoi được miễn khống."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Long Diệt",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56979016c5face439d6e9312fbb2de8b610005ba6d24e1.png",
+      "description": "Aoi bay lên trời (không bị chọn làm mục tiêu), cắm long trảo vào kẻ địch và gây sát thương vật lý dồng thời làm chậm. Sau đó trong thoáng chốc, Aoi lướt về phía sau đồng thời thu hồi song trảo và gây máu mục tiêu đã mất thành sát thương vật lý lên phạm vi lớn."
+    }
+  ]
+}

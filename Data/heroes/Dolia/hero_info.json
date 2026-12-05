@@ -1,0 +1,71 @@
+{
+  "id": "dolia",
+  "name": "Dolia",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/dolia/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15900s.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Dolia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15900.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15900s.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Dolia Hoa tiêu đại dương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15901.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15901s.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Dolia Môn đồ tập sự",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15902.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15902-1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Dolia Mã Khởi Thiên Ca",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15905.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/301595head.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Dolia Nhật ký tình yêu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15903.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/301593head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Linh lực biển sâu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/Remove-bg.ai_1720691341447.png",
+      "description": "Dolia hóa thành mỹ nhân ngư khi di chuyển ở địa hình hoặc môi trường nước. Tốc độ di chuyển của Dolia sẽ giảm, nhưng được hồi phục máu và năng lượng đồng thời đòn đánh gây sát thương diện rộng. \n\nKhả năng hồi phục của Dolia được thay thế bởi Linh lực biển sâu, cho phép cô thiết lập khế ước với một đồng minh. Khi sử dụng hồi phục, cô nàng sẽ ưu tiên cho đồng minh được lập khế ước."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Hải dương hoan ca",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/Remove-bg.ai_1720691340115.png",
+      "description": "Dolia tung 4 đợt sóng âm thanh, gây sát thương và làm chậm mục tiêu. Đợt sóng cuối tạo ra tiếng vang, gây sát thương lên kẻ địch chạm vào đồng thời đợt sóng cuối đánh bật tướng địch khi sử dụng ở dưới nước."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hồi thiên thủy thuật",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/Remove-bg.ai_1720691338833.png",
+      "description": "Dolia nhảy lên không trung và biến thành tiên cá. Khi tiếp đất gần đồng minh mà ở trên đất liền, cô tạo một hồ nước giúp hồi máu mỗi giây. Đồng minh ở trong hồ nước do Dolia tạo ra cũng được hồi máu và năng lượng như Dolia. Nếu tung chiêu trong khu vực địa hình có nước hoặc nhảy vào hồ nước do cô tạo ra, thời gian hồi chiêu này của Dolia sẽ giảm 30%. Hồ nước của Dolia sẽ biến mất sau 4 giây sau khi cô rời khỏi nó."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Tiên cá thánh ca",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/Remove-bg.ai_1720691343045.png",
+      "description": "Kích hoạt - Tiên cá thánh ca: Sau khi sử dụng chiêu, chiêu có thời gian hồi chiêu lâu nhất hiện tại của một đồng minh trong phạm vi sẽ được làm mới đồng thời cô cũng sẽ nhận được hiệu ứng làm mới chiêu đang hồi lâu nhất. Tiên cá thánh ca ưu tiên cho đồng minh được liên kết.\n\nNội tại - Linh lực biển sâu: Dolia thiết lập khế ước với đồng đội được chọn. Khi đồng đội lập khế ước ở gần Dolia, Tiên cá thánh ca sẽ ưu tiên làm mới thời gian hồi chiêu cho đồng đội này"
+    }
+  ]
+}

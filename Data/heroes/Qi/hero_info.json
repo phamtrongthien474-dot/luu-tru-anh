@@ -1,0 +1,101 @@
+{
+  "id": "qi",
+  "name": "Qi",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/qi/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6da178e8a2c2871aeb856bec0f669ccd5d5684e01acd31.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Qi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea8c78314832bcfd0425b344bed537895d568654b3ddf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea8c78314832bcfd0425b344bed537895d568654bae101.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Qi Tiểu long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5cb7c0e3b742a79a9467b892494ad1de5d5686a4901af1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5cb7c0e3b742a79a9467b892494ad1de5d5686a496e821.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Qi Đặc vụ cáo tuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f4179c5c20e6c652fa68ff2b010d94705e607bb2ed7791.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6157e2c0d6ade2f07146dd0f6a96b835e607bb3088631.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Qi Búp bê Daruma",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e2a1f306c49d2c451689a4a28f3e10216597c0ae812651.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e2a1f306c49d2c451689a4a28f3e10216597c0ae88d2b1-e1718877001409.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Qi Blogger Ẩm thực",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bdd6bff15b725ea1f6b32f593fa596966597c0f1948b01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bdd6bff15b725ea1f6b32f593fa596966597c0f19b82a1-e1718876985224.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Qi Thiếu nữ mùa xuân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bd1e14967c73c54c19de2aba827054886597c1384e6d41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bd1e14967c73c54c19de2aba827054886597c13855f2d1-e1718876976192.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Qi Quán quân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a9cf7feb9750931953d269a4a359f98a6597c187caca01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a9cf7feb9750931953d269a4a359f98a6597c187d23b51-e1718876967109.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Qi Thần phong Hiệp nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52808.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52808s.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Qi Milim Nava",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52809.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305289head.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Qi Annie Leonhart",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52810.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052810head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Chân khí hộ thể",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7c9b07994c38fc903852284ec6e883a25d56851f880311.png",
+      "description": "Qi giải phóng chân khí hộ thể.\n\nNếu chiêu thức đánh trúng kẻ địch, 2 lần đánh thường kế tiếp sẽ được tăng tốc đánh và gây thêm sát thương vật lý, đồng thời hồi phục máu."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Truy tinh chưởng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4411d2b8009b551aca8e5577f47392615d56856f8e8d41.png",
+      "description": "Qi lướt theo hướng chỉ định, gây sát thương vật lý lên những kẻ địch đứng trên đường lướt đồng thời hất tung địch."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Chấn thiên chưởng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/45fce7b0fd3d5b88b6732951bc6757565d5685b60d4ae1.png",
+      "description": "Qi dùng chân khí đánh liên tiếp vào kẻ địch phía trước, mỗi đòn đánh gây sát thương vật lý và giảm giáp của địch."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hạo nhiên chưởng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4ed221dbe5cdfd8dd50aa63a30e6bc435d56860fb9b191.png",
+      "description": "Qi xuất chưởng về phía trước gây sát thương vật lý và đánh lui địch. Kẻ địch bị đánh lui va vào địa hình sẽ phải chịu thêm sát thương vật lý và choáng. Sau đó Qi có thể lướt tiếp theo hướng chỉ định, gây sát thương vật lý lên những kẻ địch trên đường lướt."
+    }
+  ]
+}

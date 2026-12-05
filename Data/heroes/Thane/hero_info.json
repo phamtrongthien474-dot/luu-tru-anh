@@ -1,0 +1,89 @@
+{
+  "id": "thane",
+  "name": "Thane",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/thane/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/71e488144b7dc9f13d40321ce0556efc5847d39f2071a1.png",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Thane",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd622bcdb9db848f9487f4c599adec97583ff08deb2382.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6b8c21ee957b5e2146d14aba6d4ac69e583ff08e141932.png"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Thane",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a8ba658f72852a2b7f8766e0d33c485d6593da79e3da41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a8ba658f72852a2b7f8766e0d33c485d6593da79eb7b71-e1718879992827.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Thane Quang vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9fb464087738fb97c7df0c1639eaccfa5c493937378ea1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9fb464087738fb97c7df0c1639eaccfa5c4939373e49d1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Thane Mật vụ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/054c7833a371a11691ad82f4faaa699d5bdbd07298bea1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/054c7833a371a11691ad82f4faaa699d5bdbd0729f7fa2.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Thane Kẻ Hủy Diệt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f0c860faaa4124ab78e8850da7a455c16116c233253692.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f0c860faaa4124ab78e8850da7a455c16116c2332c9891.png"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Thane Bác ong bay vừa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a8ba658f72852a2b7f8766e0d33c485d6593da79e3da41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a8ba658f72852a2b7f8766e0d33c485d6593da79eb7b71-e1718879992827.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Thane Khoảnh khắc vinh quang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13506.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301356head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Thane Dũng sĩ Diệt Yêu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/13507.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/301357head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Quyền năng ma thuật",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19c9c4d9e177ee23ea0d5a9cefafb96a583e9dfef08821.png",
+      "description": "\"Nội tại: Khi máu của Thane dưới ngưỡng nhất định, hắn có thể hồi lại một số lượng dựa theo máu tối đa của\n\nmình và nhận miễn thương trong thời gian ngắn.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Xung phong",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d16cdf12dab4f627fe439a5e8252c4f4583e9e261cfaf1.png",
+      "description": "Thane lao đến gây sát thương vật lý theo từng đợt (càng gần càng nhiều sát thương) lên kẻ địch kèm hiệu ứng đẩy lùi liên tục. Khi chiêu kết thúc sẽ hất văng nạn nhân."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Gươm thần",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b0e3537a79816da5c312de91ee82217c583e9e469712e1.png",
+      "description": "Thane phóng lên trời cắm kiếm thần xuống đất, gây sát thương vật lý lên kẻ thù trong phạm vi, hất văng và làm chậm tốc chạy của các nạn nhân."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Excalibur",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4ea990168ba972f3dc2b74f4eb9a2ccf583e9e6523ec91.png",
+      "description": "Thane rút kiếm thần chém về phía trước, gây sát thương chuẩn, kèm 15% máu đã mất của mục tiêu thành sát thương vật lý. Thane nhận 20% miễn thương và không thể bị ngăn cản khi đang tung chiêu."
+    }
+  ]
+}

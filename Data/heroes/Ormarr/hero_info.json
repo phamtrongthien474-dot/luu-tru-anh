@@ -1,0 +1,83 @@
+{
+  "id": "ormarr",
+  "name": "Ormarr",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ormarr/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd2a04f2b129ef58988f2d311eac83e45b6d0919e7d901.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Ormarr",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25b4f6bda1363a60445f8ab1c32449d25ec27a5a1d7411.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25b4f6bda1363a60445f8ab1c32449d25ec27a5a2bfd71.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Ormarr Cựu chiến binh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8d23a6b1ce8d95dac6813e99bcdbaa785ec27a456f6d21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8d23a6b1ce8d95dac6813e99bcdbaa785ec27a457ef7a1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Ormarr Thông Thỏa Thích",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3e2d1001ed849cf9c8098c67ec7d66ed5ef5b2bc1cead1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3e2d1001ed849cf9c8098c67ec7d66ed5ef5b2bc2b3981.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Ormarr Giáo Viên Thể Hình",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ed6e8abd6dd5132601c93f7f4b6f69165a8f84cb916851.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ed6e8abd6dd5132601c93f7f4b6f69165a8f84cba02211.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Ormarr CĐV Cuồng nhiệt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7bb376b5f7fe0aea50336ca7af157236593cc869ef951.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7bb376b5f7fe0aea50336ca7af157236593cc86a66491.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Ormarr Quỷ vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11707.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301177head.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Ormarr Chuyện của nhà nông",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11708.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301178head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Man lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cac76363847391d6b4f9d581a043ea8a583f9a81dee021-1.png",
+      "description": "Nội tại: Tất cả sát thương của Ormarr đều có tỷ lệ làm choáng và gây sát thương phép bằng 1 số máu tối đa của hắn (6 giây hồi)."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Búa Cuồng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/93cc8c63bc065f5fe786f2dc331e8998583f9aa3642481-1.png",
+      "description": "Ormarr lướt về phía trước vung búa hất tung mục tiêu, gây ra sát thương vật lý"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Búa tạ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ee0b33849d37fd2ab6aa1c3a940a8f6c583f9affe6dcf1-1.png",
+      "description": "Ormarr nện búa xuống đất gây sát thương vật lý và giảm tốc chạy kẻ địch. Mỗi lần trúng tướng địch sẽ tự cộng cho bản 1 điểm Chiến dã. Đạt đến 3 điểm, nếu dùng kỹ năng sẽ gây choáng kẻ địch."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hiên ngang",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14c941885a33d2eb215d55f85d10943e583f9b287569b1-2.png",
+      "description": "Vũ khí trên tay Ormarr xoay vòng cực nhanh gây sát thương vật lý mỗi đợt lên kẻ địch trúng chiêu.  Nếu có tướng địch trúng chiêu sẽ khiến Ormarr được hồi 2% máu tối đa của bản thân. Suốt thời gian này Ormarr không thể bị ngắt quãng chiêu và có thể sử dụng Búa cuồng, nhưng vẫn có thể bị làm chậm."
+    }
+  ]
+}

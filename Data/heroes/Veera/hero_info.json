@@ -1,0 +1,131 @@
+{
+  "id": "veera",
+  "name": "Veera",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/veera/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/82a7e1d31f6b20d3faa502e1a215b76c6595119091e7a2-e1718879982854.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Veera",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/82a7e1d31f6b20d3faa502e1a215b76c659511907dc242.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/82a7e1d31f6b20d3faa502e1a215b76c6595119091e7a2-e1718879982854.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Veera Cô giáo hắc ám",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48bb9018cdff566de4bf2509526fea9c5ef5998831eba1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48bb9018cdff566de4bf2509526fea9c5ef59988406e61.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Veera Nàng dơi tuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3aafdb1e5fd9d829244664f52a16d1b1589a8ee4407b71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3aafdb1e5fd9d829244664f52a16d1b1589a8ee4638232.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Veera Y Tá Bạo Loạn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7c13a1c0b946ce53c46d47a8010c1320599fa67cd64191.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7c13a1c0b946ce53c46d47a8010c1320599fa67ce67341.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Veera Thiên nga đen",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/413c7d3a9580d8e6c527d13799ab9194659511d22ffe81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/413c7d3a9580d8e6c527d13799ab9194659511d244d541-e1718879970593.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Veera Vũ hội Bóng đêm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6c18bc36cfefb9328cfc85e0efbfb0d659511e2b051b1-scaled.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6c18bc36cfefb9328cfc85e0efbfb0d659511e2cf8bf2-e1718879958466.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Veera Kimono",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_3b5f58a75b7269db2c5fc3c149b7028f659511f02fe90.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9d5f9e0171856aa7a733ebf0c6a6da25659511f128efe1-e1718879944238.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Veera Đánh cắp trái tim",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/431492a0542e904686620dd71798702465951200cbd971.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/431492a0542e904686620dd71798702465951200d31371-e1718879924534.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Veera A.I Love you",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_0734db187607514182aeffa6a1736be865951211eeb08.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ac3006abaeaef5ca5e51f54334ead09e65951212d34bd1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Veera Bách hoa tiên nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10913.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10913s.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Veera Phù thủy Hội họa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Veera-Phu-thuy-Hoi-hoa.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Veera-Phu-thuy-Hoi-hoa-1.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Veera Thất Sát - Thượng Sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10915.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10915-1.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Veera Góa phụ giả kim",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10902.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301092head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Veera My Melody‘s Love",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10916.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3010916head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Veera Momo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10917.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3010917head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Mê hoặc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/176fc67d18fbfe3f65f600c430711b8a583f90609e6321.png",
+      "description": "Sau khi thoát khỏi giao tranh, Veera được tăng tốc chạy"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Dơi địa ngục",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/07a7ad7ec3f3002cb3af0ddb52b6eb16583f907c0b4a21.png",
+      "description": "Veera ném ra một con Dơi Địa Ngục gây ra sát thương phép."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hôn gió",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a65e2024f0938dfca07679de26167f4d583f909eb3ad11.png",
+      "description": "Nụ hôn của Veera gây sát thương cho kẻ thù với sát thương phép, và choáng nạn nhân trong thời gian ngắn."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Tiểu quỷ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3965e55122296fab01f566e10822a518583f90b8c7f991.png",
+      "description": "Veera triệu hồi tối đa 5 Tiểu Quỷ để tấn công những kẻ thù xung quanh. Mỗi Tiểu Quỷ gây 1 lượng sát thương phép.\n\nNếu Tiểu Quỷ tấn công cùng một mục tiêu, đòn đánh thứ hai trở đi chỉ gây ra 50% sát thương."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "airi",
+  "name": "Airi",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/airi/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04999ff87145b9005694ffd78e1530a660017059a8fc11.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Airi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/airi-default.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04999ff87145b9005694ffd78e1530a660017059a8fc11.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Airi Ninja Xanh Lá",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bb2890b57668757b5009ef0e01d162135965faca410ed1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ed61d00fb8c65dc7784322d012b2f3f25965e9f49b4121.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Airi Thích Khách",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ab3664fa2804c2fb0d3788615369507b59f04b52656821.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ab3664fa2804c2fb0d3788615369507b59f04b52755361.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Airi Cấm Vệ Nguyệt Tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/27867a036334b96777db4849ff7f97b65a9776186d8661.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/27867a036334b96777db4849ff7f97b65a9776187d23c1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Airi Kiemono",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eca59afef8741898d0ae059e16ccbbd15ae17132e1a741.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eca59afef8741898d0ae059e16ccbbd15ae17132e9aa91.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Airi Bạch Kiemono",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/64d712b709033324c7e2e68648200b2b5cf634703fb391.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/64d712b709033324c7e2e68648200b2b5cf6347046d811.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Airi Phó kiếm đạo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b5d286a2eba690a6e1b64213242b9fb5cd1148e6aa561.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b5d286a2eba690a6e1b64213242b9fb5cd1148e7259c1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Airi Quái xế công nghệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6a93d8e011eb861d8584f0a35ee87bab5cf6597ed1a3d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6a93d8e011eb861d8584f0a35ee87bab5cf6597ed8cb21.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Airi Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0d11324a89d82078b8229be816d56da45d270e0176c661.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0d11324a89d82078b8229be816d56da45d270e017e69b1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Airi Mỵ Hồ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de4231b4ff4c6e19f9b7d1efcbb06f765e453137b361f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ff04493a166af3979f401b5b5ee46be25e453205b21231.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Airi Đặc công tử điệp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/40b44b03bcf8846f261af6556410ee1b5fbb7246bb1021.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/40b44b03bcf8846f261af6556410ee1b5fbb7246ca2151.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Airi Lễ hội mùa xuân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/05d7ea679c6f3c691f029ff2773afe2d61175f5a2c3571.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/05d7ea679c6f3c691f029ff2773afe2d61175f5aa1b041.png"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Airi Bích hải thánh nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f5ab8d4e808d4b0e83b39f2dc2483bb5627e4d779f25a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f5ab8d4e808d4b0e83b39f2dc2483bb5627e4d77ae53d1.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Airi Thánh nữ Xiêm La",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/b7068ae6d6b62d5665ff80cb66b452d1627e4dd3de58f-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/471e29754979e0cf66ac9b7dfcaf3f08627e4dd4620b11.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Airi Thứ nguyên Vệ thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d65869161b8ef0576b06c65e7f437a46659670695e35e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d65869161b8ef0576b06c65e7f437a46659670696603d1-e1718878840557.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Airi Búp bê Mộng mị",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13018.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13018-1.jpg"
+    },
+    {
+      "id": "heroSkin-17",
+      "name": "Airi Ninja ẩm thực",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13017.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13017-1.jpg"
+    },
+    {
+      "id": "heroSkin-18",
+      "name": "Airi Quản lý tài năng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13019.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013019head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Sắc Lẻm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a680b3ce90b3f5d780a20ef0ceace6095965d6fbdd1901.png",
+      "description": "Nội tại: Mỗi đòn đánh thường giúp giảm thời gian hồi của Kiếm khí đi 1 giây."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Phi Tiêu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a862ba282b57fbec5e8db45ea4b8265c5965d755a10731.png",
+      "description": "Airi ném phi tiêu về phía trước gây sát thương vật lý đồng thời làm choáng các nạn nhân trúng đòn trong thoáng chốc."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Kiếm Vũ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b7b557a6b6c38b7f70a6cf9b4d7557a5965d796996871.png",
+      "description": "Airi múa kiếm lướt theo hướng chỉ định gây sát thương vật lý. Chiêu thức này có thể tung tối đa 3 lượt trước khi tiến vào thời gian hồi chiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Long Kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e84a26cea6cfe4af2961dcc5c5c917735965d7d24a2331.png",
+      "description": "Airi tung Long kiếm, gây át thương vật lý lên các mục tiêu và làm chậm chúng. Ngay sau đó Airi tiếp tục tung kiếm, gây lượng sát thương vật lý tương tự và làm choáng các nạn nhân trong 1 giây. Mỗi tướng địch trúng chiêu giúp Airi nhận lá chắn giúp chặn sát thương. Chưa hết, Airi còn được tăng tốc chạy giảm dần trong 2.5 giây kèm 30% tốc đánh trong 8 giây."
+    }
+  ]
+}

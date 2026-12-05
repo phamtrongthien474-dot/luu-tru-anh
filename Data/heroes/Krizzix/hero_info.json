@@ -1,0 +1,89 @@
+{
+  "id": "krizzix",
+  "name": "Krizzix",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/krizzix/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7e49f01ef9804d479cb6537a9b51dee5db6c75c945151.png",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Krizzix",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/332b544d59f6be44c5bcd9a42e315adc5db122625b37d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4fdee0dd90690a9ba7e7e868c403be785db6c7467b3281-e1718876843575.png"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Krizzix Cún siêu quậy",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c7079b4e2b3024ae56a507e4742d5de85ef5f165a8a551.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c7079b4e2b3024ae56a507e4742d5de85ef5f165b89c31.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Krizzix Đội đặc nhiệm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52e5b2244bf20e5c7936fd0bcac797596595220d302bb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52e5b2244bf20e5c7936fd0bcac797596595220d37e071-e1718876830482.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Krizzix Nghệ sĩ đường phố",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19fd945649dab2a06ef72fee19ae7a7165952252f34b11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e937858394dfcd7592095a35dc425c96595225306d041-e1718876817295.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Krizzix Trưởng lão",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18905.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18905-1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Krizzix Cursed Corpse",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18906.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18906-1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Krizzix Thám tử tư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18907.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301897head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Krizzix Tiến sĩ tắc kè",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18908.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301898head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ẩn Đột",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4f9a604dafd3695d5dbc25acf2652c315daec4e31a6281.png",
+      "description": "Sau khi thoát khỏi tầm nhìn của địch trong 3 giây, Krizzix được cường hóa đòn đánh thường kế tiếp gây sát thương phép và làm chậm tốc chạy diện rộng quanh kẻ địch trúng chiêu. Nếu Krizzix tung đòn đánh thường cường hóa khi kẻ địch không nhìn thấy hắn, thời gian hồi của chiêu này được giảm."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Ngụy Trang Đơn Lẻ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14a64fbc2a349b851b5763ca7a4bd3e15daec54366a5c1.png",
+      "description": "Krizzix tiến vào trạng thái ngụy trang. Dưới trạng thái này, Krizzix được tăng tốc chạy và gây sát thương phép kèm hiệu ứng giảm giáp cùng giáp phép lên những nạn nhân hắn lướt qua; ngụy trang sẽ mất hiệu lực khi Krizzix gây bất kỳ sát thương nào khác lên địch, ngoại trừ chiêu này."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Vạn Vật Hấp Dẫn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7b4c636abbd8f977a7d8e69cc7d0ac8c5daec5dac44111.png",
+      "description": "Krizzix triệu hồi trận pháp xung quanh bản thân, gây sát thương phép lên kẻ địch trong phạm vi. Trận pháp sẽ bùng nổ sau một thời gian, gây sát thương phép lên kẻ địch trong phạm vi đồng thời hút nạn nhân lại gần Krizzix và làm choáng; nếu tướng địch bị trúng chiêu này, Krizzix và đồng đội trong phạm vi chiêu được nhận lá chắn sát thương."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ngụy Trang Đồng Bộ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4aba50a38444a537adec3718c4e1fcee5daec619d7b621.png",
+      "description": "Krizzix sử dụng huyết mạch thiên phú giúp đồng đội lân cận được tăng tốc chạy, rồi 1 giây sau cùng nhau tiến vào trạng thái ngụy trang. Sau khi tung chiêu Krizzix nhận được thêm tầm nhìn của một tướng địch gần nhất."
+    }
+  ]
+}

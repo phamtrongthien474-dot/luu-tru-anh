@@ -1,0 +1,89 @@
+{
+  "id": "darcy",
+  "name": "D’Arcy",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/darcy/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/903191ed8212c2c6c91f1f6f0a677a565c6102d8ecf4a1.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "D'arcy",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c545d29232eefe7a4d455fa68e7a60305c6105982cb3c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c545d29232eefe7a4d455fa68e7a60305c61059833fe21.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "D'arcy Nam tước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/269e80e7dd8b02a502622b1657b965cb5c6105d5bad2a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/269e80e7dd8b02a502622b1657b965cb5c6105d5c18f01.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "D'arcy Đô đốc tinh hệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ea64fa8cbeda37f03ff60dbbdd8e20a5d55455a212d71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ea64fa8cbeda37f03ff60dbbdd8e20a5d55455a287eb1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "D'arcy Pháp sư hỏa long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7dd9effdcf4dbbc01245290ce65429275fa386085a3981.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7dd9effdcf4dbbc01245290ce65429275fa3860868e511.png"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "D'Arcy Tiến sĩ thiên tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/63fbb7dfc3650c3b4757c002fc3987976597b75cf24271.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/329aad7c027ce601993323e5c523b51e6597b75d05aac1-e1718877683606.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "D'Arcy Chân nhân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7e5cdbbaa00e338ba8644a38550e9f7c6597b7a327e0e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7e5cdbbaa00e338ba8644a38550e9f7c6597b7a32f17f1-e1718877672987.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "D'Arcy Tông đồ Chân lý",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52306.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52306-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "D'Arcy Bác sĩ thú y",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52307.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305237head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Lực lượng thứ nguyên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1e1b823f88a0dc19940ed7c47bc29c785c610336b93951.png",
+      "description": "Nội tại: D'Arcy tăng Lực lượng thứ nguyên trong suốt trạng thái giao tranh thông qua các đòn đánh thường và chiêu trúng đối phương. Nếu thoát khỏi giao tranh, Lực lượng thứ nguyên sẽ nhanh chóng giảm dần. Khi Lực lượng thứ nguyên đạt đến tối đa, D'Arcy được cường hóa trong 8 giây, hồi 20% năng lượng đã tổn thất, đồng thời được tăng 20% tốc chạy và cường hóa kỹ năng thường kế tiếp."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Du hành thứ nguyên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9c027e6ee80d73922fe278102d0a21d5c61046573e9d1.png",
+      "description": "D'Arcy tiến vào một chiều không gian cấp cao trong 1.5 giây giúp bản thân miễn nhiễm khống chế đồng thời được tăng tốc chạy và chịu giảm sát thương. Đòn đánh thường tiếp theo trong vòng 5 giây sẽ được tăng tầm đánh và gây sát thương phép và làm chậm tốc chạy của nạn nhân. Du hành thứ nguyên sẽ mất tác dụng ngay khi D'Arcy tung chiêu hoặc đòn đánh. Lực lượng thứ nguyên đạt tối đa giúp cường hóa: Darcy tăng thêm tốc chạy và hồi phục máu."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Lập phương thứ nguyên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/403cd1c1df10fb20882b9587475393d15c6104e0b74cd1.png",
+      "description": "D'Arcy tạo ra một Lập phương thứ nguyên tại điểm đã chọn, thứ sẽ bùng nổ sau 1,25 giây và gây sát thương phép Lực lượng thứ nguyên đạt tối đa giúp cường hóa: gia tăng phạm vi sát thương của Lập phương thứ nguyên, đồng thời giúp D'Arcy tích lũy thêm 10 Lực lượng thứ nguyên theo mỗi đơn vị trúng chiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ma trận thứ nguyên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/864b099e9a6463ecacab419d5b8918a75c61057cbe9031.png",
+      "description": "D'Arcry tạo ra một Ma trận thứ nguyên tại điểm đã chọn, tất cả kẻ địch trúng chiêu sẽ phải chịu sát thương phép và chịu dấu ấn thứ nguyên. Sau 2 giây tất cả nạn nhân đang phải chịu dấu ấn sẽ bị cưỡng ép truyền tống về Ma trận và trúng choáng thoáng chốc (thời gian hồi chiêu bắt đầu tính từ lúc này). Đặc biệt trong vòng 6 giây sau khi tung chiêu, D'Arcy có thể kích hoạt lần nữa để tự truyền tống bản thân về tâm Ma trận và gây sát thương phép"
+    }
+  ]
+}

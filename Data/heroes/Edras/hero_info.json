@@ -1,0 +1,47 @@
+{
+  "id": "11596",
+  "name": "Edras",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/11596/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2025/10/edrashead-2.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Edras",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/10/59500.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/10/edrashead-2.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Luân hồi quang trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/10/7.png",
+      "description": "Edras dần giải phóng sức mạnh, đòn đánh thường và chiêu 2 trúng tướng địch sẽ giúp bản thân nhận thêm 10 kinh nghiệm.\n\nKhi ở trạng thái Quang minh, Edras được tăng tốc đánh và tăng xuyên giáp; khi ở trạng thái Hắc ám, mỗi công vật lý thêm sẽ giúp bản thân tăng tốc đánh."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đột kích dũng mãnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15.png",
+      "description": "Edras đột kích theo hướng chỉ định."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hóa thân Quang minh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5.png",
+      "description": "Ngay khoảnh khắc học được chiêu 4, Edras kích hoạt sức mạnh thánh ma đạo sư và chuyển sang hình thái Quang minh.\n\nDạng thần\n\nNội tại – Thần khí Quang minh: Sau khi tung chiêu, Edras sẽ cường hóa đòn đánh thường kế tiếp giúp tăng tầm bắn và hiệu ứng xuyên thấu đồng thời gây thêm 50% sát thương. Tung chiêu hoặc đòn đánh cường hóa trúng địch giúp giảm hồi tất cả các chiêu 1 giây. Khi ở trạng thái Quang minh, mỗi tốc đánh thêm sẽ giúp Edras tăng xuyên giáp; Khi ở trạng thái Hắc ám, mỗi công vật lý thêm sẽ giúp Edras tăng tốc đánh.\n\nChiêu 1 – Quang minh thần bộ: Edras tụ lực trong thoáng chốc nhận miễn khống và miễn thương. Sau khi tụ lực hoàn tất, Edras lướt đi theo hướng chỉ định gây sát thương vật lý kèm máu đã mất của mục tiêu thành sát thương vật lý.\n\nChiêu 2 – Thánh quang thần trảm: Edras liên tục vung kiếm chém ra tối đa 4 đạo kiếm khí lên kẻ địch theo hướng chỉ định, mỗi lần gây sát thương vật lý đồng thời hồi máu cho bản thân.\n\nChiêu 3 – Thánh quang hủy diệt: Edras tụ lực trong 3 giây nhận miễn khống, miễn thương. Sau khi tụ lực hoàn tất, Edras vung kiếm phóng ra ba luồng kiếm khí theo hướng chỉ định gây sát thương vật lý lên kẻ địch trúng chiêu. Kể từ lần thứ hai trở đi, kiếm khí đánh trúng cùng một mục tiêu sẽ chỉ gây 30% sát thương. Tụ lực 1 giây sau đạt tối đa sát thương và bị đánh ngắt sẽ được trả lại thời gian hồi chiêu. Khi tung ra kiếm khí vẫn có hiệu ứng miễn khống.\n\nChiêu 4 – Hắc ám xuất thế: Edras giải phóng sức mạnh cuồng bạo trong cơ thể và đổi sang hình thái Hắc ám và quá trình này không thể bị đánh ngắt."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hóa thân Hắc ám",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6.png",
+      "description": "Ngay khoảnh khắc học được chiêu 4, Edras kích hoạt sức mạnh báo thù cuồng nộ và chuyển sang hình thái Hắc ám.\n\nDạng bán thần Hắc ám\n\nNội tại – Ma khí Hắc ám: Sau khi Edras đánh thường, tinh thần hắc ám cũng sẽ thực hiện thêm một đòn đánh thường bổ sung. Edras gây sát thương vật lý, tinh thần hắc ám cũng gây sát thương vật lý. Khi ở trạng thái này, Edras được tăng tốc chạy. Khi ở trạng thái Quang minh, mỗi tốc đánh thêm sẽ giúp bản thân tăng xuyên giáp. Trong trạng thái Hắc ám, mỗi công vật lý thêm giúp tăng tốc đánh.\n\nChiêu 1 – Khát vọng thôn phệ: Edras tụ lực xung phong, xóa làm chậm bản thân và tăng tốc chạy đồng thời mỗi 0.5 giây hồi máu; suốt thời gian tụ lực để xung phong bản thân còn được miễn khống. Nếu tụ lực quá 1 giây, Edras sẽ được tăng thêm tốc đánh trong 3 giây đồng thời tốc chạy tụ lực giảm dần trong vòng 2 giây. Mỗi lần đánh thường trúng địch đều giúp giảm 1 giây hồi chiêu .\n\nChiêu 2 – Ám dạ cuồng trảm: Edras chém ra luồng kiếm khí theo hướng chỉ định gây sát thương vật lý và làm chậm địch trong 2 giây đồng thời khiến chúng chịu hiệu ứng xé toạc. Mục tiêu có hiệu ứng này sẽ phải chịu thêm sát thương vật lý từ các đòn đánh thường của Edras. Nếu mục tiêu là tướng địch, Edras sẽ được hồi máu.\n\nChiêu 3 – Hỗn mang hủy diệt: Edras phóng ra một pháp trận thần bí, thoáng chốc sau pháp trận sẽ bùng nổ gây sát thương vật lý và hất tung những nạn nhân trong phạm vi trong 0.75 giây.\n\nChiêu 4 – Thánh quang xuất thế: Edras áp chế sức mạnh hắc ám trong cơ thể và đổi sang hình thái Quang minh, quá trình này không thể bị đánh ngắt."
+    }
+  ]
+}

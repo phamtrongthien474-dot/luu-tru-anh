@@ -1,0 +1,119 @@
+{
+  "id": "liliana",
+  "name": "Liliana",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/liliana/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28b06811cb721a8ecb28d6a1db401e745a9fd3a39ae401.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Liliana",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4b3a1b156a571f4c9cf270dabeb637c25aa0b6e3393031.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4b3a1b156a571f4c9cf270dabeb637c25aa0b6e347bf71.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Liliana Hồ Quý Phi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/79bdb29348a54ef98b630f11c3a6e2935ef5fa162f40a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cd3297c14a5d0e94c84dba9f9918a7855aa0b73654c3f1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Liliana thần tượng âm nhạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0ccf515d763fc4272c5d1953c6ddbc995b570947792441.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8949ee9952aeda7eb7e81f626a94cd295b570925ec6fb1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Liliana Nguyệt mị ly",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/39f4e07d9a4c4f662f4a8ee256c358475bc5a7961769a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/39f4e07d9a4c4f662f4a8ee256c358475bc5a7961e8081.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Liliana Tiểu thơ anh đào",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d589aebefb9a6a4b5a207a324d63d3875cadcc427ac0c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d589aebefb9a6a4b5a207a324d63d3875cadcc4280b5c1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Liliana Tân nguyệt mị ly",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ddd8fa70e96c0cffcf99c1b0092e60cf5d00cbe65f9e11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ddd8fa70e96c0cffcf99c1b0092e60cf5d00cbe6668481.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Liliana Nữ thần F1",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/79e3e169883c091326c2495ac962c30e5ed4c146298231.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/79e3e169883c091326c2495ac962c30e5ed4c1463810b1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Liliana Thuỷ thủ hồ ly",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1bbe88a7b02531449e5e24d9f8c3ad6d611781f407ee11.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1bbe88a7b02531449e5e24d9f8c3ad6d611781f4698561.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Liliana WaVe",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/270a16bf5a3d40daf84737e0e83df47765969072d89f71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/58666c36c71edd2bf4675756a4cf91e96596908bf2a5e1-e1718878272340.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Liliana Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/78837a94f338e6208a15d325469b7ca665969316ca9411.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/78837a94f338e6208a15d325469b7ca665969316d26881-e1718878263896.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Liliana Lưu Thủy Thần Long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/20575ee697ef70d1cb0e37574045b6e065b37f8d100ef1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/20575ee697ef70d1cb0e37574045b6e065b37f8d17baf1-e1718878256814.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Liliana Thần hổ Xiêm La",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51014-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3051014head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Liliana Ma Pháp Tối Thượng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51015.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51015-1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Yêu hồ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bccaeb073d66775a63c7cb059e4942115aa0fe25ece371.png",
+      "description": "\"Nội tại: \n\nDạng người: Trong trạng thái loài người Liliana sẽ đánh xa.\n\nDạng hồ ly: Tăng giáp và giáp phép và tốc chạy. Đồng thời, đòn đánh thường gây sát thương phép.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Hồ quang lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b6c53e65f737f8e5e6635180797499485aa0fe7f4364f1.png",
+      "description": "\"Khi tung chiêu trong dạng người Liliana ngưng tụ ma lực gây sát thương phép lên những kẻ địch trong phạm vi ảnh hưởng. Nếu có 2 tướng địch trúng chiêu trở lên, đòn đánh thường kế\n\ntiếp của Liliana sẽ được cường hóa gây sát thương phép dựa trên máu tối đa mục tiêu.\n\nKhi ở dạng hồ ly sẽ thành Hồ Vĩ Kích: Liliana vẫy đuôi tấn công kẻ địch phía trước, gây sát thương phép, đồng thời khiến lần đánh thường kế trở thành chuỗi liên hoàn 3 đòn, mỗi đòn gây sát thương phép, kèm hiệu ứng nhảy vồ đến mục tiêu.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hồ quang đạn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/49aba30a719fab17c020a0de18435db15aa0ff2ed92bb1.png",
+      "description": "\"Khi tung chiêu ở dạng người, Liliana bắn ra một luồng đạn ma lực, thứ sẽ phát nổ khi trúng đích gây sát thương phép và 0.75 giây choáng lên những kẻ địch trong phạm vi hiệu lực.\n\nKhi ở dạng hồ ly chiêu thức này sẽ hóa thành Vũ Điệu Yêu Hồ: Liliana lướt về hướng chỉ định gây sát thương phép lên những kẻ địch trúng chiêu. Nếu có nạn nhân là tướng địch, Liliana có thể tung chiêu lần nữa, bắn ra đạn linh lực đuối theo tấn công kẻ địch và gây sát thương phép trong phạm vi.\""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Biến ảnh hoán hình",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/03995e250cf160fa4a152a4413ee93e75aa0ffb9c5b5a1.png",
+      "description": "\"Dạng người: Liliana lướt đi và hóa thành hồ ly gây sát thương phép lên những kẻ địch trúng chiêu, đồng thời làm chậm tốc chạy trong 2 giây. Khi lướt Liliana không thể bị chọn làm mục tiêu, đồng thời tăng giáp và giáp phép cùng công phép trong 2.5 giây.\n\nDạng cáo: Liliana lướt đi và hóa thành người đồng thời để lại pháp trận tại điểm đến và đi khiến các kẻ địch bên trong bị giảm tốc chạy. Sau 1 giây, pháp trận nổ tung gây sát thương phép. Suốt thời gian lướt đi, Liliana không thể bị chọn làm mục tiêu đồng thời tăng công phép trong 2.5 giây.\""
+    }
+  ]
+}

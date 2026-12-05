@@ -1,0 +1,71 @@
+{
+  "id": "bolt-baron",
+  "name": "Bolt Baron",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/bolt-baron/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/bolt-baron-225.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Bolt Baron",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/59800.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/bolt-baron.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Bolt Baron Thiên Phủ - Tư Mệnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/59802.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/59802-1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Bolt Baron Lôi vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/59801.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/305981head.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Bolt Baron Veldora Tempest",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/59804.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/305984head.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Bolt Baron Chúa tể sẩm sét",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/59805.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/305985head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thiên lôi chưởng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/bolt-baron-passive.png",
+      "description": "Đòn đánh thường của Bolt Baron gây sát thương phép. Khi tấn công ở khoảng cách gần sẽ kích hoạt chế độ cận chiến giúp giảm thời gian giãn cách giữa các đòn đánh.\n\nĐòn đánh thường giúp Bolt Baron nhận 1 điểm Thiên lôi, tối đa cộng dồn 6 lần. Khi đạt tối đa sẽ kích hoạt Thiên lôi và giúp ông ta nhận thêm một lần cơ hội tung chiêu cơ bản.\n\nSau khi tung chiêu cơ bản Bolt Baron sẽ nhận được đòn đánh cường hóa và gây sát thương phép lên kẻ địch trong phạm vi rộng và hồi phục máu.\n\nĐòn đánh cường hóa từ xa gây 66% sát thương lên các đơn vị không phải mục tiêu chính và không kích hoạt hiệu ứng đánh thường."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Thiên lôi bộ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/bolt-baron-s1.png",
+      "description": "Bolt Baron hóa thành sấm sét lướt về phía trước gây sát thương phép lên những kẻ địch dọc đường lướt đồng thời nhận lá chắn, kéo dài 2 giây."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Cuồng lôi kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/bolt-baron-s2.png",
+      "description": "Bolt Baron phóng ra một tia sét cuồng nộ về phía trước. Khi đạt đến tầm bắn tối đa hoặc chạm vào kẻ địch, tia sét sẽ phát nổ sau thoáng chốc đẩy lùi địch và gây sát thương phép.\n\nKẻ địch càng gần Bolt Baron thì sẽ bị đẩy lùi càng xa."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ngạo khung thiên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/bolt-baron-s3.png",
+      "description": "Bolt Baron bay lên trời, hóa thân thành Bá chủ Thiên lôi.\n\nQuá trình biến thân kéo dài 1.5 giây, suốt thời gian này Bolt Baron được miễn khống và tăng 30% tốc chạy kèm không bị tường ngăn cản đồng thời tạo ra 5 đạo sấm sét lần lượt đánh ngẫu nhiên kẻ địch xung quanh (ưu tiên tướng). Mỗi cú giật sét gây sát thương phép và giúp Bolt Baron nhận được 1 điểm Thiên lôi và lá chắn, kéo dài 1 giây. Khi đáp đất, Bolt Baron gây sát thương phép cho kẻ địch xung quanh.\n\nBiến thân kéo dài 10 giây, trong thời gian này đánh thường sẽ nhận được 2 điểm Thiên lôi và tạo ra chuỗi sét nảy giữa các kẻ địch và gây sát thương phép. Ngoài ra đòn đánh cường hóa còn được tăng phạm vi gây sát thương."
+    }
+  ]
+}

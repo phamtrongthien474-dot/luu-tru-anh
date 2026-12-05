@@ -1,0 +1,113 @@
+{
+  "id": "sephera",
+  "name": "Sephera",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/sephera/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eef053fb25793d536185559e8bf5a82d5c132caaa102e1.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Sephera",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dd1d860625744c7456f2b184666458995c132cd3c0e771.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dd1d860625744c7456f2b184666458995c132cd3c69611.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Sephera Quý tiểu thư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/453ce9a3dc2b2a6d515299290f72d56e5c132ceece0561.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/453ce9a3dc2b2a6d515299290f72d56e5c132ceed56ea1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Sephera Thần tượng âm nhạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/361724781668eb47a73d49eb6ef52a945d554545251c71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/361724781668eb47a73d49eb6ef52a945d5545452beb31.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Sephera Chiêm tinh gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9783757109a3c3f14c99f24a99966115dc53b9e156611.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9783757109a3c3f14c99f24a99966115dc53b9e247ee1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Sephera Phi vụ thế kỷ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c83e5545f1d114c8a43f3e31df52a9a15fbcb83549d651.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c83e5545f1d114c8a43f3e31df52a9a15fbcb835595601.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Sephera Cô thủ thư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2e399eb31fceaa98f3207c06b128f2846597bee0cb85b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2e399eb31fceaa98f3207c06b128f2846597bee0d2cda1-e1718877840316.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Sephera Bách nhạn ngân linh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46ba3f7f0fe26e2e7b73efd10529260b6597be8833d9f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46ba3f7f0fe26e2e7b73efd10529260b6597be883b3331-e1718877847702.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Sephera Thần thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/73bc99f7135c77c12ec56ffd5b8fabf66597c000611af1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/73bc99f7135c77c12ec56ffd5b8fabf66597c00068e311-e1718877815424.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Sephera Lam Hải phu nhân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/681166cdfca61090043122e22a770c7a6597bf5e4b21f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/681166cdfca61090043122e22a770c7a6597bf5e529881-e1718877832126.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Sephera Thủy Liên Hoa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46213cd1a0750fa654e2bdf0a522482c6597bfb5b50001.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46213cd1a0750fa654e2bdf0a522482c6597bfb5bc4571-e1718877823601.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Sephera NoVa Stardust",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Sephera-Nova.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Sephera-Nova-1.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Sephera S - Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52712.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052712head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Suối nguồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1edc36db741ef6762422a055a31735205c132d23b02563.png",
+      "description": "Nội tại: Mỗi khi tung chiêu Sephera sẽ kích hoạt nội tại Suối nguồn gây sát thương phép lên tướng địch lân cận thấp máu nhất, đồng thời hồi máu cho tướng đồng minh lân cận thấp máu nhất."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Thuỷ âm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e02eec242f1b880e3213136ea243484e5c132d9c5a9431-1.png",
+      "description": "Sephera gảy đàn tấn công 3 kẻ địch lân cận (ưu tiên tướng), gây sát thương phép, đồng thời làm chậm tốc chạy của nạn nhân trong 1 giây. Đặc biệt đòn đánh thường kế tiếp sau khi tung chiêu này sẽ gây sát thương phép, và giúp giảm 1 giây hồi tất cả chiêu."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Ao tù",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48014064d2379808ae4d2477d70f30045c1361a346e411-1.png",
+      "description": "Sephera được tăng tốc chạy trong thoáng chốc, rồi 1.5 giây sau dựng lên một vòng tròn nước gây sát thương phép kèm hiệu ứng choáng, áp dụng đối với những nạn nhân đứng ở rìa."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Sóng ngầm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/023e5341f5aef87afda1047c7ffbaa565c1361d5ef1891-1.png",
+      "description": "Sephera hòa mình vào dòng nước khiến bản thân không thể bị chọn làm mục tiêu trong 1.7 giây, đồng thời giúp hồimáu cho các đồng minh lân cận, và gây sát thương phép lên những kẻ địch cạnh bên."
+    }
+  ]
+}

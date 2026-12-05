@@ -1,0 +1,119 @@
+{
+  "id": "zephys",
+  "name": "Zephys",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/zephys/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/zephys-1.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Zephys",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/zephys.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/zephys-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Zephys Oán linh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46cccdb60f875c9474303e7e62d71a8d5c493918163351.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46cccdb60f875c9474303e7e62d71a8d5c4939181d1041.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Zephys Hiệp Sĩ Bí Ngô",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/84de1c274b7b4d1f6c73341e7ce9f26759f83096532771.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/84de1c274b7b4d1f6c73341e7ce9f26759f83096648b71.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Zephys Dung Nham",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/649e134150b614e8e94c48550d29a1ab5c2c8dc41635e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/649e134150b614e8e94c48550d29a1ab5c2c8dc41d4da1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Zephys Siêu việt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c091b528121fc95a7fbafec96e3c8b335d1085804cdd11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c091b528121fc95a7fbafec96e3c8b335d108580540951.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Zephys Phi thương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0935d753a3a06735117b6603d60fc4a95fa8b988c5edb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0935d753a3a06735117b6603d60fc4a95fa8b988d5f851.png"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Zephys Tư lệnh viễn chinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_102d39bad4a87b35ab960093c774c03e6593f5089ce47.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/659a45148f6f32cb538da3fa453c28906593f5090c3db1-e1718879782169.png"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Zephys Hắc vô thường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_f907a4d928488470abc90036568c50506593f5197e0db.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f907a4d928488470abc90036568c50506593f519f20981.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Zephys Inosuke Hashibira",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/82d33a4c723799818cb1e2bfd2a086ab6593f52cd98c71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/82d33a4c723799818cb1e2bfd2a086ab6593f52cf26081.png"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Zephys Đầu bếp Sashimi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_7b3eba8f148717e5d5f4b4cfcfcb92ce6593f53b7d819.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/42d49e6465c556fc99fe0cf1ee1b70396593f53d0c81a1.png"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Zephys Nghệ nhân đồ chơi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10712.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10712s.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Zephys Kỷ Nguyên Hổ Phách",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10714.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3010714head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Zephys Đại ca đường phố",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10715.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3010715head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Bền bỉ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/70ea3a46ff247e47d163ea46602b5c78583f942dc9d111.png",
+      "description": "Nội tại: Mỗi 3% máu tối đa tổn thất kích hoạt 1% miễn nhiễm sát thương"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đâm lao",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4ad1252ee55a82f317a6a95ff19b4713583f94522b4d81.png",
+      "description": "\"Zephys nhào tới những kẻ thù theo một đường thẳng, gây sát thương vật lý.\n\nĐòn đánh thường tiếp theo gây thêm sát thương vật lý và làm chậm tốc chạy kẻ địch.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Liên kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/90a9d93dc60fa770f3e6b49444547b1a583f946c760ee1.png",
+      "description": "Zephys đánh 4 lần các kẻ địch phía trước, gây sát thương vật lý. Khi trúng địch sẽ hồi máu cho bản thân."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Không kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d703a6ba6bf10afeaeb7771b4513ddef583f94858e4401.png",
+      "description": "\"Zephys đột kích kẻ địch từ trên không, gây sát thương vật lý và hất văng các mục tiêu trong vùng ảnh hưởng.\n\nNgoài ra Không kích còn gây hiệu ứng Rền vang lên các nạn nhân trúng chiêu, khiến các đòn đánh thường hoặc chiêu thức của Zephys gây thêm sát thương phép.\""
+    }
+  ]
+}

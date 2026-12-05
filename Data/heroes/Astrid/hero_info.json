@@ -1,0 +1,113 @@
+{
+  "id": "astrid",
+  "name": "Astrid",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/astrid/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/91a969152f4340611e12e4eeb96a9aa259e021a48fbe91.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Astrid",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15b20fb97ed730bbcffba74eec32be4659e0233890e451.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15b20fb97ed730bbcffba74eec32be4659e02338a0d1d1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Astrid Bạch Kiếm Tiểu Thư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e9ba2dd34a3052af56b8d833c7152b1359e0234e0f92b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e9ba2dd34a3052af56b8d833c7152b1359e0234e1fc611.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Astrid Siêu sao bóng chày",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/92d863cf2d3e686b0856d9219784af355b98d58e3cb7b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/92d863cf2d3e686b0856d9219784af355b98d58e432941.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Astrid Tổ trưởng học đường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/96d59bce5dfc5d645ee0cab5745039e25e53a3b8a08a51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/96d59bce5dfc5d645ee0cab5745039e25e53a3b8b05051.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Astrid thần thoại hy lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/af9faf07135d7ba76770a97ec18575cd6117640d3ef191.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/af9faf07135d7ba76770a97ec18575cd6117640dc91601.png"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Astrid Xứ sở diệu kỳ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5b01a434a6a5094587c3918a38fe3c8a6596547d70f991.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5b01a434a6a5094587c3918a38fe3c8a6596547d782bb1-e1718878616845.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Astrid Thần Trí Tuệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d1f6526e8e830c1e1e7946863b4dd7eb659654c800e6a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/962ddd10d5b4a3a5b99521adf60dab52659654c808b9a1-e1718878607858.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Astrid Nữ tổng tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/93d1d94976512d3012b86be81b69545d6596551d5ef2a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/93d1d94976512d3012b86be81b69545d6596551d668551-e1718878598376.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Astrid Hoa anh đào",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50208.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50208-1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Astrid Nữ thuyền trưởng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50209.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305029head.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Astrid Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50210.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3050210head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Astrid Nữ Hoàng Bất Bại",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/50211.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/3050211head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Kiếm Tâm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/abcf17da55f204e8f45e64916f86dc8b59e0221cc54241.png",
+      "description": "Nội tại: Mỗi đòn đánh thường trúng tướng địch (trừ Đột kích) sẽ giúp Astrid giảm hồi chiêu cho Chiêu 1 và Chiêu 2 (giảm nửa hiệu quả khi mục tiêu là quái rừng)."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Bạt Kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10450bf3def43e5567d4e3cf7fc1e14259e022b19cf761.png",
+      "description": "Astrid vung thanh kiếm cực đại gây sát thương vật lý lên những kẻ địch lân cận. Mỗi kẻ địch trúng chiêu giúp Astrid nhận cộng dồn tốc đánh và tốc chạy, tối đa 3 cộng dồn."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Quả Cảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ad69e4b4519125fbf23419020c5973a459e022ea2af161.png",
+      "description": "Astrid lướt theo hướng chỉ định, khiến đòn đánh kế tiếp trở thành Đột kích, gây sát thương vật lý, và làm chậm tốc chạy của kẻ địch trúng chiêu. Đồng thời, Astrid nhận được lá chắn sát thương."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Cự Kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c4a08f0a9a741a2054f4306f5d92591059e0232482e571.png",
+      "description": "Astrid tập trung sức mạnh trong 2 giây giúp miễn nhiễm mọi sát thương và khống chế. Sau đó, cô vung kiếm gây sát thương chuẩn (tối đa 1000 với quái và lính) và làm choáng tất cả nạn nhân trúng phải. Sát thương chuẩn trúng tướng địch sẽ kèm hút máu."
+    }
+  ]
+}

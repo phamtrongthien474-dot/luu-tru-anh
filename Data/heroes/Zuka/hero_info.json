@@ -1,0 +1,113 @@
+{
+  "id": "zuka",
+  "name": "Zuka",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/zuka/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5166c51f37b444810f2ae3df056920d5c4938c59a4821.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Zuka",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ba9f847a4e2c11b8bb91aeb40dacb9865c4938a68a1261.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ba9f847a4e2c11b8bb91aeb40dacb9865c4938a690e2a1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Zuka Đại Phú Ông",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51688b10d5464b3d4f736dc9d1d4458f5c4939439b2751.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51688b10d5464b3d4f736dc9d1d4458f5c493943a26c41.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Zuka Giáo Sư Sừng Sỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2225114632e2b46f7cf7b9fe6386f7db5a55d2269d2721.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2225114632e2b46f7cf7b9fe6386f7db5a55d226bbefa1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Zuka Phát Tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/702684bc80b5700697e3de3b8c2ff40d5a815a2368ab51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/702684bc80b5700697e3de3b8c2ff40d5a815a23772f91.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Zuka Gấu Nhồi Bông",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/49f821fa8c685b687bcceb2c6a12d66c5af2a38bbc5b91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/49f821fa8c685b687bcceb2c6a12d66c5af2a38bc2d3f1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Zuka Diệt nguyệt nguyên soái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5dd19c5b9f64c37c67d0a72faa25b375cc13483da99e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50374b304426e8f7fa8e11fb4347114f5cc136bd975511.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Zuka Đầu bếp hoàng cung",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7e2785b31fc0a7b56e862ce2842f12d5fc52251056851.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7e2785b31fc0a7b56e862ce2842f12d5fc522511641f1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Zuka Mãnh hổ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/df69eb0f0ac5bce7801b7938334ad4486117602b2128b1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/df69eb0f0ac5bce7801b7938334ad4486117602ba23f61.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Zuka Rapper Big Panda",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fdcdcd9d653eed69bfb04d4e46d8e017659658ed71ae81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fdcdcd9d653eed69bfb04d4e46d8e017659658ed791d61-e1718878826151.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Zuka Ngư ông đắc lợi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d6b0c4fa8acd100703d8bc773976530166039859746f01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d6b0c4fa8acd100703d8bc7739765301660398597c33f1-e1718878816581.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Zuka Xích Hùng Chiến Giáp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50311.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3050311head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Zuka Mafia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50313.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3050313head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Võ Hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3a93009e66b6b3e5ba706d98cacd5802596c75914e0ea1.png",
+      "description": "\"Nội tại: Mỗi 15 giây khi gây sát thương lên tướng địch giúp kích hoạt nội lực\n\nZuka, tăng thêm công vật lý trong 1 thời gian.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Loạn Đả Bổng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f34afbab2fedcab295fc114a696fb23c596c75c66d5b21.png",
+      "description": "\"Zuka lướt tới trước vung gậy phỉ thúy tấn công kẻ địch, gây sát thương vật lý lên những nạn nhân lân cận. Chiêu thức này có thể tái sử dụng trong vòng 5 giây kế, đồng thời mỗi\n\nlần tung chiêu cường hóa đòn đánh thường kế tiếp của Zuka giúp gây thêm sát thương vật lý và gia tăng tầm đánh.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Phi Thân Kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16c8ac0619c53a1bd59bd4dfa2dd3f6e596c76135df001.png",
+      "description": "Zuka lộn nhào về phía trước, gây sát thương vật lý lên những nạn nhân trúng chiêu dọc đường bay. Tung chiêu trúng đích giúp Zuka nhận lá chắn trong 2.5 giây, đồng thời cường hóa đòn đánh thường kế tiếp gây thêm sát thương vật lý (tăng theo cấp tướng) và hất tung các kẻ địch lân cận trong 0.5 giây. Khi khiên vỡ, Zuka được hồi máu mỗi giây trong 3 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Trầm Trọng Lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0beb67ad3bb69a788afda77e97ac6283596c766121e3a1.png",
+      "description": "Zuka phóng vút lên không rồi nện xuống mặt đất, gây sát thương vật lý lên các nạn nhân trong vùng ảnh hưởng, đồng thời làm choáng trúng trong 1 giây. Đòn đánh thường kế tiếp của Zuka được cường hóa, gây thêm sát thương vật lý lên những kẻ địch lân cận."
+    }
+  ]
+}

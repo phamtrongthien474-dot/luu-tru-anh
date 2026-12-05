@@ -1,0 +1,53 @@
+{
+  "id": "charlotte",
+  "name": "Charlotte",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/charlotte/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/20600s.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Charlotte",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/20600.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/20600s.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Charlotte Hexsword",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/20601.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/20601s.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thất tinh kiếm trận",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/1-removebg-preview.png",
+      "description": "Nội tại: Bất kỳ chiêu nào của Charlotte trúng đích đều sẽ giúp cô được cường hóa chiêu tiếp theo, đồng thời tích lũy 1 cộng dồn dấu ấn. Đủ 3 cộng dồn, Charlotte sẽ được cường hóa đòn đánh thường kế tiếp."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tam giác kiếm khí",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/2-removebg-preview.png",
+      "description": "Chiêu khởi đầu: Charlotte tung tam giác kiếm khí theo hướng chỉ định, gây sát thương cho kẻ địch trên đường bay, gây sát thương vật lý và tăng tốc cho bản thân."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Lục thức kiếm ảnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/3-removebg-preview.png",
+      "description": "Chiêu khởi đầu: Charlotte đột kích theo hướng chỉ định gây nhiều lần sát thương vật lý và hồi máu cho bản thân."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Phá không quang điếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/4-removebg-preview.png",
+      "description": "Chiêu khởi đầu: Vẽ lên những đường kiếm ảnh gây sát thương vật lý cho mục tiêu và làm chậm chúng, đồng thời nhận miễn khống và miễn thương."
+    }
+  ]
+}

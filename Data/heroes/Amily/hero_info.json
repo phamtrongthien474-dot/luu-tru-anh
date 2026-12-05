@@ -1,0 +1,101 @@
+{
+  "id": "amily",
+  "name": "Amily",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/amily/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/65b8d8e674af00ee4ecbb4030e8fac385b88ea13824d31.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Amily",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7cf166510b07a9996810020bc87d806a5b88ea310908e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7cf166510b07a9996810020bc87d806a5b88ea3110ca91.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Amily Đặc cảnh NYPD",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/58922be4a508108552db403fb6c031295b88ea54cffa11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/58922be4a508108552db403fb6c031295b88ea54d7b741.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Amily Thư ký",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/32d9ee54dc31eb8dfed5342aef3846995c62405f5a0581.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/32d9ee54dc31eb8dfed5342aef3846995c62405f60bb41.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Amily Đặc công nhện đỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/377238cf21ad73aa0fbcf77f6185724c5c7e4bd09132f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/377238cf21ad73aa0fbcf77f6185724c5c7e4bd0986841.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Amily Thỏ may mắn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd1286a8e58883aa706889ee564479c35e4534751be041.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd1286a8e58883aa706889ee564479c35e4534752b1801.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Amily Võ thần thiên hà",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0db9aaeb584e9fc8b692218f424759705fbcba42aef691.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0db9aaeb584e9fc8b692218f424759705fbcba42bfa721.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Amily Khủng long xanh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/908b7ef791207eb92afcb10ca1fd753f65953f4c3eba41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/908b7ef791207eb92afcb10ca1fd753f65953f4c465341-e1718878002512.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Amily Nữ đội trưởng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0ba1195521916b35bbdba0573115b9456595407dd70fb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0ba1195521916b35bbdba0573115b9456595407dde93d1-e1718877994497.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Amily Hội ám hoàng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a2a2fc1177252faf9958b9eb0aa568d65954116d29a81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a2a2fc1177252faf9958b9eb0aa568d65954116da6111-e1718877987882.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Amily Thám tử trung học",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19312.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3019312head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Đơn đả độc cước",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ec5c84296c683559bf8e2317afe747fd5b88bb9bcb5491.png",
+      "description": "Nội tại: Amily sở hữu khả năng chiến đấu điêu luyện đến mức các đòn đánh thường và Liên hoàn cước chỉ trúng một mục tiêu sẽ gây thêm 50% sát thương"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tàng đao kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/23ad6fc045854032d8423ffb4ae505655b88bc0f204201.png",
+      "description": "Amily phóng tàng đao công kích mục tiêu, vũ khí này nảy lan tối đa 4 lần gây sát thương vật lý kèm hiệu ứng làm chậm tốc chạy, riêng nạn nhân đầu tiên bị làm chậm mạnh tốc chạy trong 1 giây. Sau khi công kích hết các mục tiêu, lưỡi đao nảy trở về bản thân giúp Amily tăng 20% tốc chạy trong 3 giây, và hồi máu kèm 30% giảm thời gian hồi chiêu này."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Liên hoàn cước",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/820466c2865c374152d409f6c6fef1265b88bd507e60c1.png",
+      "description": "Kích hoạt: Amily lướt theo hướng chỉ định tung hai cú đá gây sát thương vật lý, đặc biệt cú đá thứ hai sẽ gây hiệu ứng hất văng và cường hoá đòn đánh thường kế tiếp gây thêm sát thương vật lý kèm hiệu ứng đòn đánh. \n\nNội tại: Sau khi thoát khỏi giao tranh Amily được tăng tốc chạy và hồi 1% máu và năng lượng tối đa mỗi giây"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Cuồng bạo cước",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/95c375987886101d4dac08d25d0dc72e5b88bdbb4f3dd1.png",
+      "description": "Sau 1 giây vận công, Amily gây sát thương phép diện rộng và cường hoá bản thân giúp tăng công vật lý, tốc chạy cùng miễn thương. Suốt thời gian cường hoá Amily gây sát thương phép lên kẻ địch lân cận mỗi giây; hiệu ứng kéo dài 8 giây"
+    }
+  ]
+}

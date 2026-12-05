@@ -1,0 +1,83 @@
+{
+  "id": "yan",
+  "name": "Yan",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/yan/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f9471319a98fac8dce266dc86cd1efea658d4042ae0051.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Yan",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c981df9f322a34a4bc1ba3eaed5f1e1b658d4055d310e-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4ab0b3ec9dd49e1534e876bd39d74010658d405697b3c1-e1718875768425.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Yan nhà chế tác",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/70aaf11ed6de187a6241d9ed21a304cc65967f159a8751.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/70aaf11ed6de187a6241d9ed21a304cc65967f15a262c1-e1718875753634.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Yan Tanjiro Kamado",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dfa83882442bde83b27c51d9ee24ddc265967f7351fcb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dfa83882442bde83b27c51d9ee24ddc265967f735e3271-e1718875739358.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Yan Công tước Norman",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/655500cc927bc5ff2a5c9a030d46e7fa65967fc2457b01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/655500cc927bc5ff2a5c9a030d46e7fa65967fc24d2b01-e1718875724169.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Yan Giấc mơ sao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/54404.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/54404s.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Yan Bích Hạc Phiên Vân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54405.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54405-1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Yan Nghệ nhân trung thu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54406.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305446head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thiên sơn kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fc03070fa0ef1f470c555beb9152c711658d4b4936dfe1.png",
+      "description": "Mỗi khi dùng chiêu 1, chiêu 2, Yan được tích 1 cộng dồn. Đủ 2 cộng dồn sẽ được cường hóa đòn đánh thường tiếp theo. Căn cứ theo chiêu nào dùng trước đó để có hiệu ứng cường hóa riêng. Đánh trúng tướng địch giúp bản thân nhận được hồi máu và tăng tốc đánh."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Phá vân kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b12b549ed8ffba3c0efc7d9b98983168658d4b8c83cfd1.png",
+      "description": "Dùng vũ khí gây sát thương, làm chậm địch và cường hóa bản thân. Sau đó Yan tụ lực nhảy lên và chém xuống gây sát thương trong phạm vi và hất tung địch."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hoành long kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a2e7df0c941762e644b87d746de7b945658d4bc41b9051.png",
+      "description": "Lướt nhanh theo quỹ đạo, nhận miễn khống và gây sát thương lên địch trên đường lướt. Khi được cường hóa, sẽ có hiệu ứng riêng."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thánh quang bút",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/feb702cd4e7e030035b78c12e8d563c7658d4c124bbf41.png",
+      "description": "Yan giải phóng toàn bộ phong ấn và nhận miễn khống đồng thời miễn thương. Sau 1 giây, Yan gây sát thương lên kẻ địch trong phạm vi và khiên giai đoạn 2 của chiêu cuối tiến vào trạng thái cường hóa."
+    }
+  ]
+}

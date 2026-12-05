@@ -1,0 +1,71 @@
+{
+  "id": "erin",
+  "name": "Erin",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/erin/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1d3b1c36a643cb6d58c704139a2c24d65af7afac34cb1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Erin",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d283b5fb9c1b8f7d86a8b189e123361765af7b2c55e681.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d283b5fb9c1b8f7d86a8b189e123361765af7b2c5f3dd1-e1718875535623.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Erin Mộc tinh linh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/56701.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/56701s.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Erin Tình yêu cổ tích",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56703.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56703s.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Erin Huyễn Ảnh Mị Điệp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56704.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56704-1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Erin Nhạc Công Phiêu Du",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56705.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305675head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Diệp vũ tinh linh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Remove-bg.ai_1718794259849.png",
+      "description": "Nội tại: Đòn đánh thường của Erin trúng kẻ địch sẽ gây sát thương và giúp bản thân nhận được năng lượng. Sau khi đầy năng lượng, cô nàng sẽ được tăng tốc bất ngờ và cường hóa đòn đánh thường kế. Khả năng xuyên song giáp/hút máu của Erin là toàn năng, tùy theo mức độ xuyên giáp/hút máu hoặc xuyên giáp phép/hút máu phép cái nào lớn hơn"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Diệp vũ kim quang",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Remove-bg.ai_1718794258394.png",
+      "description": "Erin bắn ra mũi tên kim diệp gây sát thương cho mục tiêu đầu tiên và cộng dồn 1 dấu ấn nguyệt quế. Ngoài ra sau khi bắn trúng mục tiêu là tướng địch hoặc bay đến nơi xa nhất, mũi tên sẽ nổ thành pháp trận gây tiếp sát thương cho kẻ địch chạm phải và làm chậm chúng"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Diệp vũ hồ điệp",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Remove-bg.ai_1718794256820.png",
+      "description": "Erin nhận được chúc phúc hoàng kim lập tức hồi đầy năng lượng và cộng dồn dấu ấn nguyệt quế giúp bản thân miễn làm chậm đồng thời tăng tốc đánh"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Diệp vũ nguyệt quế",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Remove-bg.ai_1718794236406.png",
+      "description": "Khi đầy năng lượng, Erin sẽ nhận được 1 dấu ấn nguyệt quế. Khi đạt 6 dấu ấn, cô sẽ được mở khóa chiêu cuối giúp tăng tốc chạy và liên tục bắn ra kim diệp gây sát thương lên kẻ địch ít máu nhất lân cận đồng thời tiêu hao các dấu ấn cùng với giảm hồi chiêu 2."
+    }
+  ]
+}

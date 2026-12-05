@@ -1,0 +1,113 @@
+{
+  "id": "elsu",
+  "name": "Elsu",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/elsu/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/449789489494c0f108a3db5db3098e585bc98d17e666b1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Elsu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fec52948b2886e191fa03b45047ae6e45bc98f982cf5d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fec52948b2886e191fa03b45047ae6e45bc98f98341211.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Elsu Mafia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b4df1c0fa5e24e16da5a9c9541bf50b95bc98fca94c131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b4df1c0fa5e24e16da5a9c9541bf50b95bc98fca9bba71.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Elsu Guitar tình ái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5cf2a5b09915dc689482968629eedfbd5c623e3732c1f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5cf2a5b09915dc689482968629eedfbd5c623e3738d4a1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Elsu Cảnh vệ thảo nguyên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/66b71060dc113135581e6983a590bb045ef5f4f7116a51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eea656cbce00a9c007697dd3cda57b415cadcc07b04f41.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Elsu Chiến binh bóng tối",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54bd36c2b3f27e0d91db1665f4e542115d6f9c408d09f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54bd36c2b3f27e0d91db1665f4e542115d6f9c409445b1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Elsu Sứ giả tận thế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/742ade5e200598209af8050dd019b5285ed0d57e1a5271.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/742ade5e200598209af8050dd019b5285ed0d57e2147b1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Elsu Hỏa diệm Chu Tước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ddf1e34688e3524097587fdc418357286596481565d551.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ddf1e34688e3524097587fdc41835728659648156d92e1-e1718877944425.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Elsu Trấn thiên phi hồ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dc1121da3b008bc7e092baebe6acd93a659648623b55d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dc1121da3b008bc7e092baebe6acd93a6596486242d3e1-e1718877933841.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Elsu Xạ thủ tinh linh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ca43301bcc6ec91df4ec2a1e532483e659648a16ce781.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ca43301bcc6ec91df4ec2a1e532483e659648a174af31-e1718877923264.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Elsu Tuyết ưng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ff05adcb48b7a7a79b9be19b56b292665964d72389601.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ff05adcb48b7a7a79b9be19b56b292665964d724085f1-e1718877913798.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Elsu DJ <Siêu đẳng>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19613-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3019613head-1.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Elsu Xạ thần mộng giới",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19614.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3019614head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Bắn tỉa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ec43db4942e0a3ff0d243b27cc26c6955bc98ff924c2e1.png",
+      "description": "Các đòn đánh thường của Elsu gây sát thương vật lý, tuy nhiên sẽ không thể gây chí mạng. Thay vào đó, với mỗi 1% chí mạng Elsu sở hữu, anh sẽ được tăng 3 công vật lý. Nội tại: Khi rời khỏi giao tranh 5 giây và đứng gần địa hình vách núi, Elsu sẽ nguỵ trang trong thời gian ngắn, gia tăng tốc độ di chuyển và trở nên mờ nhạt đi"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Ưng trạm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/541779a66c0b049914df652690a22cf05bc98e5808b9c1.png",
+      "description": "Kích hoạt: Elsu cài đặt một thiết bị Ưng trạm tại chỗ giúp cung cấp tầm nhìn trong phạm vi 600 - 1000 khoảng cách (tăng theo cấp tướng). Ưng trạm tồn tại trong 300 giây, có thể tích trữ tối đa 2 cái, và đặt tối đa 3 cái trên bản đồ. Khi đứng trong phạm vi của Ưng trạm, Elsu được tăng thêm sát thương mỗi đòn bắn lên quái rừng (tối đa 250), nhưng sẽ bị vô hiệu hoá khi tướng địch giẫm lên. \n\nNội tại: Đứng tại chỗ mỗi giây giúp Elsu tăng xuyên giáp (tăng theo cấp tướng), tối đa cộng dồn 5 lần. Nếu Elsu di chuyển sẽ không được làm mới nội tại nữa."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Viễn trình kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/236e8ede3380192a84f4d06e51beb5815bc98e8ebf3361.png",
+      "description": "Elsu nhắm bắn gây sát thương vật lý kèm làm chậm tốc chạy lên tướng đầu tiên trúng phải. Elsu cần ngắm bắn trong 2 giây để gia tăng khoảng cách và độ chính xác."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Giật bắn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a51dfc36484425637ae76ef9a70d9bea5bc98ed0545bb1.png",
+      "description": "Elsu lộn ra phía sau rồi lập tức bắn về phía trước gây sát thương vật lý và làm chậm tốc chạy của nạn nhân. Khi đáp đất Elsu được tăng tốc chạy trong 2 giây, nhưng nếu tung chiêu hoặc đánh thường sẽ lập tức giải trừ hiệu ứng này"
+    }
+  ]
+}

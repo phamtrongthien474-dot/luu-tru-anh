@@ -1,0 +1,119 @@
+{
+  "id": "raz",
+  "name": "Raz",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/raz/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6b79035779ab9195c76d91b3f2e7ca79591e6857831601.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Raz",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c5cdd906de9c6f1e2a9f349a0c8a64ad591e6990ac0621.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c5cdd906de9c6f1e2a9f349a0c8a64ad591e6990c21261.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Raz Đại tù trưởng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/030f0f59184dc9591ab3a5a29c88d27e591e6a2fc9d221.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/030f0f59184dc9591ab3a5a29c88d27e591e6a2fe3ac71.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Raz Băng Quyền Quán Quân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b38a4d2f9466f52da57eda6dd06a6aa25aa9f1691e6421.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b38a4d2f9466f52da57eda6dd06a6aa25aa9f169335b61.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Raz Chiến thần Muay Thái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_44a9477ac9de0249c21995b672ce9da45b7d4ab8864c2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/44a9477ac9de0249c21995b672ce9da45b7d4ab88df541.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Raz Siêu việt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3d8d14aaed39e8e82678871a1f6ed7b25e4534307e0da1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3d8d14aaed39e8e82678871a1f6ed7b25e4534308de601.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Raz Gon",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9d11c02be6b8dc8b5a5349135f005866594fbe95f6621.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9d11c02be6b8dc8b5a5349135f005866594fbe9671d11-e1718878992349.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Raz Bão vũ Cuồng lôi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cbe26f3fd92e6a3ac8a9aee2db72b9ea6594fc5c470c21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cbe26f3fd92e6a3ac8a9aee2db72b9ea6594fc5c4df691-e1718878980992.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Raz MC Võ đài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f1879ec122395e77fde8d522274d9b3a6594fcb2becc81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f1879ec122395e77fde8d522274d9b3a6594fcb2c63e01-e1718878972623.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Raz Mãnh lôi thần quyền",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d11085e14e5a516d79c1330a8d3e23046594fcf4956231.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d11085e14e5a516d79c1330a8d3e23046594fcf49d1971-e1718878946964.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Raz Saitama Cosplay",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8f6a36dd57ea9f1a9f958f51126455a7659500c9381831.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8f6a36dd57ea9f1a9f958f51126455a7659500c93fb2f1-e1718878934231.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Raz Siêu cấp tin tặc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a240a3924f7682273693743137b2f11c6595013355dd11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a240a3924f7682273693743137b2f11c659501335db0d1-e1718878926359.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Raz Lễ hội té nước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15712.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3015712head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Raz Đại chiến bùng nổ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15714.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3015714head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Đấm Và Lách",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28496fb3102bced9fbd0b35fe08872aa591e6dedf17181.png",
+      "description": "\"Nội tại - Lách: Sau khi tung chiêu thức Raz có thể lập tức lách bước với tốc độ di chuyển cực cao.\n\nNội tại - Đấm: Cú đấm đầu tiên và cú đấm thứ ba gây sát thương phép kèm hiệu ứng đẩy lùi địch.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Cú Đấm Thăng Hoa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4b839616ce567a2780502da62b05956f591e6e31756d61.png",
+      "description": "\"Raz lao tới tung một cú đấm móc đầy uy lực lên những kẻ địch trong vùng ảnh hưởng, gây sát thương phép kèm hiệu ứng hất tung.\n\nChiêu thức tung trúng đích giúp hồi nội năng.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Cú Đấm Chân Không",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2041b9f316ef59f8b78bf2f9cdf5daff591e6e6c2c81d1.png",
+      "description": "\"Raz vung tay mạnh đến mức sức gió của cú đấm gây sát thương phép kèm hiệu ứng làm chậm tốc chạy và giảm giáp phép lên kẻ địch đầu tiên trúng phải.\n\nChiêu thức tung trúng đích giúp hồi nội năng.\""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Tả Xung Hữu Đột",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/65594eb93b7c5b165371bc69cbaace01591e6ea53e9ec1.png",
+      "description": "\"Raz ủi người về phía trước tung ra một cú đấm bộc phá, gây sát thương phép, kèm hiệu ứng đẩy lùi lên kẻ trúng chiêu\n\nChiêu trúng đích giúp hồi nội năng.\""
+    }
+  ]
+}

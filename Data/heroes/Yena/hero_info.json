@@ -1,0 +1,131 @@
+{
+  "id": "yena",
+  "name": "Yena",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/yena/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/61fa157164bf9d99e65bf40b802fb5745cfe1cd72c4671.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Yena",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/70ea305ed24716682532486c9625a8315cfe1cf6922681.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/70ea305ed24716682532486c9625a8315cfe1cf69999f1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Yena Khuyên Bạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ec24c5adf78906885334f89fa7a799445cfe1d134e4f31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ec24c5adf78906885334f89fa7a799445cfe1d1355a711.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Yena Thỏ may mắn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54ea14e04a555d4e2fa57e48843b2b865db5892145f2b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54ea14e04a555d4e2fa57e48843b2b865db5892155b631.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Yena Chiến binh nguyệt tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/42442c73fdbed30616da2d7bff0a8b435ed48aa72f41a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/42442c73fdbed30616da2d7bff0a8b435ed48aa73eed81-e1718877168390.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Yena Hoạt náo viên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5b27493d00df24e413198024d96d0dee5ed4cf0a343e11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5b27493d00df24e413198024d96d0dee5ed4cf0a4487d1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Yena Dạ nguyệt thánh nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/182eaa432f1444b31b7f573acb9546a25fbb734ee15d41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/182eaa432f1444b31b7f573acb9546a25fbb734ef0cc21.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Yena Giảng viên tình ái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18f031e397da0bf519acd964bc4754ca61178b9a4091f1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18f031e397da0bf519acd964bc4754ca61178b9aaedd31.png"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Yena Huyền cửu thiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/95de24cddbe917e0a886b9b9756728c06594ed13d688a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/95de24cddbe917e0a886b9b9756728c06594ed13e01ea1-e1718877155199.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Yena Vũ điệu Giáng sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1f58f400a441321db1ba1d4e0a07c9576594ed61736771.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1f58f400a441321db1ba1d4e0a07c9576594ed617b1611-e1718877147857.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Yena WaVe",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7fb1cfdf5ea8d6994fea466ef97cef076594edc9e687b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7fb1cfdf5ea8d6994fea466ef97cef076594edc9ee5771-e1718877138947.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Yena Nữ cướp biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/feb4b2ca2a24bacc9f7b49082f688e266594ee26c13cd1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/feb4b2ca2a24bacc9f7b49082f688e266594ee26c8a001-e1718877119536.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Yena Nữ hoàng thể thao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce35d9b3a07845e50d1fb824a20ac7e26594f0ea39b371.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce35d9b3a07845e50d1fb824a20ac7e26594f0ea416251-e1718877105518.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Yena Trấn Yêu Thần Lộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15413.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15413-1.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Yena Thần Sứ kiều diễm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15414.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3015414head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Yena Hoa tiêu mộng giới",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15415.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3015415head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Bán nguyệt trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/843e42c9e6559bd076697edb1ca0289a5cfe1e17037891.png",
+      "description": "Khi Yena dùng Song đao, cô được tăng tốc chạy. Đặc biệt mỗi lần cô sát thương tướng địch sẽ gây kèm hiệu ứng Nguyệt trảm; khi tích đủ 5 điểm cộng dồn hiệu ứng Yena sẽ gây sát thương vật lý, đồng thời khiến mục tiêu bị câm lặng và giảm tốc chạy.\n\nYena cần có một khoảng thời gian hồi trước khi có thể áp dụng Nguyệt trảm lên cùng một kẻ địch.  Khi Yena dùng Nguyệt đao, cô bị giảm tốc đánh, nhưng bù lại được tăng sát thương gây ra. Chưa hết, suốt thời gian Yena tung các kỹ năng, cô được miễn hiệu ứng và miễn thương."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Toái nguyệt trảm / Tụ nguyệt trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/abd8ee3ebabd4c68ef78f23333cd642e5cfe1ebde3e391.png",
+      "description": "Loan đao: Toái nguyệt trảm  Yena lướt theo hướng chỉ định vung đao chém địch gây sát thương vật lý; nếu lượt đầu trúng đích, Yena có thể lướt tiếp lượt hai trong vòng 5 giây. Chiêu thức này có thể tung tối đa 2 lượt trước khi bắt đầu thời gian hồi chiêu. \n\nViên đao: Tụ nguyệt trảm  Yena tụ lực 2 giây rồi vung Nguyệt đao gây sát thương vật lý theo hướng chỉ định; tụ lực càng lâu sát thương càng mạnh.  Nếu có nạn nhân trúng chiêu, Yena có thể dùng Tụ nguyệt trảm lần 2 trong vòng 5 giây kế."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Luân nguyệt trảm / Tứ nguyệt trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1f2b38047938b69bc2d5b127d317bc035cfe2049d27681.png",
+      "description": "Song đao - Luân nguyệt trảm:  Yena phóng Song đao theo hướng chỉ định, gây sát thương vật lý, Song đao xoay tròn liên tục tại điểm cuối, gây sát thương vật lý lên mục tiêu trong phạm vi và giảm tốc chạy.\n\nNguyệt đao - Tứ nguyệt trảm: Yena vung Nguyệt đao chém 4 lần theo hướng chỉ định, mỗi lần gây sát thương vật lý, đồng thời mỗi nhát chém sẽ khiến mục tiêu bị làm chậm và đẩy lùi. Riêng đợt 4 sẽ hất văng mọi mục tiêu. Đặc biệt nếu Yena tiến lại gần Song đao sẽ tự động thu hồi vũ khí và giúp bản thân giảm thời gian hồi chiêu này, bất kể đang cầm Song đao hay Nguyệt đao."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Mãn nguyệt trảm / Hoành nguyệt trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/605c29916ce0ffee01a7cfbb4a240da35cfe2083765691.png",
+      "description": "Song đao - Mãn nguyệt trảm: Yena ghép cặp vũ khí thành Viên đao, gây sát thương vật lý lên các kẻ địch lân cận, đồng thời tăng công vật lý liên tục. Sau khi kích hoạt, Yena chuyển 3 chiêu hiện tại thành bộ chiêu mới sử dụng Nguyệt đao.\n\nNguyệt đao - Hoành nguyệt trảm: Yena tách vũ khí thành cặp Loan đao chém ngang bốn phía, gây sát thương vật lý lên các nạn nhân lân cận, đồng thời tự tăng tốc đánh liên tục 5 giây. Sau khi kích hoạt, Yena chuyển 3 chiêu hiện tại thành bộ chiêu mới sử dụng Song đao."
+    }
+  ]
+}

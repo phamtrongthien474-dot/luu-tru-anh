@@ -1,0 +1,59 @@
+{
+  "id": "goverra",
+  "name": "Goverra",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/goverra/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/goverra-1.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Goverra",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/goverra.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/goverra-11.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Goverra Kỳ Nghỉ Hoàn Mỹ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/59601.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/305961head.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Goverra Swampseer",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/59602.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/305962head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Binh đoàn thiết vệ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/SeaTalk_IMG_20250708_112716.png",
+      "description": "Mỗi khi Goverra hạ gục một kẻ địch, cô sẽ triệu hồi một Thiết vệ và nó sẽ tự động tấn công kẻ địch lân cận. Khi thời gian tồn tại kết thúc, Thiết vệ sẽ tìm một Thiết vệ cùng cấp gần đó để hợp thể và thăng cấp (tối đa thăng lên cấp 3). Nếu không có Thiết vệ để hợp thể, nó sẽ tự hủy và gây sát thương phép lên các kẻ địch xung quanh (bán kính vụ nổ tăng theo cấp của Thiết vệ).\n\nTối đa có thể tồn tại 4 / 2 / 1 Thiết vệ (giảm số lượng theo cấp độ Thiết vệ). Khi vượt quá giới hạn, các Thiết vệ cũ hơn sẽ cố gắng hợp thể hoặc tự hủy."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tiêm kích tuần hành",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/SeaTalk_IMG_20250708_111713.png",
+      "description": "Goverra chỉ huy máy bay tiêm kích tấn công các kẻ địch dọc đường, gây sát thương phép. Sau 2 lần tấn công, lần thứ ba sẽ gây tiếp sát thương phép lên mục tiêu.\n\nTái kích hoạt chiêu thức sẽ khiến máy bay tiêm kích chia làm 2 máy bay ném bom nhỏ tiếp tục tấn công trong phạm vi. Nếu kẻ địch bị cả 2 máy bay nhỏ ném bom trúng đích, hắn sẽ bị làm chậm"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Mệnh lệnh tập kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/SeaTalk_IMG_20250708_111722.png",
+      "description": "Goverra triệu hồi Binh đoàn thiết vệ tại vùng chỉ định, gây sát thương phép. Sau 1 giây, Thiết vệ sẽ tự động tấn công mục tiêu đối địch trong phạm vi.\n\nMỗi 15 – 12 giây, Goverra sẽ dự trữ thêm một đợt thả Thiết vệ, tối đa dự trữ 3 lần (ảnh hưởng bởi cơ chế giảm hồi chiêu)."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Tín hiệu hủy diệt",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/SeaTalk_IMG_20250708_111726.png",
+      "description": "Goverra phóng một thiết bị tín hiệu về phía mục tiêu chỉ định, gây choáng và đánh dấu mục tiêu. Trong thời gian bị đánh dấu, cứ mỗi 0,5 giây mục tiêu sẽ chịu sát thương phép và bị làm chậm. Khi thời gian đánh dấu kết thúc, thiết bị sẽ phát nổ và gây sát thương phép.\n\nKhi kích hoạt chiêu cuối, các Thiết vệ trong khu vực sẽ được tăng tốc đánh và tốc chạy, đồng thời lập tức lao vào tấn công mục tiêu.\n\nNếu mục tiêu là tướng địch có dấu ấn và bị hạ gục trong thời gian hiệu lực, Goverra sẽ lập tức được tự động triệu hồi 3 Thiết vệ.\n\nThiết bị tín hiệu có thể đánh dấu lên công trình nhưng sẽ không gây choáng."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "teemee",
+  "name": "TeeMee",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/teemee/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d048143eef92ff2734c99f53b46e19db5a4dabef8a0fe1.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "TeeMee",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25e974e952adeaf416ea2bf3c751f7c05a4df884a0bf41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25e974e952adeaf416ea2bf3c751f7c05a4df884be5501.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "TeeMee Xiếc Cung Đình",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6050ed1d2cc1625f04554769334e11985ef5f040035311.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e69c320e8c1202ad886d17ecc04b1b485a4df9c83816c1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Teemee Tay đua siêu tốc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/035dff40b0ebdb0cf805eb03727ae8665ed4ad88714ea1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/035dff40b0ebdb0cf805eb03727ae8665ed4ad888022a1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Teemee Tanuki chiêu tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9325b58217404242b4983d90bef7cad65951fb64d3791.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9325b58217404242b4983d90bef7cad65951fb654ac01-e1718878448122.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Teemee Thần thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50797b74812c17e4f1e700d6a71ba5536595200cd6e9f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50797b74812c17e4f1e700d6a71ba5536595200cde6281-e1718878439227.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Teemee Thịt xiên nướng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ef3c99a1764102be57c414ef967436596595205f214c51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ef3c99a1764102be57c414ef967436596595205f28d281-e1718878391940.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Teemee Lẩu nấm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18609.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18609-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Teemee Giấc mơ ngọt ngào",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18610.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3018610head.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Teemee Fan cuồng Esports",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18611.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3018611head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Vàng vung vãi",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5eb74ba71b90756d5801a46731a528f15a4dfae5ee3271.png",
+      "description": "Nội tại: Các đơn vị kẻ địch lân cận (không phải tướng) khi bị hạ gục giúp TeeMee và đồng đội xung quanh nhận thêm 25% vàng."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Rắm thần lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7507ea316bb258ee034bd93d992ccc575a4dfb3779acf1.png",
+      "description": "TeeMee bỗng nhiên đau bụng dữ dội, liên tục toát mồ hôi trong 5 giây. Suốt thời gian này, TeeMee có thể tự chủ động hoặc chờ hết thời gian chịu đựng dẫn đến đánh rắm khiến kẻ địch lân cận chịu sát thương phép và bị choáng. Thời gian nín càng lâu, sát thương và choáng càng cao."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Giáo Móc TeeMee",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/01e493e6efcc881998595b091d51ec7a5a4dfb843dc091.png",
+      "description": "TeeMee phóng giáo móc theo hướng chỉ định và kéo bản thân lại gần mục tiêu. Nếu đấy là kẻ địch, nạn nhân sẽ phải chịu sát thương phép, và bị choáng 1 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Pháp trận thần kỳ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/efe767e37dba520e1a005d3644f575cf5a4dfbde43c2c1.png",
+      "description": "TeeMee tạo ra một vùng ma trận phục sinh bao phủ bản thân và đồng minh thấp máu nhất (vẫn có thể tung chiêu khi bị khống chế) sau 3 giây. Suốt thời gian hiệu lực, khi bản thân hoặc tướng muc tiêu đồng minh bị hạ gục sẽ đươc hồi sinh sau 2 giây với 1 lượng máu. Đơn vị khi sống lại sẽ gây sát thương phép và làm chậm tốc chạy trong 2 giây lên các kẻ địch lân cận"
+    }
+  ]
+}

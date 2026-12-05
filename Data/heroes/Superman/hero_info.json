@@ -1,0 +1,59 @@
+{
+  "id": "superman",
+  "name": "Superman",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/superman/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3310a88f1a679a6940e2f6e0da287c415a02b6ac709e01.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Superman",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bc68101bdb00f4729a25fa5d94ab04d95a02b802549cc1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bc68101bdb00f4729a25fa5d94ab04d95a02b80264fa21.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Superman Chúa Tể Công Lý",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/674b771ab988b9990cefd5ddebd375995a02b81944a591.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/674b771ab988b9990cefd5ddebd375995a02b819542941.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Superman Bất Công Lý",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae31645476e789d87f2591d4f991a0d45b28c6b3c01cd1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae31645476e789d87f2591d4f991a0d45b28c6b3c7d7c1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Siêu Phàm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/24bf7c4eaf085ee571ec7ce0de5904075a02b71f542431.png",
+      "description": "\"Nội tại: Superman có hai cơ chế di chuyển: Phi hành và Bộ hành. \n\nAnh tích tụ siêu năng và được tăng tốc chạy theo mỗi 1m di chuyển, rồi chuyển sang phi hành khi tích đủ siêu năng. Superman được tăng tốc chạy khi bay về phía kẻ địch.\n\nNgoài ra đòn đánh thường đầu tiên trong trạng thái này sẽ gây thêm sát thương vật lý dựa trên máu tối đa bản thân. Trạng thái phi hành sẽ biến mất khi Superman có tốc chạy dưới 375.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Siêu Năng Lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7cc318a9ecf50c34796f27dbe32aee835a02b762c9a2b1.png",
+      "description": "Superman thổi hơi cực lạnh gây sát thương vật lý lên những kẻ địch trúng chiêu và làm chậm tốc chạy của chúng. Nếu tung chiêu trong trạng thái phi hành, anh lướt đến gây sát thương vật lý, đồng thời bắn tia laze cũng gây sát thương vật lý."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Người đàn ông thép",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/76c4654d08299b62d6f5839df0c951b15a02b7a14b16a1.png",
+      "description": "Lập tức loại bỏ mọi trạng thái khống chế, đồng thời giúp tăng tốc chạy. Nếu tung chiêu trong trạng thái phi hành, bên cạnh những lợi ích trên, Superman sẽ lướt đến nện tay xuống đất gây sát thương vật lý."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Superman",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e76cd16ed2ecab3a4890240819ff5f5b5a02b7ebee1cb1.png",
+      "description": "Superman hấp thu năng lượng mặt trời , giúp tăng tốc độ nạp siêu năng trong thời gian tiếp theo. Nếu tung chiêu trong trạng thái phi hành, anh bay đến đẩy lùi nạn nhân, gây sát thương vật lý và tăng 100% tốc độ nạp siêu năng."
+    }
+  ]
+}

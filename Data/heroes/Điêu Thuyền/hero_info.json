@@ -1,0 +1,137 @@
+{
+  "id": "dieu-thuyen",
+  "name": "Điêu Thuyền",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/dieu-thuyen/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d93ee5059a95c391548419e69b6b9d1a5d2564f4eba891.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Điêu Thuyền",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3168dfb2fc31f95f3a735fccc752acfa5d2564561915a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3168dfb2fc31f95f3a735fccc752acfa5d2564561eadc1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Điêu Thuyền Nữ Vương Anh Đào",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8bf76bfdf89ea12e40545690b94ed03e5ef5bddada27c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fe4472ec761123c1d9db517741631bc05ef5bdcac9c8a1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Điêu Thuyền Hoa Hậu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cb125521bf055b3d0117689a652ef4d85a4da80ca3a911.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cb125521bf055b3d0117689a652ef4d85a4da80cc1a9c1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Điêu Thuyền Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/08aa6db0addad6487aba42a9aefa662e5b3d8aa61f00b1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/08aa6db0addad6487aba42a9aefa662e5b3d8aa68a14e1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Điêu thuyền Vũ điệu nghê thường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4f04f5bbb9ecdb667d0736f2d0730f195ef5c0bd316771.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9d895a6ecbeb2919f5530f5d7b013cba5d25646a314fc1.png"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Điêu Thuyền Phù thủy bí ngô",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1d6702c9581841e2135d6c2750ce61545db5890eb125c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1d6702c9581841e2135d6c2750ce61545db5890ec00731.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Điêu Thuyền Tà linh pháp trượng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_94a2a226b7fbf8bd0b7703baa602cbd35fbb6ebadbf22.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eb1a90ab5f73dd48639b007e3fb47cd25fbb6ebbe31df1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Điêu Thuyền Mèo công nghệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/916dad7d13851c83f7bb7b0d95b594596116c671343471.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/916dad7d13851c83f7bb7b0d95b594596116c671aa1ac1.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Điêu Thuyền Thất Tịch Tiên Tử",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/160a56d81756c404562ddc660fcdaf4d6594e702906ea1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/160a56d81756c404562ddc660fcdaf4d6594e7029816b1-e1718879762563.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Điêu Thuyền Thần Ngọc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b20731de0b7ba9fbee007ebbd7dc7a666594e75f356181.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b20731de0b7ba9fbee007ebbd7dc7a666594e75f3d2761-e1718879752557.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Điêu Thuyền Nữ y tá",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b159d53679328674ff5fc80a534782d6594e8255767a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b159d53679328674ff5fc80a534782d6594e8255eee31-e1718879743938.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Điêu Thuyền WaVe",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bec7de7c568bcce4244dbaa2e99a3f8b6594ea4f9696a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bec7de7c568bcce4244dbaa2e99a3f8b6594ea4f9e63b1-e1718879734444.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Điêu Thuyền - Eternal Sailor Moon",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15212-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3015212head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Điêu Thuyền Mối tình đầu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/152131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15213s.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Điêu Thuyền Tuế Hàn Đỗ Quyên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15216.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15216-1.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Điêu Thuyền Nhật Nguyệt Thánh Linh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15217-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3015217head-1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Nữ hoàng băng tuyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1ff46a17c8edeb23e5a18ba72dd95b885df33f0f8a2fe1.png",
+      "description": "Nội tại: Nếu trong 1 thời gian không bị công kích hay khống chế, Điêu Thuyền sẽ nhận được một lớp lá chắn giúp chặn hoàn toàn một kỹ năng, bao gồm cả sát thương và hiệu ứng khống chế."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Sương giá",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/86702ec163da19f76a810a6dc3f387d35df33f4cac2831.png",
+      "description": "Điêu Thuyền tung phép thuật băng giá lên một vùng chỉ định, gây sát thương phép, và làm chậm 50% tốc chạy của các kẻ địch trúng chiêu."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Tuyết liên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/281bcee21905d1b8d61901374191c0b35df33f5b1c5e61.png",
+      "description": "\"Điêu Thuyền tạo bông sen băng gây sát thương phép, và đóng băng các kẻ địch trúng chiêu trong 2.5 giây. Điêu Thuyền có thể tích trữ tối đa 2 đóa Tuyết liên.\n\nNếu mục tiêu trúng chiêu liên tục 2 lần trong 5 giây sẽ phải chịu đóng băng ít hơn ở lần thứ 2. Đặc biệt, những nạn nhân bị đóng băng sẽ phải chịu thêm sát thương phép từ mọi nguồn sát thương của Điêu Thuyền. \""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Bão tuyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5dd0ed7d03c4e8950b2ac677f84ac99d5df33f6c51e161.png",
+      "description": "\"Điêu Thuyền gọi ra một trận bão tuyết tấn công những kẻ thù trong phạm vi, gây sát thương phép và làm chậm tốc chạy của nạn nhân. Đồng thời, cô được tăng thêm giáp. \n\nChiêu thức này cần niệm chiêu để thực hiện, tối đa kéo dài 5.3 giây, tuy nhiên sau 0.6 giây đầu nếu di chuyển hoặc ấn chiêu lần nữa thì có thể hủy.\""
+    }
+  ]
+}

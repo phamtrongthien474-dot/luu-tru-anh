@@ -1,0 +1,125 @@
+{
+  "id": "florentino",
+  "name": "Florentino",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/florentino/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9527c1cbad1c0656d0a4adf1dcec38e35c25f62d77d671.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Florentino",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/62cda115a78344fc4fa5154881c9da255c25f64ee32a71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/62cda115a78344fc4fa5154881c9da255c25f64ee994d1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Florentino Vũ kiếm sư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/db3ef663c12e5b2af2933f609aba74795c25f669170511.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/db3ef663c12e5b2af2933f609aba74795c25f6691e1091.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Florentino Giám sát tinh hệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0d8171fed4e3d81310901b52ce41ff505d55457124cc41.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0d8171fed4e3d81310901b52ce41ff505d55457196e041.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Florentino Kiếm sĩ Olympic",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7e826cf4463b78fbccf1a24dabb6e3b75fa8b8738c04a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7e826cf4463b78fbccf1a24dabb6e3b75fa8b8739b3001.png"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Florentino SEVEN",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/425a6d75f5bb71953d616a2e0003fc5a5fbcc15a065121.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/425a6d75f5bb71953d616a2e0003fc5a5fbcc15a133a01.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Florentino Thần thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d29813c1e81bd9584113bc1443d1b7505fc525672c8c01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d29813c1e81bd9584113bc1443d1b7505fc525673b9d01.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Florentino Tà long kiếm sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de5061df09c85a6a17243c77c6e0b1a96117879494ef41.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/790628b34594e5b2ec184db6eb4fdae061178795136ee1.png"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Florentino Hisoka",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b16e265cd55913d2a88127fc48f25f2d6597ac047e9281.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b16e265cd55913d2a88127fc48f25f2d6597ac04886ca1-e1718877798103.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Florentino Bá vương âm nhạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/62a0422102d9677c455bc4e8391b92ff6597ac48213da1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/62a0422102d9677c455bc4e8391b92ff6597ac482841f1-e1718877788431.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Florentino Xứ sở thần tiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bffd3c2c1d950f329555a39b08bcb2c26597aca2556ae1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bffd3c2c1d950f329555a39b08bcb2c26597aca25d3021-e1718877780328.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Florentino Hỏa diệm Thần Long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4c14cd62da7dd3fd681d486bc00b211165b37f1cda0b11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4c14cd62da7dd3fd681d486bc00b211165b37f1ce1d581-e1718877763347.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Florentino S-Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52112.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52112-1.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Florentino Kỷ Nguyên Hổ Phách",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52113.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052113head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Florentino Quán quân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/52114.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3052114head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Xuất chúng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/766088d05000bab14cc070bf38dcb9675c25f6ba8ea1e1.png",
+      "description": "Đột kích: Florentino khi rời giao tranh sẽ khiến đòn đánh thường kế tiếp lướt tới kẻ địch, gây sát thương vật lý, đồng thời làm chậm tốc chạy kẻ địch. Đòn đánh thường tiếp theo đó sẽ được tăng sát thương. Đột kích trúng tướng địch giúp Florentino hồi máu.  \n\nKiếm bộ: Sau khi tung Đột kích, Florentino sẽ lướt một đoạn ngắn, miễn nhiễm mọi hiệu ứng khống chế. Lướt xong Florentino được tăng tốc chạy."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Hào hoa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/35d2872a18b582a73e299cb3f247b7755c25f6f2031781.png",
+      "description": "Florentino phóng hoa vào kẻ địch, gây sát thương vật lý, làm choáng địch. Dùng trúng địch sẽ tạo ra ba đoá hoa trong 5 giây. Nhặt hoa sẽ giúp Florentino hồi 100 nội năng, đồng thời khiến đòn đánh kế tiếp Đột kích và hoàn lại hồi chiêu của Thưởng hoa."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Thưởng hoa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c5bd5a3d56514536551011a15ffcd2785c25f747f35421.png",
+      "description": "Florentino tung ba nhát kiếm xảo diệu lên kẻ địch, mỗi lần gây thêm sát thương chuẩn bằng 1 phần máu tối đa kẻ địch. Khi kết thúc chiêu có thể tung Kiếm bộ, nếu trúng tướng địch sẽ giảm 1 giây hồi chiêu.\n\nHào hoa Thưởng hoa: Gây sát thương vật lý \n\nHộ hoa: Gây sát thương vật lý và hất tung \n\nKhai hoa: tung kiếm hai lần gây sát thương vật lý mỗi kiếm"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Tài hoa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d3a26dcc83110c22e458894a99f2f8525c25f772af8591.png",
+      "description": "Florentino lướt đến phía trước, Quyết đấu với tướng đầu tiên trúng chiêu. Trong 5 giây kế tiếp, Florentino gây thêm sát thương lên mục tiêu, đồng thời giảm giáp kẻ đó. Suốt thời gian này, Florentino miễn nhiễm mọi khống chế và miễn sát thương từ những kẻ địch không bị Quyết đấu. Nếu hạ gục mục tiêu, Florentino nhận công vật lý vĩnh viễn, cộng dồn 10 lần."
+    }
+  ]
+}

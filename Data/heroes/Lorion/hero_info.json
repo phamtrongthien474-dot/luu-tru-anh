@@ -1,0 +1,77 @@
+{
+  "id": "lorion",
+  "name": "Lorion",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/lorion/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dab2c45af3206cd0ac30b450357aa8ce5fc5264d71f451.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Lorion",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4566ea9393c80328b2b695f9471fa4e05fc526067cb71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4566ea9393c80328b2b695f9471fa4e05fc52606951531.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Lorion Chiến giáp hắc ám",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cd072b1deefc8253bb90d82571670f565fc5263aa9c6a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cd072b1deefc8253bb90d82571670f565fc5263ab8b751.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Lorion Hoả vân tà thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4c45fe51026ce989135651f9151b61f26597b43e2fb061.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4c45fe51026ce989135651f9151b61f26597b43e371781-e1718876057354.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Lorion Quân vương bóng tối",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d7ff36118b6aaa0e3d634b05fe83c9b6597b44902ffb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d7ff36118b6aaa0e3d634b05fe83c9b6597b4490aae11-e1718876046253.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Lorion Quân vương ánh sáng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/93078174a97c46bbc7a5f63b1428c6676597b454b31df1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/93078174a97c46bbc7a5f63b1428c6676597b454babd51-e1718876025689.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Lorion Giáo chủ tinh hệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53905.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53905-1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Bí thuật hắc ám",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1805866abf95ce89a521ce73f82fdcd5fc5572a617401.png",
+      "description": "Sau khi Lorion tung chiêu 2 và chiêu 3 trúng mục tiêu, hắn sẽ kích hoạt lôi cầu. Khi lôi cầu bên ngoài cơ thể, nó sẽ gây sát thương phép lên kẻ địch ít máu nhất trong phạm vi lân cận  và giúp Lorion hồi máu. Khi lôi cầu bên trong cơ thể Lorion, nó sẽ gây lượng sát thương như trên lên tất cả địch trong phạm vi."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Lưới điện từ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/57b94ce693c7d8658acf8045cc17d8645fc5572390dc51.png",
+      "description": "Lorion tung Hắc lôi cầu đến vị trí chỉ định (có thể tung 2 lần). Lần thứ 3 có thể khiến lôi cầu quay về bản thân. Mỗi lần lôi cầu di chuyển, nó sẽ gây sát thương phép lên những kẻ địch trên đường bay qua. Sau khi tung lôi cầu lần 2, nó sẽ hình thành dây sét nối liền với điểm cuối và gây sát thương phép lên kẻ địch trong phạm vi đồng thời làm chậm tốc chạy của chúng."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Tĩnh điện",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/149a97c8274d68ee5b5eaa91bc9c180f5fc55714205851.png",
+      "description": "Khi lôi cầu bên trong cơ thể, Lorion kích hoạt lôi cầu khiến nó tự động tấn công tất cả mục tiêu xung quanh hắn và gây sát thương phép. Nếu lôi cầu ở bên ngoài, Lorion có thể nhanh chóng biến đến vị trí lôi cầu và gây lượng sát thương phép như trên lên kẻ địch trong phạm vi."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Bão từ trường",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5a6fe56cbba50d6110269af2597dbd5d5fc55731d213d1.png",
+      "description": "Sau 2 giây tụ lực, hắc lôi cầu bùng nổ và gây sát thương phép trong phạm vi đồng thời khiến kẻ địch bị khóa trên không trung."
+    }
+  ]
+}

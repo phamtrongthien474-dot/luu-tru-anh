@@ -1,0 +1,83 @@
+{
+  "id": "kriknak",
+  "name": "Kriknak",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/kriknak/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0dac2ca73eb28c03de2e43f85e868df458e710b5baeb41.png",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Kriknak",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/96415e6f9da45b94a0590e3a08028c8958e7138edc4ce1-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/96415e6f9da45b94a0590e3a08028c8958e7138eec04c1-1.png"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Kriknak Bọ Cánh Bạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/247568b485908c8afad6f069a0a2e22158e71409e78391.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4d0710b07e77ecb6eec89769f76be9a058e7140a021221.png"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Kriknak Yêu trùng cổ mộ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/adcf24411d5e5e5a6689f2be12bb4e4d5ad7002807e601.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/adcf24411d5e5e5a6689f2be12bb4e4d5ad700281005e1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Kriknak ST.L-162",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dc9c124828c8d4437970d1ec8ba54fbd5fc5214a7756d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dc9c124828c8d4437970d1ec8ba54fbd5fc5214a869401.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Kriknak Bọ cánh cam",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/efb23a42b349e88cf4fab14279e33bca659506a0e2cec1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/efb23a42b349e88cf4fab14279e33bca659506a0ea4401.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Kriknak Tử trùng DDoS",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14bfe9357d7c34406a9ad077c1c57be56595070c3ec8a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14bfe9357d7c34406a9ad077c1c57be56595070c465bf1-e1718879180954.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Kriknak Bọ hoàng kim",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16206.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301626head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Nhấm Nháp",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e8dfb6273f84fd8b443ab3b299c044b658e7119cd33581.png",
+      "description": "Nội tại: Sau khi chiêu của Kriknak trúng đích, đòn đánh thường kế tiếp của hắn sẽ gây thêm sát thương vật lý."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Ấu Trùng Quỷ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/87cb3cdc3a6b9336ebf2ce22439384b158e712d31da251.png",
+      "description": "\"Kriknak gọi một bầy ấu trùng quỷ tấn công một mục tiêu (ưu tiên tướng) gây sát thương vật lý, và đánh dấu Ấu trùng lên nạn nhân.\n\nMọi đòn đánh thường hoặc chiêu thức của Kriknak đều sẽ kích hoạt dấu ấn gây sát thương phép theo máu tối đa của mục tiêu, đồng thời giảm thời gian hồi chiêu và hồi phục năng lượng cho hắn.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Bọ Húc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3830289ca423998dab73bb6db01e2e4058e713246c5851.png",
+      "description": "Kriknak ủi thẳng về phía trước gây sát thương vật lý. Mỗi tướng địch trúng chiêu sẽ giúp hắn hồi thêm máu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hiểm Họa Không Trung",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/60bf568276cfa9e91a00dd2aa172667558e7136958fe01.png",
+      "description": "Kriknak đập cánh bay lên không giúp tăng tốc chạy trong một thời gian, bù lại trong trạng thái này hắn không thể tung đòn đánh hoặc các chiêu thức khác ngoại trừ Ấu trùng quỷ. Tái kích hoạt lần nữa để đáp đất, gây sát thương vật lý, kèm hiệu ứng giảm tốc chạy lên các nạn nhân trúng chiêu."
+    }
+  ]
+}

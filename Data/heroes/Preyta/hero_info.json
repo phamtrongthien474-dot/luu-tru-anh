@@ -1,0 +1,77 @@
+{
+  "id": "preyta",
+  "name": "Preyta",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/preyta/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/p1.jpeg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Preyta",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/SeaTalk_IMG_20261015_101919.jpeg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/p2.jpeg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Preyta Không Tặc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/744d3c520f62ee6724595371ac2fe338590bf581c91931.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53d33d16407ad9990d8306b10f618bf8590bf53bdd7011.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Preyta Băng Hỏa Long Sư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/babe3eb47dc52d776d8ef4effcab0e4f5a6ec8598a5ca1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/babe3eb47dc52d776d8ef4effcab0e4f5a6ec8599aec51.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Preyta Phi cơ F1",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ad04793bf53e4899c204c191fa48666f5ef17a0b8504c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ad04793bf53e4899c204c191fa48666f5ef17a0b98e201.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Preyta Ma độc huyết long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/034b7ceee550818acbca51c3a1fe777d6594dcc0e91461.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/034b7ceee550818acbca51c3a1fe777d6594dcc0f00ef1-e1718879032418.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Preyta Bù nhìn xứ Athanor",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14805.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301485head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Dịch bệnh truyền nhiễm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/普雷塔被动技能图标.png",
+      "description": "Khi chiêu của Preyta trúng kẻ địch, sẽ cộng dồn tầng dịch bệnh lên chúng. Dịch bệnh sẽ gây sát thương liên tục; khi cộng đủ 3 tầng sẽ phát nổ, gây một lần sát thương phạm vi. Đồng thời, khi chiêu của Preyta trúng tướng địch hoặc hạ lính và quái rừng, hắn cũng sẽ nhận được năng lượng dịch bệnh. Năng lượng dịch bệnh sẽ tăng công phép của Preyta và tiến hóa vĩnh viễn chiêu của hắn – năng lượng cộng dồn càng nhiều, chiêu càng mạnh."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Dịch bệnh bùng phát",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/一技能.png",
+      "description": "Preyta cường hóa bản thân và nhận trạng thái đánh thường cường hóa kéo dài 4 giây. Trong trạng thái cường hóa, Preyta sẽ được tăng tốc đánh, mở rộng tầm đánh, tăng tốc chạy đồng thời mỗi ba đòn đánh thường sẽ gây sát thương phạm vi.\n\n25 tầng dịch bệnh: Preyta cường hóa bản thân khiến các đòn đánh thường tiếp theo đều chuyển thành sát thương phạm vi."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Pháp trận hoại tử",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/二技能.png",
+      "description": "Preyta tung pháp trận tại vị trí chỉ định gây sát thương lên kẻ địch trúng chiêu và khiến chúng bị làm chậm. Sau 1 giây, gây sát thương và hất tung kẻ địch.\n\n75 tầng năng lượng dịch bệnh: Tăng phạm vi chiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Làn sóng dịch bệnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/三技能.png",
+      "description": "Preyta tụ năng lượng dịch bệnh về hướng chỉ định và phóng ra ba làn sóng xung kích về phía trước gây sát thương phép. Di chuyển hoặc tái kích hoạt Chiêu 3 sẽ lập tức phóng sóng xung kích; thời gian tụ lực ảnh hưởng đến khoảng cách của sóng xung kích (tối đa 1800).\n\n145 tầng năng lượng dịch bệnh: Chiêu cuối có thể vừa di chuyển vừa thi triển, vừa đi vừa đánh, tung chiêu linh hoạt hơn."
+    }
+  ]
+}

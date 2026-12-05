@@ -1,0 +1,71 @@
+{
+  "id": "moren",
+  "name": "Moren",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/moren/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acqqwc-1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Moren",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/SeaTalk_IMG_20260119_104511.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/SeaTalk_IMG_20260119_104518.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Moren Anh thợ điện",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f288c74b4d9178892f61d21abc1b4c7a5a3a36d2116271.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f288c74b4d9178892f61d21abc1b4c7a5a3a36d22409a1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Moren Lính cứu hỏa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7ab508a57bd572a8108695555166c095d3829b9d4f131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7ab508a57bd572a8108695555166c095d3829b9dbd741.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Moren Binh nhì",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48903f460ede8e8eff9f2672730d5924659513d1efbd21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4615d7de55eed1c54ef15ae9af548248659513d202fb31-e1718878461357.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Moren Thợ cắt cáp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17005.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17005-1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Đạn công phá",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10cec5d7b06106c5e6d4c3ffaea19df05a3a34048b56d1.png",
+      "description": "Nội tại: Đòn đánh thường của Moren bắn ra đạn pháo có hiệu ứng sát thương diện rộng và gây thêm cho mục tiêu sát thương vật lý tương đương 1% máu tối đa mục tiêu.\n\nKhi bắn trong trạng thái dưới đất, đạn pháo có thể bị chặn bởi tướng địch, lính địch, quái rừng."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Siêu đạn công phá",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/SeaTalk_IMG_20260119_141612.png",
+      "description": "Moren nạp đạn pháo cường hóa 3 lần đánh thường kế tiếp giúp gia tăng phạm vi nổ và gây thêm sát thương vật lý. Khi bắn trong trạng thái dưới đất, đạn pháo có thể bị chặn bởi tướng địch, lính địch, quái rừng."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Đằng không thủ pháo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/SeaTalk_IMG_20260119_141616.png",
+      "description": "Moren ném lựu đạn tạo ra vùng khói mù khiến bản thân và đồng đội được ẩn thân trong 3.5 giây. Ngoài ra Moren còn có thể tận dụng sức mạnh vụ nổ để bay lên trời và tăng tốc trong 0.8 giây đồng thời đánh thường kèm tung chiêu sẽ không bị địa hình cản trở. Khi ở trên không trung, đánh thường, tung chiêu 2 (trên không không còn ném bom khói) và chiêu 3 sẽ kéo dài thời gian bay."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hỏa đạn truy tung",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/SeaTalk_IMG_20260119_141619.png",
+      "description": "Moren nhảy lên không trung nhận hiệu ứng miễn khống thoáng chốc đồng thời khóa một tướng địch và bắn 5 quả rocket định vị về phía nạn nhân. Mỗi viên đạn sẽ phát nổ trong phạm vi mục tiêu và gây máu mục tiêu đã mất thành sát thương vật lý. Tướng địch trúng nhiều rocket sẽ khiến sát thương từ viên thứ 2 giảm còn 25%; tối đa có thể chia 1 rocket cho một tướng địch khác."
+    }
+  ]
+}

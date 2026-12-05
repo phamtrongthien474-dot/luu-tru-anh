@@ -1,0 +1,119 @@
+{
+  "id": "omen",
+  "name": "Omen",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/omen/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/00a78d4f7222a428cd06b45252f88a565a73df2c56ad81.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Omen",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ac091c4f83f63e5fe0d04d1d27d6c7f85a73df52368631.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ac091c4f83f63e5fe0d04d1d27d6c7f85a73df52474431.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Omen Sĩ Quan Viễn Chinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c45c62e60fe52ef0b4c6e16d13615f2d5a73df750cdcc1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c45c62e60fe52ef0b4c6e16d13615f2d5a73df751d5081.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Omen Ám tử đao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5dfd7b4deb366e5877a43a16c607dd9d5bc5a7fc398d71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5dfd7b4deb366e5877a43a16c607dd9d5bc5a7fc40ece1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Omen Quỷ nguyệt tướng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f0f79772eabee49a6c338b64a8d40da5c9d94ac773241.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f0f79772eabee49a6c338b64a8d40da5c9d94ac7e8871.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Omen Chiến binh trăng khuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4c857ddef873ed9d1abda5377a6e41b85e607b485787a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4c857ddef873ed9d1abda5377a6e41b85e607b48661451.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Omen Đao phủ tận thế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f7dac8cc4caa5184c54f5d5bf3ecec975ef5f8ed0cc2d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f7dac8cc4caa5184c54f5d5bf3ecec975ef5f8ed1d1601.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Omen Thuyền trưởng hải tặc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b740d5af9bb1dc14556eae7e3d3dd197611780bd77b8c1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b740d5af9bb1dc14556eae7e3d3dd197611780bdd87401.png"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Omen Chiến xa quang minh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8cdd03ac262e971e4c6421da13ad3e4565965cf69c7f41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8cdd03ac262e971e4c6421da13ad3e4565965cf6a3d1d1-e1718878359486.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Omen Chiến xa hắc ám",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/08433d317a21517dc74fc86e750a83bf65965d32cab331.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/08433d317a21517dc74fc86e750a83bf65965d32d1ea51-e1718878351193.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Omen Quái Kiệt Guitar",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f16f925ec283887dc960ccd43d04930065965d80193df1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f16f925ec283887dc960ccd43d04930065965d8020ab01-e1718878339189.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Omen Nhạc sĩ huyền thoại",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de11a6e0c1cd5eb5edf57f9ca7d0979065965f8c14ffb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de11a6e0c1cd5eb5edf57f9ca7d0979065965f8c1c7fb1-e1718878330879.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Omen Huyết ảnh Tà thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/50610.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/50610s.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Omen Liệt Hỏa Thiên Cang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50613.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3050613head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Sát khí",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18bbb17dcf38fcd980ebcff3492d8e925a742543919aa1.png",
+      "description": "Nội tại: Các đòn đánh thường trúng đích giúp Omen nhận một điểm tích lũy sát khí. Đạt đủ 5 điểm sẽ tiến vào trạng thái cường hóa, giúp tăng tốc chạy và tốc đánh, đồng thời đòn đánh gây thêm sát thương chuẩn và giảm thời gian hồi chiêu của chiêu 1 và chiêu 2 đi 1 giây.\n\nHiệu ứng kéo dài 5 giây. Mỗi đòn đánh thứ ba của Omen sẽ tấn công hai lần, gây thêm công vật lý. Bộ đếm sẽ đếm lại khi Omen đủ 5 điểm sát khí hoặc khi kết thúc trạng thái cường hóa."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Sát kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8d7d396327b9d42d05c8e8180d2713f95a7425ca5ef1a1.png",
+      "description": "Omen tung kiếm kéo kẻ địch phía trước lại gần bản thân , gây sát thương vật lý và làm chậm tốc chạy của nạn nhân."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Sát niệm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5625a205a66d4ed1d3e2a18f155653565a74265d19d5d1.png",
+      "description": "Khao khát muốn tiêu diệt tất cả bao phủ lấy Omen, giúp hắn tăng miễn thương và tốc chạy trong 2 giây. Suốt thời gian này, các đòn đánh thường của tướng địch lên Omen sẽ bị bắn ngược về chính chủ, gây sát thương vật lý và làm chậm tốc chạy của nạn nhân (kèm hiệu ứng đánh thường từ Omen). Mỗi kẻ địch chỉ chịu bắn ngược một lần. Đòn bắn ngược làm tăng sát khí."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Sát vực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d539aa98abcafd9934a9183fd8c30da5a7426ec141521.png",
+      "description": "Omen lao đến tướng địch đầu tiên trúng chiêu gây sát thương vật lý, đồng thời tạo ra một đấu trường tử vong khiến mục tiêu bị giảm sát thương gây ra, và không thể trốn thoát trong 5 giây."
+    }
+  ]
+}

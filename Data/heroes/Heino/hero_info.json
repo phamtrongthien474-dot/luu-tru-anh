@@ -1,0 +1,59 @@
+{
+  "id": "heino",
+  "name": "Heino",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/heino/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/heino-2.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Heino",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/heino.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/heino-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Heino Scout Regiment",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/56302.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/305632head.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Heino Nhật ký tình yêu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/56301.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/305631head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thiên mệnh thấu suốt",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/heino-1.png",
+      "description": "Dưới sự dẫn dắt của vận mệnh, Heino có thể chiến đấu ở hai trạng thái: Cận chiến và tầm xa.\n\nChiêu thức và đánh thường cận chiến trúng địch sẽ tích dấu ấn lên mục tiêu trong 7 giây.\n\nTầm xa: Heino ngưng tụ thần lực vận mệnh để tấn công kẻ địch từ xa, gây sát thương vật lý và sát thương phép.\n\nCận chiến: Heino ném trượng kiếm xoáy tròn liên tục gây sát thương vật lý và sát thương phép."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Ngân lam thánh giáo / Luân hồi trảm kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/heino-3.png",
+      "description": "Heino mỗi lần đánh trúng một mục tiêu có dấu ấn sẽ giảm 0.2 giây hồi chiêu, tối đa giảm 1 giây.\n\nĐánh xa:\n\nHeino chuyển hóa vận mệnh thần trượng thành Ngân lam thánh giáo và phóng về phía địch gây sát thương phép.\n\nNếu phía trước có mục tiêu bị đánh dấu, Heino sẽ ném thêm thánh giáo phụ gây 75% sát thương so với thánh giáo chính.\n\nNếu thánh giáo trúng cùng một mục tiêu nhiều lần, sát thương các lần sau chỉ còn 50%.\n\nCận chiến:\n\nHeino chuyển hóa vận mệnh thần trượng thành song nhận quang kiếm và phóng kiếm bay theo quỹ đạo xoáy tròn gây sát thương phép kèm làm chậm mục tiêu trong 2 giây.\n\nMỗi lần đánh trúng mục tiêu có dấu ấn, Heino sẽ được hồi một lượng máu nhất định.\n\nTối đa hồi máu 3 lần với mỗi lần tung chiêu."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Thiên mệnh dịch chuyển",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/heino-6.png",
+      "description": "Heino lướt về phía trước và nếu không có tướng địch xung quanh thì anh ta sẽ chuyển sang trạng thái đánh xa. Nếu có tướng địch gần đó thì sẽ chuyển sang trạng thái cận chiến.\n\nĐánh xa: Bản thân Heino được tăng tốc chạy. Mỗi tướng địch gần điểm bắt đầu lướt sẽ giúp anh ta tăng thêm 25% tốc chạy cộng thêm, tối đa tăng 50%. Nếu đổi trạng thái trong quá trình này, hiệu ứng tăng tốc sẽ được nhân đôi.\n\nCận chiến: Tăng giáp và giáp phép đồng thời hồi máu và tăng giới hạn máu tương ứng. Mỗi tướng địch gần điểm kết thúc lướt sẽ giúp Heino tăng 25% hiệu quả hồi máu, tối đa tăng 50%. Nếu đổi trạng thái trong quá trình này, hiệu ứng hồi máu sẽ được nhân đôi."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thiên mệnh thời không",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/heino-4.png",
+      "description": "Heino sẽ ghi nhớ lại vị trí tại thời điểm cuối cùng trong trạng thái đánh xa trước đó.\n\nHeino triển khai pháp trận và nhận tỷ lệ miễn thương đồng thời hồi máu cho bản thân (trong thời gian này bản thân không thể di chuyển và được miễn khống).\n\nSau 1.5 giây, pháp trận nổ tung gây sát thương phép lên kẻ địch trong phạm vi (tối đa 5 tướng địch) và Heino dịch chuyển thời không quay ngược về điểm đã ghi nhớ.\n\nNếu trong pháp trận có trụ phe ta thì trụ đó sẽ quay về trạng thái 8 giây trước (thậm chí kể cả khi trụ vừa bị phá hủy).\n\nBản thân máu Heino càng thấp thì hiệu quả hồi phục càng cao, tối đa hồi máu gấp 2 lần.\n\nSau khi Heino và Dolia đều đạt cấp 15, nếu Dolia dùng chiêu cuối, chiêu cuối của Heino sẽ được làm mới.\n\nTrong vòng 5 giây, chiêu cuối của Heino sẽ được thay thế bằng chiêu thức hợp kích.\n\n---\n\nThiên mệnh thời không (hợp kích)\n\nMô tả chiêu:\n\nHeino sẽ ghi nhớ lại vị trí tại thời điểm cuối cùng trong trạng thái đánh xa trước đó.\n\nSau đó Heino triển khai pháp trận và sau 1.5 giây vùng này sẽ bùng nổ gây sát thương phép và tạo một kết giới thời không kéo dài 3 giây:\n\nTrong kết giới, Heino được tự do hành động và gây sát thương.Tất cả mục tiêu khác đều rơi vào trạng thái đình trệ – không thể di chuyển và miễn nhiễm với toàn bộ sát thương, ngoại trừ từ Heino\n\nKết thúc chiêu, Heino trở về vị trí tại điểm đã ghim lúc trước."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "dextra",
+  "name": "Dextra",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/dextra/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/38f3158929eb4b95500db65559e52d525fc5244a521d11.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Dextra",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6eb117d5a3dbb00aeaba0d20c16090f5fc5245f969631.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6eb117d5a3dbb00aeaba0d20c16090f5fc5245fa1dc41.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Dextra Chiến binh quyến rũ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ec901355109e2b0474bef102cef743965fc524cf733781.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ec901355109e2b0474bef102cef743965fc524cf832b51.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Dextra Quận chúa Tuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04aad4461147f2559df34c251f86de4e6597b80f33a291.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04aad4461147f2559df34c251f86de4e6597b80f3b1991-e1718876105860.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Dextra Quý cô Tuổi Dần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5836407bb437dbca38468c0a78ac5e66597b81b034261.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5836407bb437dbca38468c0a78ac5e66597b81b0ace01-e1718876093172.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Dextra Băng Sa công chúa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cfa205fcb6cc99c688156931b43064b26597b8287483f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cfa205fcb6cc99c688156931b43064b26597b8287c30c1-e1718876080420.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Dextra Lữ khách cao nguyên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8cd8a864e688409b5af5b6e54d63379e65b3811e7757b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8cd8a864e688409b5af5b6e54d63379e65b3811e7f0071-e1718876069905.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Dextra Đảo thiên đường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53407.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53407-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Dextra Nữ hoàng tốc độ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53408.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305348head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Huyết chú",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/76d5901b0e914b1a59b3a22d0b2afeb85fc554ae5eb671.png",
+      "description": "Mỗi khi Dextra đánh thường hoặc tung chiêu trúng kẻ địch, cô sẽ được nhận thêm tốc đánh. Nếu đánh trúng tướng địch, tốc đánh sẽ được cộng dồn hai lần.\n\nMỗi cộng dồn giúp tăng 5% tốc đánh (mỗi 3 cấp tướng tăng thêm 1%), hiệu ứng kéo dài 5 giây và có thể cộng dồn tối đa 16 lần.\n\nKhi tốc đánh đạt giới hạn, đòn đánh thường và chiêu thức của Dextra sẽ kèm theo 60 (+12 mỗi cấp tướng) sát thương chuẩn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Luân hồi cưa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cadc4185480b6621a2610796dd36acdd5fc554be39c861.png",
+      "description": "Dextra lập tức xóa mọi hiệu ứng làm chậm và cường hóa đòn đánh thường kế gây 150 (+100% công vật lý) + 30/cấp chiêu sát thương vật lý đồng thời làm chậm 50% trong 1 giây.\n\nTrong thời gian này, Dextra nhận trạng thái miễn khống và cứ mỗi 0.5 giây sẽ tăng thêm 50 tốc chạy, cộng dồn tối đa 6 lần. Kẻ địch chạm phải sẽ chịu 50 (+25% công vật lý) + 10/cấp chiêu sát thương vật lý.\n\nSau khi tụ lực kết thúc, hiệu ứng tăng tốc sẽ duy trì thêm 3 giây."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Huyết sát cưa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae0747041875de3c610e4fb7619272b65fc554c669deb1.png",
+      "description": "Thời gian hồi chiêu 8s - 0.4s/cấp chiêu. \n\nDextra triệu hồi huyết luân cưa từ trên trời rơi xuống gây 100 (+25% công vật lý) + 20/cấp chiêu sát thương vật lý lên khu vực chỉ định.\n\nSau thoáng chốc, lưỡi cưa xoáy sẽ di chuyển về phía Dextra và kéo theo các mục tiêu trên đường đi đồng thời gây 100 (+25% công vật lý) + 20/cấp chiêu sát thương vật lý.\n\nKhi lưỡi cưa trở về, nó sẽ phát nổ tiếp và gây 100 (+25% công vật lý) + 20/cấp chiêu sát thương vật lý lên kẻ địch xung quanh.\n\nMỗi kẻ địch trúng chiêu giúp Dextra hồi 2% máu tối đa, nếu trúng tướng địch sẽ hồi thêm 3% máu tối đa."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hiến tế",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b3620cf9d75a371b0955aa971a71765f5fc554cedd8ef1.png",
+      "description": "Thời gian hồi chiêu 70s - 10s/cấp chiêu\n\nDextra giải trừ khống chế, miễn nhiễm sát thương trong 2.5 giây và chuyển hóa 20% sát thương nhận vào thành hồi máu.\n\nKhi nhận sát thương chí tử, nếu chiêu chưa trong thời gian hồi thì Dextra sẽ tự động kích hoạt chiêu và đưa chiêu vào trạng thái hồi."
+    }
+  ]
+}

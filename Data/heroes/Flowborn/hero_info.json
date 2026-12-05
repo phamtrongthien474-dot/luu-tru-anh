@@ -1,0 +1,47 @@
+{
+  "id": "flowborn-2",
+  "name": "Flowborn",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/flowborn-2/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/IMG-SQR-0200x0200-080148-2.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Flowborn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/SeaTalk_IMG_20260403_100333.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/IMG-SQR-0150x0150-080149-22.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Dòng chảy năng lượng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/SeaTalk_IMG_20260403_103402.png",
+      "description": "Flowborn khi ở trong tế đàn có thể dẫn “Dòng chảy” vào cơ thể để tôi luyện bản thân, nhận công phép (tăng theo cấp tướng) và cường hóa một trong bốn thuộc tính sau:\n\nSinh mệnh: Nhận thêm máu tối đa\n\nXuyên phá: Nhận thêm xuyên giáp phép\n\nGia tốc: Nhận thêm tốc chạy\n\nTĩnh tâm: Nhận thêm giảm hồi chiêu\n\nCó thể tiêu hao 1 tầng “Dòng chảy” để thi triển đòn đánh thường cường hóa, truyền dẫn sang kẻ địch lân cận (tối đa 4 lần) và gây thêm sát thương phép."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Dòng chảy hội tụ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/SeaTalk_IMG_20260403_103407.png",
+      "description": "Flowborn tụ hội “Dòng chảy” gây sát thương phép, đẩy lùi kẻ địch xung quanh và hồi phục bản thân, nhận 5 tầng “Dòng chảy” đồng thời giảm 50% thời gian hồi chiêu của Dòng chảy pháp trận và Dòng chảy hủy diệt. Tướng và lính đồng minh ở gần giúp tăng thêm lượng hồi phục và số tầng “Dòng chảy” nhận được"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Dòng chảy pháp trận",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/SeaTalk_IMG_20260420_183315-2.png",
+      "description": "Flowborn ném một pháp trận theo hướng chỉ định gây sát thương lên kẻ địch trúng chiêu và làm chậm chúng (duy trì 1 giây) đồng thời tiếp tục gây sát thương liên tục. Trong vòng 2 giây nếu thi triển liên tiếp sẽ tăng thêm hiệu ứng:\n\nPháp trận cấp 2 tăng 25 phạm vi, gây choáng thay vì làm chậm\n\nPháp trận cấp 3 tăng 50 phạm vi, gây choáng thay vì làm chậm. \n\nCó thể tiêu hao 4 tầng “Dòng chảy” để thi triển thêm Dòng chảy pháp trận."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Dòng chảy hủy diệt",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/SeaTalk_IMG_20260420_183319-1.png",
+      "description": "Flowborn duy trì dẫn dắt một luồng sáng gây sát thương liên tục lên các mục tiêu bị liên kết. Khi bắt đầu, luồng sáng sẽ gây thêm sát thương và làm chậm mục tiêu 1 giây. Có thể tiêu hao 5 tầng “Dòng chảy” để thi triển thêm Dòng chảy hủy diệt đồng thời trong thời gian duy trì có thể sử dụng các chiêu khác."
+    }
+  ]
+}

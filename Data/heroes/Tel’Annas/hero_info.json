@@ -1,0 +1,161 @@
+{
+  "id": "telannas",
+  "name": "Tel’Annas",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/telannas/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5064b1bbcb8dcac94f88292537d6c35459e96577aa90c1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Tel'Annas",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10ff0b5efd014145033937ecb15582c05ef5f6565f24f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cc9c2ce79150240646c6ae335f7184b859e965ee68f1b1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Tel'Annas Cảnh Vệ Rừng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8707e09b758532f8e7f78230743337be59e9660d155eb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8707e09b758532f8e7f78230743337be59e9660d262971.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Tel'Annas Chung Tình Tiễn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/354fd183190e0a5a383bc4d2eb3ace8e5a7abfd8e348f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/354fd183190e0a5a383bc4d2eb3ace8e5a7abfd8f3d0d1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Tel'Annas Giám thị thân thiện",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c6a443a3a3dbbe48bbc5fc4da6f4f26d5ab9f98849ab91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c6a443a3a3dbbe48bbc5fc4da6f4f26d5ab9f98850a091.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Tel'annas Thánh nữ mật hội",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fbb25c1c3c0df6b66df81cba4e8bb08e5b8685286eac71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fbb25c1c3c0df6b66df81cba4e8bb08e5b868528757cb1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Tel'Annas Thần sứ F.E.E-X1",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acd939e7bd203ceebe66450431292e5a5cd114a5b51f11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acd939e7bd203ceebe66450431292e5a5cd114a5bc5b91.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Tel'annas Dạ hội",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b14b377595fb37137329e41ef5e05e785ec8fd2bc1c521.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a3601bb9e05c116cdce169d684d2fb3d5e45350747f551.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Tel'annas Cẩm y vệ: Phi Ưng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1ef77f114dcc84df725f46ff3c356c45ed4ac701776e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1ef77f114dcc84df725f46ff3c356c45ed4ac70276141.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Tel'Annas Thứ nguyên vệ thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a8711ec71b74022f658d35c1c8f4f63b5fbb7a7bc5ba51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a8711ec71b74022f658d35c1c8f4f63b5fbb7a7bd31201.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Tel'Annas Công chúa mộng mơ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f88696cce6b99e6491c664ba7dbb4d8611764dada8c61.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/765f09cc27fd749f8739e8d7a84d14c6611764db5a63a1.png"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Tel'Annas Vũ khúc yêu hồ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ff46defba46217a92b614111e51b4f1611766078b2a01.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ff46defba46217a92b614111e51b4f161176608010d71.png"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Tel'Annas Thiên Vũ Thần Long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2022d73a74079d001aa2953124cad71365964ecbe72021.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2022d73a74079d001aa2953124cad71365964ecbeec521-e1718878580123.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Tel'Annas Ô Thước Tiên nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0f5ae4fbe872326c495eef61f72e756365965307e4db71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0f5ae4fbe872326c495eef61f72e756365965307ec3c61-e1718878572511.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Tel'Annas Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ef71e2a3494971556f7354fa4c5dd01659653a61288e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ef71e2a3494971556f7354fa4c5dd01659653a619fc51-e1718878554143.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Tel'Annas Tân niên vệ thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/700a2b1db620403126bb04ff26dace86659653e9112c71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/700a2b1db620403126bb04ff26dace86659653e918f9c1-e1718878547590.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Tel'Annas Jujutsu Sorcerer",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50118.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50118-1.jpg"
+    },
+    {
+      "id": "heroSkin-17",
+      "name": "Tel'Annas Lân Quang Thánh Điệu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50119.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50119-1.jpg"
+    },
+    {
+      "id": "heroSkin-18",
+      "name": "Tel'Annas Kỷ Nguyên Hổ Phách",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50120.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3050120head.jpg"
+    },
+    {
+      "id": "heroSkin-19",
+      "name": "Tel'Annas Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50121.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3050121head.jpg"
+    },
+    {
+      "id": "heroSkin-20",
+      "name": "Tel'Annas S - Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/50122.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3050122head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Sao trời",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b1b99d92da0e373e36809d1ed2c9705159e9bfd8bf69c1.png",
+      "description": "Nội tại: Tăng 8% công vật lý khi có tướng đồng minh xung quanh."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Ưng nhãn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae5688049eae92b95f9305b0e4fd68e459e9c03a297371.png",
+      "description": "Tăng mạnh tầm đánh và tốc đánh. Các đòn đánh thường được cường hóa bởi sức mạnh bóng tối, gây thêm sát thương vật lý"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Ám tiễn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/22c0bd0e001ea08e785626041a99c36c59e9c08e5fbb81.png",
+      "description": "Tel’Annas bắn một lúc 3 mũi tên gây sát thương vật lý lên tất cả kẻ địch trúng chiêu, làm giảm tốc chạy của chúng. Mỗi khi mũi tên trúng tướng địch, Tel'Annas được tăng tốc chạy trong 1 thời gian."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hỗn mang tiễn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17742dbde15b1f595f08b8c475b3bbe759e9c0e061d361.png",
+      "description": "Sau thoáng chốc niệm chú, Tel’Annas bắn ra một mũi tên hỗn mang, gây sát thương vật lý và làm choáng tướng địch."
+    }
+  ]
+}

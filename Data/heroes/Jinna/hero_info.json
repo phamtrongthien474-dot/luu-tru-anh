@@ -1,0 +1,83 @@
+{
+  "id": "jinna",
+  "name": "Jinna",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/jinna/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3b0dc924b34f76c9265adb57758817a5b752794c417a1.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Jinna",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a14ad9098b8b55a4f61df1c72c2ad2345b3458cc777cb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ce4b4b6a33ca7acd57eb98fc733ca95b5b3459d25cca51.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Jinna Đại Tư Tế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/017c5c5b76b2ce2c8bcd0c2a7941ef41591a7a4ec0ea51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/017c5c5b76b2ce2c8bcd0c2a7941ef41591a7a4edaab61.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Jinna Dạ xoa vương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9fb43facf4a75e4ebea3ef058c62af9c5b8684db4d31a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9fb43facf4a75e4ebea3ef058c62af9c5b8684db549091.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Jinna Hỏa nhãn ma vương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/67f757989f518353c97583eb1f176ef15e4530ffd16701.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/67f757989f518353c97583eb1f176ef15e4530ffe09ad1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Jinna Kim Giác",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/11506.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/11506s.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Jinna Ma Thuật sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11507.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11507-1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Jinna Mafia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11508.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301158head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ấn chú",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59b4b77ff8cffcd9edabb803ab39d35958ae5e4dbf5091.png",
+      "description": "Nội tai: Sau 4 lần công kích, gồm cả đánh thường lẫn chiêu thức, lần tấn công kế tiếp sẽ phóng ra kình lực xuyên thấu kẻ địch gây sát thương phép."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Loạn hạt",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1140d9a1b24578afc5be77d3feeb0a2158ae5d91e6d131.png",
+      "description": "\"Jinna tung chuỗi hạt vào tối đa 2 kẻ địch lân cận gây sát thương phép. Kẻ địch trúng chiêu sẽ khiến chuỗi hạt nảy đi tối đa 2 lần. \n\nMỗi lần trúng tướng địch, hồi máu cho bản thân. Những hạt châu đập lên cùng một mục tiêu sẽ gây ít sát thương và hồi ít máu hơn.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hàng Yêu Phục Ma",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6f85326cbc1970a29fb46a21ec6b56cf58ae5c9b4755d1.png",
+      "description": "Jinna phóng kình lực làm chậm tốc chạy kẻ địch xung quanh và gây sát thương phép."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Kết Giới Xá Lợi",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81b66a014676c487418fec2d8efa9ae258ae5acfa10001.png",
+      "description": "\"Jinna tạo ra một kết giới bằng những viên xá lợi bay quanh bản thân gây sát thương phép mỗi đợt, tổng cộng 10 đợt. Ngay tại thời điểm kích hoạt kết giới, Jinna lập tức nhận được giảm thương, với mỗi tướng địch cạnh bên sẽ khiến Jinna nhận thêm giảm thương trong thời gian hiệu lực.\n\nNgoài ra, Jinna còn được tăng tốc chạy giảm dần trong thời gian ngắn.\""
+    }
+  ]
+}

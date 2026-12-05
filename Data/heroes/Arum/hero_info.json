@@ -1,0 +1,119 @@
+{
+  "id": "arum",
+  "name": "Arum",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/arum/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7faf7c96faeb8721b936e323becb57265afea9c3c8b281.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Arum",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/73118eb1f1b222ddb80c532b489d49955afeba86eeda11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5951b4834461108d446792cdddb7168b5afeba8707aeb1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Arum Thú Vệ Cổ Mộ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2bde7de66143c8b9653a24096e0a6b5a5afebb2bafbe31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2bde7de66143c8b9653a24096e0a6b5a5afebb2bb70a61.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Arum Vũ khúc long hổ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9840bfc59be093e3eed573939e367a05c7cda50aec101.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9840bfc59be093e3eed573939e367a05c7cda50b48761.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Arum Linh tượng vu nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acc6648638ac9b72da346ea5ebb37f255cf0de456487b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acc6648638ac9b72da346ea5ebb37f255cf0de456c5501.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Arum Vũ khúc thần sứ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/edde6fe37abdd9858ac829f88d24217a5dce947ad0b711.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/edde6fe37abdd9858ac829f88d24217a5dce947adfbfa1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Arum Thỏ may mắn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e4120dabfa508cacf5a9eb4754945b275ed4c3abb60971.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e4120dabfa508cacf5a9eb4754945b275ed4c3abc69c61.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Arum Bạn muốn hẹn hò?",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9fac1b64f64135e40b3fd5f1bdf1d3a2659520d752fa81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9fac1b64f64135e40b3fd5f1bdf1d3a2659520d75a38b1-e1718878150186.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Arum Quản lý tài năng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/07b679b1954c45f3233de47b8fede7cc6595212320fb01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/07b679b1954c45f3233de47b8fede7cc65952123289931-e1718878139216.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Arum Nữ hoàng gấu xám",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/477bc4326e3c6e8fd870ddb7e2f1f2d665952171863f81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/477bc4326e3c6e8fd870ddb7e2f1f2d6659521718df781-e1718878128803.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Arum Thần tượng nhạc Rock",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18713.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18713s.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Arum Thần phong Thống lĩnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18712.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18712s.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Arum Ký Ức Đại Dương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18714.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18714-1.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Arum Chị đại Gangster",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18715.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3018715head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Linh thú",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f83d0571926891ec5b1643a58636f35c5afeaa15aec7e3.png",
+      "description": "Nội tại: Arum triệu hồi linh thú vờn quanh bản thân, gây sát thương phép lên những kẻ địch lân cận, đồng thời giúp Arum hồi máu. Nếu nạn nhân trúng đòn không phải tướng địch, Arum sẽ chỉ được hồi ít máu hơn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Thú kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6cb03008d187d276f3a4bab82e08dfaa5afeaa2a98fdf1-1.png",
+      "description": "Arum phóng năng lượng lan tỏa ra xung quanh gây sát thương phép lên những kẻ địch lân cận, đồng thời triệu hồi 1 linh thú vờn quanh bản thân. Tung chiêu trúng kẻ địch giúp giảm thời gian hồi 50%. Số lượng linh thú quyết định hiệu lực của Thú sổng; tối đa tồn tại 3 linh thú."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Thú sổng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/adf5f5a265e7b85f08b09f662c506f035afeaa3f3f46b1-1.png",
+      "description": "Arum lệnh cho linh thú tấn công vùng chỉ định gây sát thương phép, đồng thời giúp bản thân tăng tốc chạy trong thoáng chốc. Sau khi tấn công linh thú sẽ biến mất khỏi Arum. Số lượng linh thú quyết định số lần và hiệu quả công kích: linh thú đầu tiên làm chậm tốc chạy trong 1 giây, linh thú thứ hai làm chậm mạnh tốc chạy trong 1 giây, linh thú thứ ba gây choáng 1 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thú khốn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c415b718b520b76b0a9f023faa7357bf5afeaa52160bc1-1.png",
+      "description": "Arum lướt đến trói buộc mục tiêu trong thời gian ngắn, đồng thời lập tức triệu hồi 3 linh thú vờn quanh bản thân. Suốt thời gian này cả Arum lẫn nạn nhân đều bất động hoàn toàn dưới tác động của mối liên kết không thể bị phá vỡ, đặc biệt mọi sát thương bất kỳ ai trong cả hai gánh chịu đều sẽ được truyền đến người còn lại."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "yue",
+  "name": "Yue",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/yue/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ee26051086fee856dc6df74811e9e35658d4142ce14c1.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Yue",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_8a768c6b749bbc7534111a8ad65ebe12658d4ab8e8a25.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/60c5de0b92bd07274ca5d0d7f327d487658d4ab9a61701.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Yue Tiểu công Chúa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b4ae0d642616bca9d884fd8938af0f659680247fd631.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b4ae0d642616bca9d884fd8938af0f659680248739e1-e1718875710354.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Yue Chiêm Tinh gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b8207d0eac1bcd4446bbc39849d6bc265968062a5aa91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b8207d0eac1bcd4446bbc39849d6bc265968062ad2221-e1718875699714.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Yue Vũ phiến hỏa diệm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8399a533ce456d906e0730213ae8b5d7659683c0dec671.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8399a533ce456d906e0730213ae8b5d7659683c0e672d1-e1718875682388.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Yue Nữ hoàng Băng giá",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54505.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54505-1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Yue Hỗn Độn Thần Ma",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54507.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305457head.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Yue ECHO",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/54508.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/305458head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Vương quyền",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/82ae4742edc540255c564e6063e48aba658d46e5796b01.png",
+      "description": "Mỗi khi tung chiêu 1, chiêu 2 Yue sẽ nhận được 1 cộng dồn. Khi đủ 2 cộng dồn Yue sẽ được cường hóa và làm mới chiêu 1, chiêu 2."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Cắt giang sơn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cf8a12a5c5ebbbe70091f021daf8e050658d474f2d2091.png",
+      "description": "Tung ra 2 ngọc phiến bay theo quỹ đạo giao nhau và gây sát thương. Kẻ địch sẽ chịu gấp đôi nếu trung đòn tại giao điểm. Cường hóa chiêu sẽ tăng nhiều sát thương."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Trảm thiên địa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a55b338cb9438057c73daf054b8f092a658d4779757c01.png",
+      "description": "Tung ra 2 ngọc phiến bay theo quỹ đạo giao nhau và gây sát thương. Kẻ địch sẽ chịu gấp đôi nếu trung đòn tại giao điểm. Cường hóa chiêu sẽ tăng nhiều sát thương."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Đạo quân vương",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/837bcf68f3c69f541f83e48a6f771670658d47ac8f2bd1.png",
+      "description": "Gây sát thương lên kẻ địch phía trước mặt và đẩy lùi chúng. Bản thân sẽ nhảy về sau một khoảng cách và tăng tầm nhìn."
+    }
+  ]
+}

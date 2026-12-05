@@ -1,0 +1,119 @@
+{
+  "id": "grakk",
+  "name": "Grakk",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/grakk/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/040403525e2882c0e3a6794c31976c89585357ba19a351.png",
+  "roles": [
+    "Khác"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Grakk",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6e915f887da89ab7e327625a739c75c05ef5e9788f06e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b97aa4b462e0760bfd23530126d6f84a58535af7e39321.png"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Grakk Chàng gấu tuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5b3330c7afaf8eeaa1ca092045c3c0195ef5ea4c755bd1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5b3330c7afaf8eeaa1ca092045c3c0195ef5ea4c847a81.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Grakk Khô Lâu Đại Tướng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53e81c3e4cde13d6ff480b0ae98789cf598a8866a974e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53e81c3e4cde13d6ff480b0ae98789cf598a8866b8f601.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Grakk Thuyền Trưởng Râu Đỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/90e61cea003f303f60dffb09833948f35ab8716344e821.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/90e61cea003f303f60dffb09833948f35ab871634b8f51.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Grakk Mèo thần tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17505.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301755head.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Grakk Sumo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6063c0b445a2c5db29ef1ad65baacbe5fbb6dc3481541.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6063c0b445a2c5db29ef1ad65baacbe5fbb6dc3566ea1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Grakk Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e11e2deea9b647dfa3f53656412c882f61174e74ca5601.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ffd5de11fe17189c12b150df751cd8461174e754f0961.png"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Grakk Cận vệ Mafia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bbfec7403cc5a26a065bdec86751059665951845779361.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bbfec7403cc5a26a065bdec867510596659518457ecf11-e1718879480571.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Grakk Màu cờ sắc áo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/494bb94005a301cc53be07097d02d580659518989bb681.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/494bb94005a301cc53be07097d02d58065951898a29501-e1718879471577.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Grakk Đi vào lòng đất",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ca815206df7d7c3a7b63410a4f19abf1659519001f6af1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ca815206df7d7c3a7b63410a4f19abf16595190026a3f1-e1718879460379.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Grakk Thần ẩm thực",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/55b78676d2ffe1095403d3d325f4833765b37fedb51fe1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/55b78676d2ffe1095403d3d325f4833765b37fedbcc8f1-e1718879452352.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Grakk Thủ vệ Dạ Ưng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17518.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3017518head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Grakk Ngũ Cốc Phong Đăng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17519.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3017519head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Huyết Tế",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6e6f3241f81eec8e869a61758b797e0f58535875ac29d1.png",
+      "description": "\"Nội tại: Khi chịu sát thương vượt quá 10% lượng máu hiện tại sẽ bùng nổ (2 giây hồi chiêu ), gây sát thương phép trong phạm vi 500m xung quanh. \n\nSau 3 giây khi Grakk tử vong, tại vị trí bị tiêu diệt sẽ bùng nổ gây sát thương phép trong phạm vi 5m xung quanh.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Càn Quét",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/55e94d9905b9e8ba91bb4b580e6f81c7585358c5214bd1.png",
+      "description": "Grakk như hóa thành động không đáy, hút tất cả kẻ địch lân cận vào cạnh bên, gây sát thương phép và làm chậm 30% tốc chạy của những kẻ địch trúng chiêu. Các nạn nhân lân cận Grakk sẽ chịu gấp đôi sát thương và hiệu ứng làm chậm, cũng như câm lặng 0.5 giây"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Xích Ma Quái",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c1becb7a7f179f655a71ac03c236a7c4585359132ca081.png",
+      "description": "\"Grakk tung dây khóa kéo địch đến trước mặt, và gây sát thương phép. \n\nNội tại: Mỗi lần Grakk tiêu diệt hoặc hỗ trợ sẽ tăng máu bản thân thêm 125, tối đa cộng dồn 20 lần.\""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Nuốt Chửng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ca4a5d365e46f50d9565bb0f361802fb5853594e609721.png",
+      "description": "Sau thoáng chốc, Grakk liên tục làm choáng và hút kẻ địch trước mặt, sát thương phép trong 3 giây. Đồng thời, Grakk sẽ tự tạo một lá chắn giá trị tương đương lên bản thân nếu chiêu trúng địch."
+    }
+  ]
+}

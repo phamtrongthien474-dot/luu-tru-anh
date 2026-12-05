@@ -1,0 +1,83 @@
+{
+  "id": "kaine",
+  "name": "Kaine",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/kaine/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bb649e26633a61d78f7147d56c0828c6658d3bb600ae01.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Kaine",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_33fd0d5e6525e30f70365665736f768a658d3bf7a2129.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d10565d17ca5048e7f74228346a857ab658d3bf8532d31.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Kaine Đôi Cánh Đại Dương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7a9f7dce9c922c7ce20496e98c643333599aa6a72b9841.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7a9f7dce9c922c7ce20496e98c643333599aa6a73de061.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Kaine Dơi Địa Ngục",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8876d5a36afb2df684e48761a2be20e85af11630996d81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8876d5a36afb2df684e48761a2be20e85af116309fd9f1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Kaine Người dơi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/f613eb2c6680f1ecec359f6abf1768d3658d3c60be0e3-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ac8679d94928418335374c8cd98d211b658d3c61705fd1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Kaine Chiến Binh Kim Quang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/43e9ab84dc46a91540dffdd4544d2e8c658d3c7330796-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/43e9ab84dc46a91540dffdd4544d2e8c658d3c73b10ca1-e1718878858956.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Kaine Thiếu chủ bóng đêm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/ac00d3d0758ee1bde68ba76e341b4fed658d3c81d4d20-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/621aa7990a533ac3405df481c92a1db8658d3c828ede61.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Kaine Thợ săn chính nghĩa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15306.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301536head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Truy Nã",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2b7c2156ef7dc421f5e2a9fbe9b599de65af789b21f9e1-1.png",
+      "description": "Nội tại: Kaine tàng hình khi xung quanh không có địch"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Huyết luân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/382a074f1d9432068bf7045c6ea8966465af791c089fa1-1.png",
+      "description": "Gây sát thương cho địch xung quanh. Kẻ địch còn ít máu nhất sẽ nhận thêm sát thương."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Huyết Kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/850413504faca4aa8ac66b306f7541e665af78eb686381-1.png",
+      "description": "Phóng huyết ảnh kiếm khí theo hướng kẻ địch, đánh dấu và làm chậm chúng. Trong thời gian đánh dấu, Kaine sẽ làm choáng địch nếu đánh trúng chúng."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Huyết Kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e766c1f71e21dcce88f20bd12f4de20a65af7977e96321-1.png",
+      "description": "Lướt về trước và gây sát thương trên đường di chuyển. Kaine được miễn khống và không bị khóa mục tiêu khi đang lướt."
+    }
+  ]
+}

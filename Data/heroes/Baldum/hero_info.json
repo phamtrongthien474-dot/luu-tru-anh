@@ -1,0 +1,89 @@
+{
+  "id": "baldum",
+  "name": "Baldum",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/baldum/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e751e70db18557783c2d23c9e5383e095b6bb947482b11.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Baldum",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9c34b86f1ad89c132e316672bfcd7f55b6bb975badd41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9c34b86f1ad89c132e316672bfcd7f55b6bb975c08761.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Baldum chú thợ ống nước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/496ccdce3726050c01c8122dea65ddd15b6bba1b3a5411.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/496ccdce3726050c01c8122dea65ddd15b6bba1b414441.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Baldum Liệt hỏa dung nham",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c49c103589b3d65d678360d02e9082c45ed4c4fa6dd5b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c49c103589b3d65d678360d02e9082c45ed4c4fa7e8561.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Baldum thần thoại hy lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/41b5c3fd20b42d63acab239f94d7411a61178363e77e31.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9ceeccced81bbdc37430c2a510c40432611783646f53a1.png"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Baldum Thế giới kẹo ngọt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1bd004a43d6835d93c7968939629261a6596595bb35c71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1bd004a43d6835d93c7968939629261a6596595bbb1af1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Baldum Đồ chơi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f464b922d00c4dc4fda31a91db0ec0cb660398211117e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f464b922d00c4dc4fda31a91db0ec0cb660398211887c1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Baldum Sói Quàng Khăn Đỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50506.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305056head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Baldum Thẩm Phán Lời Thề",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50507.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305057head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Cường tráng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5583ac5f59422b8d73fbc8a9352f0d05b6ac7a850e771.png",
+      "description": "Baldum mặc định tăng thêm 18% giáp  Mỗi đòn đánh thường của Baldum gây thêm sát thương phép"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Vật tổ vỗ tất",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3706348e31f3d458523fa5a33a0aa7de5b6aca86c25b11.png",
+      "description": "Baldum lao theo hướng chỉ định, gây sát thương vật lý và hất tung lên những kẻ địch trúng chiêu dọc đường; khi tông phải tướng địch sẽ dừng lại rồi múa vũ khí hất kẻ địch ra sau, gây thêm 8% máu tối đa của mục tiêu sát thương vật lý, và làm chậm tốc chạy trong 1 giây."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Địa chấn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4400c91ee5474ad0c9726119be88da315b6acb6f623181.png",
+      "description": "Baldum dậm mạnh lên mặt đất tạo sóng chấn động gây sát thương vật lý, tổng cộng 6 lần lên những kẻ địch lân cận, và làm chậm tốc chạy từ các mục tiêu, ngoài ra hiệu ứng còn khiến các sát thương vật lý từ những nạn nhân này lên Baldum bị giảm trong 1 giây. Mỗi tướng địch trúng chiêu giảm 0.3 giây hồi chiêu thức này"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Địa giam",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/849f814ac016a6f58c8526b5c7a088175b6ace58c141b1.png",
+      "description": "Sau 0.5 giây, Baldum tạo ra một vùnglàm giảm tốc độ di chuyển trong 0.6 giây trước khi mặt đất sụp đổ và giam giữ kẻ địch trong 3 giây, suốt thời gian này nạn nhân không thể thực hiện bất cứ hành động nào và không thể bị chọn. Khi hết thời gian giam giữ, nạn nhân sẽ phải chịu sát thương vật lý và giảm tốc chạy trong 1.5 giây."
+    }
+  ]
+}

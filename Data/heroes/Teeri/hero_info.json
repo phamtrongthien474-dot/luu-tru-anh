@@ -1,0 +1,83 @@
+{
+  "id": "teeri",
+  "name": "Teeri",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/teeri/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3499773a79087475e48194e0fd02e27d658d428c2cbe51.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Teeri",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_5c07ecc416b587cc22f3e4f0cca52ec9658d4a77a0867.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c6062db980cf91da2d656d913894c85c658d4a78609b91.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Teeri Tiểu kì lân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/87dc204036bcbdec7be459ba90327feb65968448beea31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/87dc204036bcbdec7be459ba90327feb65968448c69d41-e1718875666226.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Teeri Thuyền trưởng song luân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/08499285f64a6839122abd6ed3e6a46b6596848c3bcd41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/08499285f64a6839122abd6ed3e6a46b6596848c42f501-e1718875655223.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Teeri Ốc quế ngọt ngào",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/54605.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/54605s.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Teeri Minh tinh ảo thuật",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54602.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54602-1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Teeri Vân Y Cẩm Tú",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54607.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305467head.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Teeri Lễ hội té nước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54606.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305466head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thần khí song luân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acc868b3d43e9f5c68d111a9af0073a2658d482da9b141.png",
+      "description": "Đánh thường và tung chiêu trúng mục tiêu địch khiến Teeri tăng năng lượng. Đạt 100 năng lượng, Teeri sẽ được cường hóa gây thêm sát thương và không tiêu hao số lần đánh thường, kéo dài 3 giây."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Quang minh luân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d68eeddfab667400067001036cc286b658d4897ea3201.png",
+      "description": "Teeri bắn mục tiêu trong phạm vi chỉ định. Mỗi viên đạn gây sát thương và găm dấu ấn lên mục tiêu và khiến chúng bị làm chậm."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Xuyên tâm luân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/052f865608b6c3605e93f72549fd7c3d658d48e2175331.png",
+      "description": "Tăng tốc và nhận số lần đánh thường cường hóa xuyên thấu qua nhiều mục tiêu. Nếu trúng 2 mục tiêu thì dấu ấn làm chậm sẽ chuyển cho mục tiêu sau."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Liên hoàn luân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8d252fcdf3a791146c9b7013a65aed1f658d49284b5c01.png",
+      "description": "Tung Thần Khí Song LUân theo quỹ đạo chỉ định. Mỗi lần trúng tướng địch, thần khí sẽ bay thêm rồi quay về gây sát thương cho các mục tiêu trên đường bay và khiến chúng lộ diện."
+    }
+  ]
+}

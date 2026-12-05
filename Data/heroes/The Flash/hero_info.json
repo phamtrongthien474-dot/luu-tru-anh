@@ -1,0 +1,53 @@
+{
+  "id": "the-flash",
+  "name": "The Flash",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/the-flash/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dbb8d783c711cc0d2961e72cc8ed122c5ad9685dd58c11.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "The Flash",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/efc981c9e4534651441b90a4b4945e055ad9688b050131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/efc981c9e4534651441b90a4b4945e055ad9688b0d01a1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Flash Tia chớp tương lai",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b12171834d2f648325336e88a167df25bad9a7d43f951.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b12171834d2f648325336e88a167df25bad9a7d4af101.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thần tốc lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/808777edec1f90c25ec449a87d9d73685ad969e8830a21.png",
+      "description": "The Flash nhận 1 điểm tốc lực sau mỗi 4 mét di chuyển; khi tích đủ 10 điểm sẽ khiến bản thân cường hóa đòn đánh kế giúp lướt đến mục tiêu, gây sát thương phép và làm chậm tốc chạy của nạn nhân. Đòn đánh trúng đích giúp The Flash nhận lá chắn hấp thu sát thương."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Hành trình siêu tốc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b8e01c4279ab212ba7ce5062a2ef3ae95ad96a81ac9421.png",
+      "description": "The Flash lướt đi cực nhanh gây sát thương phép lên những kẻ địch trúng chiêu dọc đường. Khi đến đích, The Flash có thể kích hoạt chiêu lần nữa để lướt về điểm khởi đầu, gây sát thương phép lên những kẻ địch trúng chiêu dọc đường. Các nạn nhân trúng cả hai lần sẽ phải chịu thêm sát thương phép."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Cú đấm chớp nhoáng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28e59ebddcaec5727f000077918d85695ad9711da360e1.png",
+      "description": "The Flash tung chuỗi liên hoàn đấm công kích kẻ địch 5 lần trong 0.8 giây, mỗi đợt đều gây sát thương phép. Đặc biệt, cú đấm cuối có thể gây gấp đôi sát thương, đồng thời giúp bản thân tăng tốc chạy nếu đánh trúng địch."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Lốc chân không",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1f3550ad239ebc98101e46028ffbddd25ad971a5cca0c1.png",
+      "description": "The Flash chạy vòng quanh tạo nên một cơn lốc chân không giúp bản thân không bị chọn làm mục tiêu và gây sát thương phép lên những kẻ địch trong phạm vi ảnh hưởng, bù lại tự giảm tốc chạy của bản thân trong 2 giây.  Sau 2 giây The Flash dừng lại đột ngột khiến kẻ địch bị hút về tâm bão, gây sát thương phép và gây thêm 1 giây giảm tốc."
+    }
+  ]
+}

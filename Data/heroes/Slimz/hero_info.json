@@ -1,0 +1,113 @@
+{
+  "id": "slimz",
+  "name": "Slimz",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/slimz/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/122fe2fc229ca42dcbe6946db07ccd435b345a87702a11.png",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Slimz",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/634c22afa7d0cd2415d839aef09467b658f97ecbd99a31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8bc9ebe62988795fa197dc974dd53dad58f97ed3c7ca01.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Slimz Xứ sở thần tiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46eddabdbb9f814713ba0e423ef2500b5cc13385617a61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46eddabdbb9f814713ba0e423ef2500b5cc1338568b4f1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Slimz Thỏ Thợ Mỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bd4da4519d5d80af36fa8580e74542c758f97f4542faa1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/965f014f79fd278f7a4c40fc3f089b3e58f97f7641f801.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Slimz Chú thỏ ngọc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/208bd1fd4cb7c51a982e1325d50406265a027b9aa0c4d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/208bd1fd4cb7c51a982e1325d50406265a027b9ab25cc1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Slimz Thỏ nhồi bông",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/21b84d168e958b40ecfeb3ef97fec17961175b937595f1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9d14dbfa62107a6d7afb2a1c3553fbb61175b940a38b1.png"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Slimz Lẩu chua cay",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b409effffd4ef154e1d5a2a5ce61f5f8659513038959a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b409effffd4ef154e1d5a2a5ce61f5f86595130390ce91-e1718879123798.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Slimz Sứ giả Thiên giới",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea59107c726ce29d657520273ab4e63b65951363ca1bf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea59107c726ce29d657520273ab4e63b65951363d17f71-e1718879114384.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Slimz",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16909.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16909s.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Slimz Linh Hoa đạo sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16910.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16910-1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Slimz Thỏ săn ác mộng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16911.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3016911head.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Slimz Cam siêu quậy",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16912.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3016912head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Slimz Chuyên Gia Đổi Thẻ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16913.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3016913head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Xuyên thấu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a544d4c59467b9f71c50f7eba68cb9a58f97ce1ef87b1.png",
+      "description": "Sau mỗi 2 đòn đánh thường, đòn tiếp theo của Slimz sẽ xuyên thủng mục tiêu và sát thương lên cả các nạn nhân phía sau, gây sát thương vật lý."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Lao cơ khí",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c7621e1d53ae690e9df5cdb6f497aa3558f97d66931e01.png",
+      "description": "\"Slimz phóng một mũi lao bay cực xa, nạn nhân đầu tiêu trúng chiêu sẽ bị làm choáng và gây sát thương vật lý, hiệu lực tỷ lệ thuận với khoảng cách mũi lao đã bay bao xa, có giới hạn thời gian choáng tối đa và gây tối đa gấp đôi sát thương.\n\nMũi lao trúng địch giúp Slimz được tăng tốc đánh và nếu trúng tướng thì cộng thêm tốc chạy trong thời gian tiếp theo, hoặc nếu là lính hay quái rừng sẽ gây thêm sát thương chuẩn.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Lò xo cơ khí",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/73a9a1f8d6d4a76956290913701cd99f58f97dbe6b1c21.png",
+      "description": "Slimz sử dụng lò xo trong ba lo nhảy bật đến điểm đã chọn. Sau khi đáp xuống đất, hắn được tăng công vật lý trong thời gian tiếp theo."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thuốc cà rốt",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17f2e75a90ee62f88942f245934ff47658f97e22495511.png",
+      "description": "Kích hoạt: Đòn đánh thường gây thêm máu tối đa của mục tiêu thành sát thương vật lý. Đồng thời, Slimz được tăng tốc chạy trong 1 thời gian (hiệu ứng tăng thêm thời gian với mỗi điểm hạ hoặc phụ hạ)."
+    }
+  ]
+}

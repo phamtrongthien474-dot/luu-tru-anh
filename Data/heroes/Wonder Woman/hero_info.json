@@ -1,0 +1,53 @@
+{
+  "id": "wonder-woman",
+  "name": "Wonder Woman",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/wonder-woman/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/108ae03944a6aa1eb4313a2baa64efcd5a0e6c1551db11.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Wonder Woman",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e0501e9f37b168c4782c85431ed330e95a0e6d4a2ecf31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e0501e9f37b168c4782c85431ed330e95a0e6d4a3b21f1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Wonder Woman Thế Chiến",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18abde8c293252543cd812e24abc1f5a5a8fc1c108fc11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18abde8c293252543cd812e24abc1f5a5a8fc1c1180491.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Khiên thần lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1827b1d68988d8c443a10243b83c87235a0e6c68599c71.png",
+      "description": "\"Sau mỗi 2 đòn đánh thường liên tiếp, Wonder Woman sẽ phóng khiên tấn công những kẻ địch phía trước trong đòn thứ ba, gây thêm sát thương chuẩn và giảm tốc chạy của kẻ địch trúng chiêu.\n\nĐồng thời, Wonder Woman được hồi máu (gấp ba hiệu lực nếu trúng tướng địch).\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Khiên kiếm liên kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fca4aad1c20fbbca36f11c3ee8b23bb85a0e6cb46ea201.png",
+      "description": "\"Wonder Woman lướt đi tấn công kẻ địch bằng khiên gây sát thương vật lý, và làm chậm tốc chạy các nạn nhân trúng đòn. Chiêu trúng tướng địch giúp bản thân tăng miễn thương.\n\nWonder Woman có thể tiếp tục vung gươm tấn công kẻ địch phía trước, gây sát thương vật lý tương đương đòn tấn công bằng khiên. Nạn nhân trúng mũi kiếm chịu gấp đôi sát thương.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Dây thừng chân thật",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/83d3d64c39b2d57719054cf87aad8a515a0e6cfb608e61.png",
+      "description": "\"Wonder Woman phóng dây thừng về phía trước, nếu trúng kẻ địch với máu cao hơn 50% sẽ kéo bản thân về phía mục tiêu, nếu thấp hơn sẽ kéo mục tiêu về phía bản thân.\n\nDây thừng gây sát thương vật lý và giảm hồi chiêu khi trúng đích.\""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Giáp tay thần kì",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/461014df38f770824080ac3db72e35d35a0e6d3abb89a1.png",
+      "description": "\"Wonder Woman chắp tay phóng sóng năng lượng gây sát thương vật lý và làm choáng những kẻ địch trước mặt. Đồng thời khiến bản thân và đồng minh phía sau nhận lá chắn chặn sát thương.\n\nTất cả các mục tiêu trong vùng hiệu lực được tăng tốc chạy. Suốt thời gian tung chiêu Wonder Woman được tăng miễn thương.\""
+    }
+  ]
+}

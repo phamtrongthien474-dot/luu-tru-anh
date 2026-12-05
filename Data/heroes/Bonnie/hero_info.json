@@ -1,0 +1,77 @@
+{
+  "id": "bonnie",
+  "name": "Bonnie",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/bonnie/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a2ed1b1815df9c719e4f9b4be5eb3a74658d4cd7d3ef61.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Bonnie",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_840992a8ab634a71a411da6f2e91ddb4658d4eacca321.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b58d66475d3c6eb1d37ceaeee655c4e3658d4ead4b0db1-e1718875641276.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Bonnie Thỏ ma quái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f656415cb0b7f59567e49fa4255869fe65968831841501.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f656415cb0b7f59567e49fa4255869fe659688318ba8c1-e1718875615982.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Bonnie Cô bé sợ ma",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8881f39b4d63eb46eaa72f1a75d3b4d6659689e77ae951.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8881f39b4d63eb46eaa72f1a75d3b4d6659689e782a011-e1718875605635.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Bonnie Hoa hướng dương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54103.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54103-1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Bonnie S-Quang vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54104.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305414head.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Bonnie Tân binh Pixel",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54105.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305415head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Quyền năng bạo tốc",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3f4b3ebf43c198bceb7c15aef2495116658d4dd4255ed1.png",
+      "description": "Khi kích hoạt hiệu ứng Bão sét của chiêu 1 trúng địch, Bonnie được tăng tốc chạy."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Thỏ vàng xuất kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ed77ceb6820562769aafc022fada320a658d4e2562d781.png",
+      "description": "Bonnie ném thỏ vàng đến vị trí chị định gây sát thương phép cho địch. Thỏ vàng tồn tại 1 khoảng thời gian nhất định và phát ra sóng sét khiến địch lộ diện. Sát thương đến từ Thỏ vàng sẽ làm cho hiệu ứng Bão sét của chiêu 1 được kích hoạt."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Thỏ đỏ trói chân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/94a184663f78fcc05bd2d72818157b9e658d4e4a6d0351.png",
+      "description": "Bonnie gây sát thương phép lên địch trong phạm vi chỉ định và khiến địch bị trói chân."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thỏ tím gầm thét",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/876bb07811f01246993623de236949b2658d4e8093c0b1.png",
+      "description": "Bonnie tung thỏ tím đến vị trí chỉ định gây sát thương phép trong phạm vi và hút địch về trung tâm. Sau đó, Thỏ tím sẽ nổ gây sát thương và làm choáng địch."
+    }
+  ]
+}

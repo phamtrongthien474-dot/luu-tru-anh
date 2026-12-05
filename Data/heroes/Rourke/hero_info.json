@@ -1,0 +1,89 @@
+{
+  "id": "rourke",
+  "name": "Rourke",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/rourke/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/749d47479eb9744d656b5e7c59f213555b1914bf90d291.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Rourke",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f8aa14696ccc1cf02e6d2be8bb0676cc5b191602b90891.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f8aa14696ccc1cf02e6d2be8bb0676cc5b191602c0a671.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Rourke Pháo Thủ Tuộc Neo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9ae7cb88ce4c3899cce03dd23b611cd55b1916825d8911.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9ae7cb88ce4c3899cce03dd23b611cd55b19168264d441.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Rourke Biệt đội siêu hùng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a8c0f66ca0e5c281e9efa43ff44e4155c32d92a4c1031.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a8c0f66ca0e5c281e9efa43ff44e4155c32d92a535191.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Rourke Cuồng tặc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/32cef85359b759a25129e7c631b5772d5fc5254b50d931.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/32cef85359b759a25129e7c631b5772d5fc5254b62e2b1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Rourke Thợ cơ khí",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/929aeee7c51fcaf47700d6508a4b485b65976b255583a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/929aeee7c51fcaf47700d6508a4b485b65976b255dfd11-e1718878116945.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Rourke Cảnh sát trưởng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/51207.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/51207s.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Rourke Bách tướng Lão đại",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51208.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305128head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Rourke Thánh Vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51209.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305129head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Tán Xạ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b52ee17b5b8bb892cb3ef1d653d9b42b5b191574985911.png",
+      "description": "Nỏ của Rourke bắn ra mũi tên đặc biệt khiến nạn nhân tướng địch trúng phải sẽ bị giảm giáp trong 6 giây, cộng dồn tối đa 12 lần; gây công vật lý sát thương vật lý (công trình không phải chịu sát thương thêm từ các mũi tên này). Chỉ hai mũi tên nằm giữa trong bốn mũi tên có thể gây chí mạng hoặc kích hoạt hiệu ứng đi kèm đòn đánh."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đoạt mệnh nỏ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/414630c4ecb1dc5025f40e40560004205b1915a32efc21.png",
+      "description": "Rourke tăng 40% tốc chạy trong 1.5 giây, đồng thời bắn ra mũi tên đặc biệt trong đòn đánh kế, gây sát thương vật lý mỗi mũi. Nạn nhân trúng 4 mũi tên này sẽ bị giảm tốc chạy."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Xung phong",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ddd0e9a9c0f9279536f5a6a8b33947785b1915c85a88f1.png",
+      "description": "Rourke anh dũng lướt tới trước gây sát thương vật lý kèm hiệu ứng đẩy lùi trong một vùng nhỏ, đồng thời lập tức thắng lại. Nếu có nạn nhân tướng địch trúng chiêu sẽ giúp Rourke giảm 2 giây hồi chiêu này."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Càng chiến càng hăng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5f23033261c44b644d0ec19e1b20e8135b1915f35a57e1.png",
+      "description": "Rourke loại bỏ mọi trạng thái khống chế hiện tại, đồng thời tự tạo lá chắn giúp chặn sát thương. Chừng nào lá chắn còn tồn tại, Rourke còn được miễn nhiễm các trạng thái khống chế, và khiến mọi đòn đánh hoặc chiêu thức chuyển hóa 1 phần sát thương gây ra thành giá trị cộng thêm cho lá chắn (20% hiệu lực lên lính và quái); tối đa lên đến 150% giá trị lá chắn gốc. Đặc biệt ngay tại thời điểm tung chiêu Rourke còn được tăng Công vật lý và Giáp; hiệu ứng kéo dài 6 giây."
+    }
+  ]
+}

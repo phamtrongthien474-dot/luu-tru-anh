@@ -1,0 +1,101 @@
+{
+  "id": "kahlii",
+  "name": "Kahlii",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/kahlii/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fe313975ef498b33a7bf995a05d6f8b75847d42a599181.png",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Kahlii",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8721728df19c947374c8943ea44b6095583ff29cecd041.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cc7a74bc6e29ff8a5eb020d8aac8701f583ff29d174cf1.png"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Kahlii Cô dâu hắc ám",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6709b8632921fa4f1e048102c796d2e458a17b8bb6a6f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e81871f14d071c0f9bf01cd7ac0ef0058a170124a3901.png"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Kahlii Kim cô giáo chủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2350f2499e45e7fa874fea73bf04571e5c4ecfed4bf341.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2350f2499e45e7fa874fea73bf04571e5c4ecfed53a211.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Kahlii Quàng Khăn Đỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cd9a1812e3b42b769e7ff57dd37716235b0cd8313023e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cd9a1812e3b42b769e7ff57dd37716235b0cd831385d01.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Kahlii Siêu đầu bếp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59fc669591d8cd093003ff3f564dbf555fbcc2c9beb641.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59fc669591d8cd093003ff3f564dbf555fbcc2c9d04d51.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Kahlii Vũ hội Bóng đêm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a9ca3548a6293637ea55e0d1b13b3cfd65951370411591.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/614cf3563bb631a112e83049c20d80df65951653e9e5a1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Kahlii Tử điệp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b37701f786dc7e3213b5d4e98e68832b6595137f4b1041.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10b9071ce9adb9b9209d12e2d850df7b6595165fd6b641.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Kahlii Linh Hoa thần nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11010.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11010-1.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Kahlii Rối nước Thủy đình",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11009.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301109head.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Kahlii Oán nữ Tai Ương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/11011.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3011011head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thấu Tâm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/355a060b024823d1a0877d5bd8a9b10b583f92de1ccf51.png",
+      "description": "Nội tại: Các đòn đánh thường gây hiệu ứng xuyên thấu, gây sát thương phép lên những kẻ địch theo đường thẳng."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tụ linh trận",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9dbd19218465e0481692f202ca04de3583f931c2d6381.png",
+      "description": "Kahlii tạo ra một vùng đất bị nguyền rủa gây sát thương phép mỗi 0.5 giây lên tất cả, đồng thời khiến nạn nhân bị làm chậm tốc chạy."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Linh hồn hộ mệnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/54ca5724142325af1a99a4c10e8ccf72583f933d68efb1.png",
+      "description": "\"Nội tại: Kahlii được cộng thêm tốc độ chạy. \n\nKích hoạt: Kahlii tạo khiên, tăng công phép và tốc chạy cho bản thân.\""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Binh đoàn linh hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9a917293b0324ed65ab89625da69f728583f935c54e4f1.png",
+      "description": "Trong vòng 5 giây, cô triệu hồi 55 đợt hồn ma liên tục tấn công kẻ địch phía trước, gây sát thương phép. Kỹ năng này gây sát thương thêm 10% sát thương lên đơn vị không phải tướng"
+    }
+  ]
+}

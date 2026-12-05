@@ -1,0 +1,83 @@
+{
+  "id": "ybneth",
+  "name": "Y’bneth",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ybneth/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/173809566ede28d1fee0731e43a1912c5b98deb97c82f1.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Y'bneth",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8276a829e1e1559b0a57f38ce7e1ac255b98deeacc49e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8276a829e1e1559b0a57f38ce7e1ac255b98deead3d3e1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Y'bneth Hạt trưởng kiểm lâm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/28f0eae6913d1acf23e887010dab7cfe5b98df75147d8-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28f0eae6913d1acf23e887010dab7cfe5b98df7580fd21.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Y'Bneth Chiến binh lục bảo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8401097de8d6f9d7f83beea744d3501f65968e883dc161.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8401097de8d6f9d7f83beea744d3501f65968e88458531-e1718877959516.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Y'bneth Động cơ vĩnh cửu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ffe020ee1a967b61c3989d000c6d0d0565968ee80504b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ffe020ee1a967b61c3989d000c6d0d0565968ee80c4781-e1718877975812.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Y'bneth Titan Băng giá",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50905.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50905-1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Y'Bneth Candy Bear",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50906.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305096head.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Y'Bneth Đại Thụ Âm Nhạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/50907.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305097head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Đất mẹ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6643012c1d188a583dd0c4e3a54d52d75b9a107ccf2fe1-1.png",
+      "description": "Mỗi khi tiến vào bụi cỏ, Y'Bneth nhận được bùa lợi hồi máu và năng lượng mỗi giây, kéo dài trong 5 giây. Hiệu ứng kết thúc ngay khi Y'Bneth tiến vào giao tranh."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Dây leo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/252b59789e9e095859129d4b4d28a2335b9a110d78ab61.png",
+      "description": "Y'Bneth duỗi tay tấn công kẻ địch phía trước gây sát thương vật lý và làm chậm tốc chạy các nạn nhân trúng chiêu. Mọi chiêu trúng đích 5 lần (tướng tính 2) giúp chiêu được làm mới và cho phép Y'bneth tung Cây Đổ.   \n\nCây Đổ: Y'Bneth nhận lá chắn và tông theo hướng chỉ định, gây sát thương vật lý đồng thời hất lui các nạn nhân trúng đích."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Thiên nhiên vỗ về",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/89ef88c452e1dbadac993ba1c5d47b365b9a113ed39f31.png",
+      "description": "Y'Bneth vung tay tấn công các kẻ địch trong vùng hình nón phía trước gây sát thương vật lý, đồng thời đẩy mục tiêu vào trung tâm; nếu có hai nạn nhân trở lên đồng thời trúng chiêu thì chúng sẽ phải chịu thêm 50% sát thương và bị choáng."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hạt giống sinh mệnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d78f18dc73aa1928fed16bfd5c28a8d85b9a11812f63e1.png",
+      "description": "Y'bneth rơi vào giấc mộng ngàn thu, tự bao phủ bản thân trong một lớp lá chắn giúp chặn sát thương, đồng thời tạo ra một vùng đất thần bí khiến tất cả kẻ địch trong tầm ảnh hưởng bị giảm tốc chạy. Suốt thời gian này, Y'bneth miễn nhiễm khống chế và gieo rắc tối đa 20 đợt hạt giống gây sát thương vật lý trong vùng chỉ định. Nếu có tướng địch trúng chiêu sẽ giúp bản thân hồi máu. Đặc biệt nạn nhân trúng 8 đợt công kích sẽ bị choáng."
+    }
+  ]
+}

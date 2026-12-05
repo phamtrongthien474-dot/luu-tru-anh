@@ -1,0 +1,119 @@
+{
+  "id": "annette",
+  "name": "Annette",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/annette/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17f4f562b9121128b4aff9e7b41644185f041e77964551.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Annette",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5f93999a6586945b8d85258d67cee9195ef60dbbc355e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5f93999a6586945b8d85258d67cee9195ef60dbbd2b5f1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Annette Nữ quản ga",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59029df87e4ff703efca1a8a0223ea4d5ef60dda8faf41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59029df87e4ff703efca1a8a0223ea4d5ef60dda9e94c1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Annette Xứ sở thần tiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/905930cde900dcb2007790a273ae12275c624099dc1e41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/905930cde900dcb2007790a273ae12275c624099e20c21.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Annette Thần tượng âm nhạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0a90bb6e6bed1d9843aa44d5d5efefbf5d3829dadd5611.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0a90bb6e6bed1d9843aa44d5d5efefbf5d3829dae4a721.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Annette Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5f1e88f15feea472a4468b12a80d71cd5fbb6c76dd3b51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5f1e88f15feea472a4468b12a80d71cd5fbb6c76ec9981.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Annette Tiên tri tập sự",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5732d529c00bd58772520fc0adf712246597829bbffaa1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5732d529c00bd58772520fc0adf712246597829bc746a1-e1718878054107.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Annette Chị ong bay thấp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c9ab27519f136988bc4cffd0b9d1b378659782f6497ee1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c9ab27519f136988bc4cffd0b9d1b378659782f6512ed1-e1718878046151.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Annette Nữ sinh trung học",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/86f19e962e94810fb0f4de94cedebf886597835ce120d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/86f19e962e94810fb0f4de94cedebf886597835ce8a2f1-e1718878036601.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Annette Vân mộng tiên tử",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d358af4c023a4af23a5ac8868c5ce2b6597875f9ad921.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d358af4c023a4af23a5ac8868c5ce2b6597875fa2a771-e1718878024491.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Annette Phi hành gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/546257d0842a2617b5a2017b8972ad39659787a9b1b431.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/546257d0842a2617b5a2017b8972ad39659787a9b99791-e1718878015858.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Annette Băng kỳ lâm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/51911.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/51911s.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Annette Doombot thơ ngây",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51912.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3051912head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Annette Thiên sứ may mắn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/51913.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3051913head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Gió nhẹ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/annette1.png",
+      "description": "Annette nhận một điểm cộng dồn Gió nhẹ mỗi khi tướng xung quanh tung chiêu, tối đa 15 điểm  Khi đã đủ 15 điểm, nếu bản thân Annette hoặc một tướng đồng minh lân cận còn dưới 70% máu, tất cả điểm cộng dồn sẽ chuyển thành hiệu ứng hồi máu cho mọi tướng đồng minh xung quanh."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Gió xoáy",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/annette2.png",
+      "description": "Annette tạo ra một cơn gió lốc gây sát thương phép mỗi 0.25 giây tại điểm chỉ định. Mỗi đợt tăng 33% sát thương, kéo dài trong 2 giây. Những kẻ địch tại vùng tâm cơn gió sẽ phải chịu thêm 2% máu tối đa thành sát thương phép, đồng thời bị làm chậm 50% tốc chạy trong 0.25 giây"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Gió nồm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/annette3.png",
+      "description": "Kích hoạt: Annette bắn một quả cầu gió theo hướng chỉ định gây sát thương phép, và làm chậm 50% tốc chạy của các đơn vị trúng chiêu. Quả cầu gió bay xuyên qua nạn nhân đầu tiên, nếu trúng phải nạn nhân thứ hai sẽ gom cả hai lại, gây thêm sát thương phép, và làm choáng trúng 1 giây.\n\nNội tại: Nếu Annette bị choáng sẽ lập tức hoàn lại thời gian hồi chiêu này, đồng thời giúp tạo lá chắn và tăng giáp cùng giáp phép trong 2 giây; 45 giây hồi chiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Mắt bão",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/annette4.png",
+      "description": "Annette bay đến địa điểm chỉ định tạo ra một cơn bão hất văng kẻ địch lân cận và gây sát thương phép, đồng thời tạo thành một bức tường gió ngăn kẻ địch vượt qua trong 3.5 giây. Các tướng đồng minh bên trong bức tường gió được tăng tốc chạy và tốc đánh. Khi tung chiêu này Annette sẽ được hoá giải mọi trạng thái khống chế hiện tại đang phải gánh chịu."
+    }
+  ]
+}

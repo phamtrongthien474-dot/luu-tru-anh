@@ -1,0 +1,47 @@
+{
+  "id": "wiro",
+  "name": "Wiro",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/wiro/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/61015ea8f83c0a833833297bb927ccd35be3c4834cd261.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Wiro",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/86f414b37cd13c697508282c15fa05805be3c49c7aa571.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/86f414b37cd13c697508282c15fa05805be3c49c8204f1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Dấu ấn 212",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ecc03f4eaf6d4d648c978283265675125be3c56e447e11.png",
+      "description": "Nội tại: Wiro cường hoá cả giáp vật lý lẫn giáp phép (vô hiệu hoá khi chiêu đang hồi).  Khi Wiro nhận sát thương chí tử, anh không chết mà được hồi 60% máu. Đổi lại, trong 4.5 giây Wiro sẽ miễn nhiễm khống chế, nhưng không thể hành động và bị giảm 25% cả hai loại giáp.  Đồng thời, sẽ có 3 dấu ấn xung quanh anh, đồng đội giẫm lên sẽ giúp Wiro và tướng đó hồi 10% máu. Nếu 3 dấu ấn đều được kích hoạt, hoặc qua 4.5 giây, Wiro sẽ gầm lên gây sát thương phép, và làm chậm tốc chạy của kẻ địch. Bản thân Wiro nhận tốc đánh và tốc chạy trong 5 giây kế."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Rìu chiến lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/422c3790fb4c0f1b095ad46b38a84ee25be3c59f22a4e1.png",
+      "description": "Wiro làm mới lại đòn đánh, cường hoá ba đòn đánh kế tiếp. Mỗi đòn sẽ gây thêm sát thương vật lý. Riêng đòn thứ ba sẽ hất tung kẻ địch trong 0.75 giây"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Găng chiến lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d93ab64d1f2dc0e21acea5eb197eb22a5be3c60f360db1.png",
+      "description": "Wiro ủi kẻ địch về phía chỉ định, gây sát thương vật lý. Nếu kẻ địch bị đẩy vào tường sẽ nhận thêm 50% sát thương từ chiêu thức. Chiêu thức này sẽ gây sát thương vật lý lên trụ kẻ địch."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thần lực 212",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a2d1f0696fe65c174f293e7bef5fdd905be3c6b17b5fb1.png",
+      "description": "Wiro vận sức tung rìu gây sát thương vật lý kèm 1 giây hất tung lên kẻ địch xung quanh. Tụ lực càng lâu, phạm vi ảnh hưởng và sát thương càng lớn. Mỗi nạn nhân rơi xuống sẽ gây 50% sát thương chiêu thức lên kẻ địch lân cận (nạn nhân rơi không chịu thêm sát thương này). Wiro có thể di chuyển khi tung chiêu, và hồi chiêu sẽ giảm đi 80% nếu huỷ chiêu. \n\nNội tại: Khi Wiro tung chiêu hoặc cường hoá đánh thường sẽ tạo lốc xoáy xung quanh bản thân trong 3 giây, gây sát thương phép mỗi giây lên mọi kẻ địch, kể cả công trình."
+    }
+  ]
+}

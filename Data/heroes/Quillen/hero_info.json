@@ -1,0 +1,125 @@
+{
+  "id": "quillen",
+  "name": "Quillen",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/quillen/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6004ed060dcff380fc5b13574986bbc5bf778bc905561.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Quillen",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8ecc35d079463abfc3fd50d96e0897cd5bf778de39e711.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8ecc35d079463abfc3fd50d96e0897cd5bf778de40ce61.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Quillen Trưởng ngoại khoa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8a7b6485518cba883064bc884b248bcd5bf778ff159b61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8a7b6485518cba883064bc884b248bcd5bf778ff1c3bf1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Quillen Thống soái đế chế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/60157fc4e7580f88faf892bbbb2e07c45cd25ac5533641.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/60157fc4e7580f88faf892bbbb2e07c45cd25ac55b0b41.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Quillen Đặc công mãng xà",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6aae39c23967bd068bd4980e671ea19b5d6f9c82d1f291.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6aae39c23967bd068bd4980e671ea19b5d6f9c82d93e51.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Quillen Sao đỏ học đường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e75a3e8b7b94a77de94206106a25282c5e4534a34f7081.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e75a3e8b7b94a77de94206106a25282c5e4534a35eb191.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Quillen Huyết thủ nguyệt tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c0b03f3948e8e8999d63936e1d1d30b75ed48ab91dbd41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c0b03f3948e8e8999d63936e1d1d30b75ed48ab92cbe71.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Quillen Tà linh ma đao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a948e9e8ce3ce3d8e756cd90b9be4bda5fa8b9bacfd261.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/005f067106c337bf006206a020f112aa5fbcc35498c291.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Quillen Hoàng Kim Soái Vương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c0b1de76a7a8005b43f1837fc7c4ea6f6117858ccd8761.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/703dbb35d85dba8d07eec998b7d678506117858d3d0ae1.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Quillen Giám đốc âm nhạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/592db41a38e6215e0c3a646ba7bf6c5165977d7de52481.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/592db41a38e6215e0c3a646ba7bf6c5165977d7dec4ac1-e1718877878117.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Quillen Người gác đền",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b92582e0404db2ed4ec4ab1898ea47806597814ca210e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b92582e0404db2ed4ec4ab1898ea47806597814ca9da91-e1718877868204.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Quillen Nghịch thiên long đế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae5e7bb06b439e470d4d885721662dd1659781a7afc111.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae5e7bb06b439e470d4d885721662dd1659781a7b78901-e1718877861462.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Quillen Huyết phong",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51812.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51812s.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Quillen Đảo thiên đường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51813.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3051813head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Quillen Thẩm phán Trăng khuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51814.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3051814head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Đánh lén",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/70997aa44e79e4fb5a2d7061d9336bdd5bf77954dd33e1.png",
+      "description": "Những đòn đánh và chiêu thức tấn công từ phía sau kẻ địch chắc chắn gây chí mạng.  Tuy nhiên sát thương chí mạng khởi điểm của hắn chỉ là 125% (tăng 0.5% theo mỗi 0.5% tỷ lệ chí mạng Quillen có).\n\nTấn công trước mặt chắc chắn không chí mạng"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Chém đôi",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ffe34f7a30fd35e90d569deb75c1b15f5bf7798b0833b1.png",
+      "description": "Quillen chém chớp nhoáng hai lần theo hướng chỉ định, gây sát thương vật lý."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Đoản mệnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ce24d3ca3420137995537d86ae72eb85bf779c984a261.png",
+      "description": "Quillen lướt đi, khi đến đích lập tức tấn công kẻ địch gây sát thương vật lý và đánh dấu nó trong 10 giây (chỉ có thể đánh dấu một kẻ địch mỗi lần). Mỗi lần Quillen công kích nạn nhân bị đánh dấu sẽ làm chậm tốc chạy trong 1 giây, và giảm 1 giây hồi chiêu này. Kẻ địch chịu dấu ấn sẽ bị giảm sát thương gây ra lên Quillen."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ẩn sát",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/48d7e4d1147aaa02d92c8207fe6fa40f5bf779fa543871.png",
+      "description": "Quillen lăn một vòng, sau đó tàng hình trong 3 giây, tăng tốc chạy và hồi máu mỗi 0.5 giây. Suốt thời gian này, nếu Quillen tấn công kẻ địch sẽ hiện hình và cường hoá bản thân trong 3 giây kế tiếp. \n\nCường hoá: Quillen nhận công vật lý, và tốc chạy mỗi khi gây sát thương lên kẻ địch. \n\nNội tại: Phụ hoặc hạ gục tướng địch sẽ làm mới hồi chiêu của toàn bộ kỹ năng"
+    }
+  ]
+}

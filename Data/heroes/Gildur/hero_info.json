@@ -1,0 +1,107 @@
+{
+  "id": "gildur",
+  "name": "Gildur",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/gildur/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10800_B40-1.jpg",
+  "roles": [
+    "Khác"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Skin_1",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/gildur.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10800_B40-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Gildur phượt thủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1bbb3de793e5040a4fa3ec57b1469df4591030a95e91e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5bd246adef798cea7e93b0dd0643ea175910307d6456b1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Gildur Tiệc Bãi Biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ace6488468bc629f27d748ce2cde2ab5a027b76b48b71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ace6488468bc629f27d748ce2cde2ab5a027b76c3bd11.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Gildur Đại gia học viện",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/737d5c5f5b82efe76cd44d72e6d479ed5d6f9c1943d521.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/737d5c5f5b82efe76cd44d72e6d479ed5d6f9c194b1bf1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Gildur Đại võ sư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d92442c946ab57ec8bf91c96611304fd5fbb71e327ea21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d92442c946ab57ec8bf91c96611304fd5fbb71e3368f61.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Gildur Thuyền trưởng râu bạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/872a90fd4d7d20fe5c274167dd46ba876116cbc9a4a481.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/872a90fd4d7d20fe5c274167dd46ba876116cbc9f2e381.png"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Gildur Bác học thiên tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cff9b29e5f92c487e21dc84690010e2165950f0fcc5a91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cff9b29e5f92c487e21dc84690010e2165950f0fe95b51-e1718879629998.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Gildur Phù thủy Ba Tư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d06939e1e5be8e190c6c24b24c2819a365950f21eff8b1-scaled.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c128eff3b85c93a96118fd8ee1ca990a65950f2271f9b1-e1718879619940.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Gildur Xích long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9de5091d16bf4d3270e5426135a4195b65b37d9da36dc1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9de5091d16bf4d3270e5426135a4195b65b37d9dab2341.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Gildur PASULOL",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10811.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3010811head.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Gildur Jiji",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10812.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3010812head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Bàn tay vàng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/58e624c3704c9cff80e399995587b1d1583f97d8ef93d1.png",
+      "description": "\"Nội tại: Đòn đánh thường thứ tư liên tiếp đẩy lùi mục tiêu phía trước và gây sát thương phép. \n\nĐồng thời, Guldur sẽ nhận được lá chắn.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Quả đấm vàng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bb5662cdb8612ab9b8029eee61506203583f98349b55e1.png",
+      "description": "\"Gildur xông tới với cú đấm hoàng kim gây sát thương vật lý lên tất cả kẻ địch trúng chiêu. \n\nĐòn đánh kế tiếp của Gildur sẽ kích hoạt nội tại Bàn tay vàng.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Vụ nổ vàng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8e5f6b01c181da843564f0545e82044c583f9852c50851.png",
+      "description": "Gildur ném vàng làm choáng và gây sát thương phép lên tất cả kẻ địch trong tầm chiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Vương quốc vàng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0d8dfbda1278f5b546c4927dafb9e914583f986eafba51.png",
+      "description": "\"Gildur liên tục công kích làm choáng và gây sát thương phép lên tất cả kẻ địch trúng chiêu.\n\nChiêu thức này cần đứng yên niệm chú. Sau 1 giây nếu dùng chiêu thức khác hoặc di chuyển sẽ gây hủy chiêu.\""
+    }
+  ]
+}

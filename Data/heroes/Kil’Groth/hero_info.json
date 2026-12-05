@@ -1,0 +1,77 @@
+{
+  "id": "kilgroth",
+  "name": "Kil’Groth",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/kilgroth/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4dd76a3f07965ade3c71b89874b64b935a29291ca4a111.gif",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Kil'Groth",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e23f0872bf3974b176e45684ba99dfc75a29fbcfa57491.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e23f0872bf3974b176e45684ba99dfc75a29fbcfb4b1b1.gif"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Kil'Groth Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acc749f12ae2c77ecbd0bc84ada278605b35e181dfa211.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8a3b9b6c07df83e4543bd734533ecde15b35e1e4ad6b51.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Kil'Groth Cảnh Vệ Biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/69c4925ab6e9d08911c5ea11368664f25a29fd72a234e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/72a9d5d7335fbb427d067ccbcedb31005a29fc99330d81.gif"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Kil'Groth Chú lính chì",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/07665a0da323f6f7b5549b63334661866593e7bf77df91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/07665a0da323f6f7b5549b63334661866593e7bf7f7461-e1718878475327.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Kil'Groth Càn Nguyên thủ vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13904.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13904-1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Kil'Groth Hung thần biển sâu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13905.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301395head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Áp suất biển sâu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0dd5a46133f416e70f5cc9e1e1767cfc5a292a1ebefc71.png",
+      "description": "Mỗi đòn đánh thường giúp tăng tốc đánh (tăng theo cấp tướng), tối đa cộng dồn 5 lần. Đặc biệt các đòn thứ ba có phạm vi công kích rộng hơn."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Sóng tử vong",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/35766d268f4bcf8c3315140487a5da785a292a86def831.png",
+      "description": "Kil'Groth lướt tới trước đâm mâu vào kẻ địch, gây sát thương vật lý và làm giảm tốc chạy mục tiêu. Đâm trúng tướng giúp giảm hồi chiêu."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Mâu thần lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f08f0260703279666b228c847aab578a5a292b51031f41.png",
+      "description": "\"Nội tại: Mỗi đòn đánh thứ ba gây thêm sát thương phép.\n\nKích hoạt: Kil'Groth cường hóa đòn đánh thường gây thêm sát thương vật lý thời gian ngắn. Mỗi mục tiêu trúng đòn giúp hắn hồi máu. Giá trị hồi phục được tăng lên nếu nạn nhận nhân là tướng địch.\""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ác mộng biển khơi",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d54e0da837d2dc76e49b451dd47f0fc05a292cab9ec8f1.png",
+      "description": "Kil’Groth lập tức nhận 5 điểm cộng dồn nội tại Áp suất biển sâu, loại bỏ mọi trạng thái khống chế và được tăng tốc chạy giảm dần. Chưa hết, trong 4 giây kế tiếp, hắn được miễn nhiễm hoàn toàn khỏi mọi trạng thái khống chế. Mỗi đòn đánh thường trúng tướng địch kéo dài trạng thái này thêm thời gian hiệu quả, tối đa 3 giây."
+    }
+  ]
+}

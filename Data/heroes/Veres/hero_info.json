@@ -1,0 +1,131 @@
+{
+  "id": "veres",
+  "name": "Veres",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/veres/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46c5f246040b9e750779aa41ffcbeaa15c3f06d63ce241.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Veres",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c936a8d04e8d9b32b73311fa8ca6535f5c3f06ebd1a3d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c936a8d04e8d9b32b73311fa8ca6535f5c3f06ebd8c741.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Veres Đạo tặc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/af8208751a1d927e6254ad7b30683f345c3f0701daf201.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/af8208751a1d927e6254ad7b30683f345c3f0701e211d1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Veres Gián điệp tinh hệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/987d05f30f625418bb0474914907a4fc5d286024904d11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/987d05f30f625418bb0474914907a4fc5d28602496fa21.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Veres Thần thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6aa10b8d941bc0513bc24d4c092bed0b5fc525051434e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6aa10b8d941bc0513bc24d4c092bed0b5fc52505234d21.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Veres Thuỷ thần kiều diễm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/adf1044840bf163efdb581df5e34daa9611789ae425631.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/adf1044840bf163efdb581df5e34daa9611789aea02fb1.png"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Veres Men Lam Hồn Gốm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/55278047a54cae9bdac197aa0f73244e6597882e0840a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/55278047a54cae9bdac197aa0f73244e6597882e0fbac1-e1718877751663.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Veres Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b7e5eb1ba6806d8cdb8bc7a45dc6c6065978a5dd93e81.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b7e5eb1ba6806d8cdb8bc7a45dc6c6065978a5de292c1-e1718877742202.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Veres Phù thủy trang điểm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acec89ea5e471865e88b2ab54eb3b93c65978bb4a859c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acec89ea5e471865e88b2ab54eb3b93c65978bb4af4f91-e1718877734126.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Veres Chị đại học đường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/374e1e9d69dc194f45eaf8de1e6e71e965978c23199df1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/374e1e9d69dc194f45eaf8de1e6e71e965978c23234ff1-e1718877724496.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Veres Kimono",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3d8beed9020aac6360cf71fe62f162265978c5edf0091.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3d8beed9020aac6360cf71fe62f162265978c5ee611b1-e1718877709101.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Veres Lưu ly Long mẫu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/166800754f2d53bfe14fa4766b947c62660396bcd38981.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/166800754f2d53bfe14fa4766b947c62660396bcdae441-e1718877699503.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Veres Thỏ may mắn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52013.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052013head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Veres Idol Giáng Sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52014.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052014head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Veres Hoa Khôi Khán Đài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52015.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052015head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Veres ECHO",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/52016.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3052016head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Huyết xích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04953fde3a271a4b8c51e0e952f647025c3f0788aa5f81.png",
+      "description": "Các đòn đánh thường trúng đích giúp Veres tích lũy 1 điểm nội tại Huyết xích; khi đạt đủ 4 điểm tích lũy Veres sẽ tung Huyết xích tấn công tất cả kẻ địch lân cận, gây sát thương vật lý; nếu có tướng địch trúng đòn, Veres hồi lại 1 phần sát thương gây ra thành máu. Đặc biệt Veres còn được giảm 1 giây hồi Song xích & Xiềng xích, và 2 giây hồi Đoạt mệnh xích. Chưa hết, suốt thời gian tung Huyết xích Veres có thể thoải mái di chuyển, và còn được tăng kháng hiệu ứng."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Song xích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/239cac2b93846daaa53b33dfd806a0755c3f07c2726031.png",
+      "description": "Veres phóng xích tách làm hai sợi tấn công kẻ địch gây sát thương vật lý. Nạn nhân xấu số trúng cả hai sợi xích sẽ bị choáng 1 giây.  Chưa hết, tung xích trúng tướng địch giúp Veres nhận một điểm tích lũy Huyết xích"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Xiềng xích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/570b36e8787dd68016ae7749c7e8972b5c3f07f62a49b1.png",
+      "description": "Veres phóng xích tấn công kẻ địch gây sát thương vật lý. Đặc biệt sợi xích sẽ đẩy lùi kẻ địch nếu chúng đang ở gần Veres, hoặc kéo kẻ địch về trước mặt nếu chúng đang ở xa Veres; trong cả hai trường hợp nạn nhân đều sẽ bị choáng ngay sau đó. Chưa hết, tung xích trúng tướng địch giúp Veres nhận một điểm tích lũy Huyết xích"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Đoạt mệnh xích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f149592ccc6dbf1684036a929df81c245c3f0827e0e9e1.png",
+      "description": "Veres nhảy đến phía trước triệu hồi vô số xích trồi lên từ mặt đất tấn công những kẻ địch trong vùng ảnh hưởng, gây máu đã mất của mục tiêu sát thương chuẩn Tung chiêu trúng tướng địch giúp Veres tiến vào trạng thái Cuồng huyết: tăng tốc đánh, công vật lý, xuyên giáp trong 4 giây (nếu kết liễu tướng địch sẽ tăng thành 10 giây). Suốt thời gian này nếu nội tại được kích hoạt tung Huyết xích trúng một tướng địch sẽ giúp tăng thêm 2 giây trạng thái Cuồng huyết"
+    }
+  ]
+}

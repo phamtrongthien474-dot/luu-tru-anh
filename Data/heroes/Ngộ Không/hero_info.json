@@ -1,0 +1,125 @@
+{
+  "id": "ngo-khong",
+  "name": "Ngộ Không",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ngo-khong/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aea009bf921dd684d19ee76c0c1441215ef5c39d1bd6b1.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Ngộ Không",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f7caf66293969fdd7da4342e57c5cc525e45321aebe5f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f2a0aca22638c3fe5a63bac7e9632bfc5e45321b073731.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Ngộ Không Đạo tặc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9750f204bf00281fe2e51ca142768cce59b293b7913ac1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9750f204bf00281fe2e51ca142768cce59b293b79faeb1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Ngộ Không Hỏa Nhãn Kim Tinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3683832b4952d76c9430b7eba1fff70a5a93820f5b68a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3683832b4952d76c9430b7eba1fff70a5a93820f6a99e1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Ngộ Không Siêu việt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d89f0a8587115e23c8156aa36db9ccbe5b67fd2813ff01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d89f0a8587115e23c8156aa36db9ccbe5b67fd281b28a1.png"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Ngộ Không Ngộ Khá Trẩu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9e27405399e2242178d7019defa9241e5ce64af800f8d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9e27405399e2242178d7019defa9241e5ce64af808e401.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Ngộ Không Siêu việt 2.0",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28eec5a8eca75382424ffc462e401f6c5d8e14d0d4c331.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28eec5a8eca75382424ffc462e401f6c5d8e14d0dc0a41.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Ngộ Không Đặc vụ băng hầu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/64f9afbab0845de5b4a7c7aa7f2582a15e607c56b1e301.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/64f9afbab0845de5b4a7c7aa7f2582a15e607c56c0cc91.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Ngộ Không Nhóc tỳ bá đạo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bc402592f4d5daa41a15e6d67489cbd061175a79399571.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bc402592f4d5daa41a15e6d67489cbd061175a79a10721.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Ngộ Không Thần Giáp Xích Diễm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c80ae07e03d830504a08198e412c016465950fdec18d91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c80ae07e03d830504a08198e412c016465950fdec8f0f1-e1718879230631.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Ngộ Không Tân niên Võ Thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c7616cf2a6b1073e3a5fc93afe5451f65951033c48361.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c7616cf2a6b1073e3a5fc93afe5451f65951033cc5c01-e1718879219865.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Ngộ Không Cổ thần Ai Cập",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b0ef44001a35f8020f8e035550518c29659510a911e771.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b0ef44001a35f8020f8e035550518c29659510a91997c1-e1718879208904.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Ngộ Không Tề Thiên ma hầu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/be3246bf2f1477c8af0189bfe8d3a30465951158927921.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/be3246bf2f1477c8af0189bfe8d3a304659511589a3e81-e1718879198388.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Ngộ Không Tề Thiên Võ Thánh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/16712.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/16712s.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Ngộ Không Đại náo văn phòng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/16713.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3016713head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Vô địch thiên hạ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7d6c8dc32e3d12f65abf40a137b790ce58dced53960b91.png",
+      "description": "\"Nội tại: Mỗi lần Ngộ Không tung một chiêu thức, đòn đánh thường tiếp theo của hắn được cường hóa gây thêm sát thương vật lý, đồng thời khiến hắn lập tức áp sát mục tiêu. \n\nĐặc biệt Ngộ Không sở hữu sẵn một lượng Tỷ lệ chí mạng.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Phân Thân Thuật",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e6aee705b5741fef3c136a8f6c67cf0658dcee169679a1.png",
+      "description": "Ngộ Không lập tức tiến vào trạng thái tàng hình. Sau khi tung chiêu, Ngộ Không sẽ được tăng tốc chạy trong thời gian ngắn."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Cân đẩu vân",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/24016c828e2d50e922909935ccc274e958dcee94d847c1.png",
+      "description": "Ngộ Không cường hóa bản thân giúp tăng giáp vật lý cùng giáp phép trong 1 thời gian, rồi lướt về phía trước sẵn sàng đại chiến 500 hiệp."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Gậy như ý",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/79cecacdc7803258d966b07de4825b6058dcf1e236ebd1.png",
+      "description": "Ngộ Không vung gậy tấn công kẻ địch xung quanh, gây sát thương vật lý và làm choáng kẻ địch. Ngộ Không có thể kích hoạt chiêu thức một lần nữa trong 5 giây để có thể giải trừ Hiệu ứng giảm tốc của bản thân và tàng hình, gia tăng tốc chạy trong thời gian ngắn."
+    }
+  ]
+}

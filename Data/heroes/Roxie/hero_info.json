@@ -1,0 +1,95 @@
+{
+  "id": "roxie",
+  "name": "Roxie",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/roxie/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51400-1.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Roxie",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51400.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51400-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Roxie Thám tử tập sự",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e3d71da0d93217a9703a46abbd45b3485baded25192d41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e3d71da0d93217a9703a46abbd45b3485baded252045d1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Roxie kèn ái tình",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/39f00a01bd9a2355250e11919632bf4e5c623e1fdb2271.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/39f00a01bd9a2355250e11919632bf4e5c623e1fe11591.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Roxie Hầu gái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7df5f853a70bd2caa5b1c73f7e08004f5d6f9c5839d091.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7df5f853a70bd2caa5b1c73f7e08004f5d6f9c583f3d61.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Roxie Tiệc bánh kẹo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eb7666fc7969a863f62155a85a7f921e5e607c6d143591.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eb7666fc7969a863f62155a85a7f921e5e607c6d231e41.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Roxie Hỏa thuật sư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3c0e96e7e364d7789004c9e06dd9523a65977805ea54e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3c0e96e7e364d7789004c9e06dd9523a65977805f194d1-e1718878075544.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Roxie Lễ hội hoa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aa7e852d0adbfa8d8000c19c45229a7065977bd9d15e01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aa7e852d0adbfa8d8000c19c45229a7065977bd9d8c431.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Roxie",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51409.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305149head.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Roxie Cháy phố",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51405.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305145head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Cuốc lửa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/198264bbca603677993387df6d66837d5b5eba85b8a121.png",
+      "description": "Mỗi 50 máu tối đa Roxie có, cô được tăng thêm 1 công phép Đòn đánh thường thứ ba lên kẻ địch sẽ giúp Roxie hồi 8% năng lượng tối đa, và đánh dấu Cuốc lửa lên nạn nhân trong 5 giây"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Patin lửa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3dca3080c6226d80c7d5e5553958ae0f5b5ebb41682fa1.png",
+      "description": "Roxie tự tiêu hao năng lượng trong 5 giây để duy trì vệt lửa dưới đôi patin khiến mọi nơi cô lướt qua đều bùng cháy trong 2.5 giây. Tàn lửa gây sát thương phép mỗi nửa giây lên các đơn vị trong vùng ảnh hưởng, tối đa cộng dồn ba lần. Nếu nạn nhân đang chịu dấu ấn Cuốc lửa thì Roxie sẽ được hồi 1% máu tổn thất (2% nếu là tướng). Hiệu ứng hồi phục không cộng dồn."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Balo lửa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e049eca888cabfc47203461432dab4d05b5ebca1987041.png",
+      "description": "Roxie tăng 20% tốc chạy và tạo lá chắn lửa giúp chặn đứng sát thương trong 3 giây. Suốt thời gian này kẻ địch va phải Roxie sẽ bị làm chậm trong thời gian ngắn."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Keo lửa",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10709eb686383432a953a9eb7e851f5e5b5ebddd65b7d1.png",
+      "description": "Agnie bay đến lôi mục tiêu đầu tiên tóm được về phía bản thân trong 2.5 giây, đồng thời giúp Roxie làm mới lại thời gian hồi Patin lửa, khắc dấu ấn Cuốc lửa lên nạn nhân và gây sát thương phép sau khi chiêu kết thúc. Suốt thời gian này Roxie đi đâu nạn nhân sẽ bị kéo theo đó, thậm chí có thể kéo vượt địa hình, nhưng bù lại nạn nhân miễn nhiễm với tất cả các khống chế khác. Không có tác dụng lên quái khủng.  Đồng thời chiêu cuối khi trúng Tướng có thể hồi thời gian hồi chiêu của chiêu 1 và 2. Keo lửa sẽ không thể bị giảm thời gian tồn tại nhờ Kháng hiệu ứng"
+    }
+  ]
+}

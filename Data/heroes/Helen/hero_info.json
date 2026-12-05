@@ -1,0 +1,89 @@
+{
+  "id": "helen",
+  "name": "Helen",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/helen/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e645dfa331fa48d593b33352e1f8030e636e1b3e19b951.jpg",
+  "roles": [
+    "Trợ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Helen",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Honeyview_3716a3efabe82c8eddbefd724e6d7a6f658d37928a262-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c93a06dd5962e709f155a42a5d8f4a38658d379314e4c1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Helen Ngủ trong rừng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/c8c72a677876c0fa2db4a1489ecef2df658d37a761b16-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c8c72a677876c0fa2db4a1489ecef2df658d37a7d2a2f1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Helen Hồng Liên tiên tử",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/c931522f8f12fbb9255977e03210b693658d37c2624b4-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c931522f8f12fbb9255977e03210b693658d37c2dbc3f1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Helen Hotgirl Trà sữa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ac27044f42a497c0651bb44122a61cf658d3825b3fc01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5ac27044f42a497c0651bb44122a61cf658d3825b911f1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Helen Bé Hoa Xuân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f8209a6ad94899ee1cf6802ba507b1e5660397b3509a01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b3a695b5e8530d95466cad070e92492660397ba544d51.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Helen Cổ tích Biển xanh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18407.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18407s.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Helen Trợ lý nghệ sĩ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18409.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301849head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Helen Xứ sở diệu kỳ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18406.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301846head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thanh cao",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/helen-skill-4.png",
+      "description": "Helen chịu sát thương thì bản thân sẽ được tăng tốc chạy và hồi máu, cách một khoảng thời gian cố định sẽ được kích hoạt 1 lần"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Ánh sáng thần thánh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/helen-skill-3.png",
+      "description": "Helen được tăng tốc chạy đồng thời liên tục hồi máu cho bản thân và các đồng minh lân cận"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Linh hoa thánh khiết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/helen-skill-2.png",
+      "description": "Helen bắn ra 1 đóa linh hoa nảy giữa các mục tiêu và gây sát thương phép cùng hiệu ứng làm choáng"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Kết giới sinh mệnh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/helen-skill-1.png",
+      "description": "Helen hồi máu cho đồng đội lân cận thấp máu nhất và tăng giáp cùng giáp phép"
+    }
+  ]
+}

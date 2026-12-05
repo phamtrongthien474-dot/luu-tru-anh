@@ -1,0 +1,83 @@
+{
+  "id": "lumburr",
+  "name": "Lumburr",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/lumburr/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/119dc57d5a3a59b520b93a42301ffb135e7dedbf1c28a1.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Lumburr",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a30b48a090dae27485d5b60ca3a5865d587859276d69a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2507c386596491babf4749a06c4444fc5e7dedcba4f9a1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Lumburr Dung Nham",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16802.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301682head.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Lumburr Cự thần viễn cổ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/60fd723bbc99ec7f9b838879495f546b5e413ed1ba6ba1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/60fd723bbc99ec7f9b838879495f546b5e413ed1ca2f11.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Lumburr Vệ binh hỏa diệm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7f7dca9dd7959f386ff32b93b1369a36595124031d3e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7f7dca9dd7959f386ff32b93b1369a365951240399001-e1718879348970.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Lumburr Máy Đào Khoáng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a2d58ec68906171492ad9132a6160b976595128675a0c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a2d58ec68906171492ad9132a6160b97659512867cce91-e1718879340980.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Lumburr Golem thảo nguyên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16806.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16806-1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Lumburr Tóm được ngươi rồi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16807.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301687head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ỷ mạnh vệ yếu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c1a3c5396b8cc76452b9bbbd8ba70aa65875b567028fb1.png",
+      "description": "Nội tại: Lumburr gia tăng giáp vật lý và giáp phép cho bản thân và đồng đội có lượng máu thấp nhất trong bán kính 5m xung quanh."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đất bằng dậy sóng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a35f4b82e40be2c9be97123b6ddb1c375875b7dbe06a81.png",
+      "description": "Lumburr giận dữ đấm xuống đất hất văng đất đá gây sát thương vật lý. Kẻ địch trúng chiêu sẽ chịu suy yếu, bị giảm sát thương vật lý và phép gây ra (chỉ hiệu lực với Tướng) trong thời gian hiệu lực."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Bất khả cản phá",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8460fbae99e55da9c206313656dc36205875b855bc9141.png",
+      "description": "Lumberr xông về phía trước gây sát thương vật lý, đồng thời hất văng những kẻ địch trúng chiêu. Sau khi rớt xuống đất nạn nhân sẽ bị làm chậm. Đồng đội trúng chiêu sẽ nhận lá chắn và tốc chạy trong thời gian hiệu lực."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Long trời lở đất",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd854ecf2e82d85fcd8f1cc67f4512545875b89f098dc1.png",
+      "description": "Lumburr nổi thịnh nộ tạo ra một cơn động đất hất văng kẻ địch, gây sát thương vật lý. Khe nứt tồn tại trong 1 thời gian, khiến những nạn nhân còn bên trong sẽ bị làm chậm và chịu sát thương vật lý."
+    }
+  ]
+}

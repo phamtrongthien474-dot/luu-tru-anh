@@ -1,0 +1,143 @@
+{
+  "id": "tulen",
+  "name": "Tulen",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/tulen/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/07210c9e529faa7766ba324bd86b75165a81722f3eab81.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Tulen",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Tulen.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/Tulen-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Tulen Nhà Thám Hiểm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d4aed79281e74897fe3bb6b12dfcec3a5ef5f2300f7131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d4aed79281e74897fe3bb6b12dfcec3a5ef5f230266791.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Tulen Tân Thần Thiên Hà",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5159a548e4a7ef3a7b082059fd3a2a2a5ac73e186c7d51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5159a548e4a7ef3a7b082059fd3a2a2a5ac73e1872fda1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Tulen Phù Thủy Kiến Tạo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bbf09fa6b6410edcfbda226afe9d0fff5b1fa001903691-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bbf09fa6b6410edcfbda226afe9d0fff5b1fa00198ac51-1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Tulen Đông êm đềm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5c989fdd8bcb08252b231d57b8290d5a5c1c7f20dbc071.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5c989fdd8bcb08252b231d57b8290d5a5c1c7f20e169b1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Tulen Phó kỷ luật",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a11f0a8a6e586ba237b145db0ec09bf5c5435da18c141.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a11f0a8a6e586ba237b145db0ec09bf5c5435da1fd911.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Tulen Tân thần hoàng kim",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b6d45bb65431e6523232fde986e0e4225cc133a89a6911.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b6d45bb65431e6523232fde986e0e4225cc133a8a2a8a1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Tulen Chí tôn kiếm tiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8e4fc278afc09a6304145b7a3f3cf33c5d8c8a82cec6b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8e4fc278afc09a6304145b7a3f3cf33c5d8c8a82d479d1.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Tulen Dạ hội",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/49ae6dc09fc862a612d9a0afce79a0d15ec8fd22879811.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81e401977a6020df5c76d9fda47260a25e4534f4f2bbe1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Tulen Thần sứ ST.L-79",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c03782ae462d08357340d3886cb701e15fc5253293e3d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c03782ae462d08357340d3886cb701e15fc52532a559b1.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Tulen Hoả thần long tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c13f8083281430e061d85d602e3e69b96117693fcbe0f1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7d907af72ca1e4f3e5946a7c2d90438611769404797b1.png"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Tulen Tiêu Dao Vũ Thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3eb5e658f7766dcc3ad915ab1275b60e659526576f34e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3eb5e658f7766dcc3ad915ab1275b60e65952657768701-e1718878306497.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Tulen Tân niên vệ thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b01a72c87270c3f2c63d9ce5845d975f659526ab3572e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b01a72c87270c3f2c63d9ce5845d975f659526ab3cfb11-e1718878297510.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Tulen Đại úy Athanor",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e8cb1fbc2d3b84ccb7ee55e5c9fcfc37659526f0591651.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e8cb1fbc2d3b84ccb7ee55e5c9fcfc37659526f060d691-e1718878288725.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Tulen Satoru Gojo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19015.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19015-1.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Tulen Giám thị sấm sét",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19014.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3019014head.jpg"
+    },
+    {
+      "id": "heroSkin-17",
+      "name": "Tulen Thiên Cơ Bạch Trạch",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19016.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3019016head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Lôi điện",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7b6a93e7160787f81dbe61e655fede055a87199177d9d1.png",
+      "description": "Nội tại: Chiêu thức trúng đích giúp Tulen tích lũy dấu ấn Lôi Điện. Khi đạt tới 5 điểm Tulen sẽ tạo ra 5 luồng sét quanh bản thân, công kích kẻ địch lân cận (ưu tiên tướng) gây ra sát thương phép mỗi luồng. Nếu 1 mục tiêu bị nhiều luồng sét tấn công trong 1 giây, sát thương sét sẽ bị giảm (sét đánh không tấn công các đơn vị quái rừng không trong trạng thái chiến đấu)."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Lôi quang",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae4c5c04d956e3f6c145771117fa394a5a8719f55580c1.png",
+      "description": "Tulen bắn ra 3 tia sét về phía trước. Mỗi tia trúng đích gây sát thương phép. Mục tiêu trúng nhiều tia sẽ chịu ít sát thương hơn từ các tia khác. Mỗi tia chỉ có thể gây 1 điểm hiệu ứng Lôi điện."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Lôi động",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/594056758e2e5be272abe3fd4f8c4dec5a871ac48bb3d1.png",
+      "description": "Tulen biến ảo cực nhanh gây ra sát thương phép tại cả vùng biến đến và biến đi (nạn nhân chịu sát thương cả hai lượt biến chỉ nhận 50% sát thương ở lượt sau).\n\nNếu kẻ địch trong vòng 5 giây liên tục chịu ảnh hưởng bởi chiêu này sẽ bị làm chậm 90% tốc chạy giảm dần, Ngoài ra mỗi mục tiêu trúng chiêu sẽ chỉ phải chịu 1 điểm hiệu ứng Lôi điện. \n\nChiêu thức tích lũy tối đa 3 lần, thời gian hồi giữa hai lần thi triển liên tiếp là 2 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Lôi điểu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eed8944ca08fc1101b58873a37d164de5a871b26923b31.png",
+      "description": "Tulen có thể vừa di chuyển, vừa tung chiêu triệu hồi một chú chim điện tấn công mục tiêu chỉ định gây sát thương phép, đồng thời tự tăng cho bản thân 1 dấu ấn Lôi điện. \n\nNếu chim điện trực tiếp hạ gục tướng địch sẽ lập tức kích hoạt nội tại Lôi điện, đồng thời giảm mạnh thời gian hồi Lôi điểu. Chim điện có thể bị cản lại bởi những tướng địch khác, còn đối với các đơn vị không phải tướng sẽ phải chịu sát thương và chịu đẩy lùi."
+    }
+  ]
+}

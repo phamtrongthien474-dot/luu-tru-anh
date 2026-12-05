@@ -1,0 +1,107 @@
+{
+  "id": "elandorr",
+  "name": "Eland’orr",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/elandorr/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/060f8e35db2f7fb1be51d7e5bdd1724a5db174d49d9de1.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Eland'orr",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5592bb2109b1367451f11bb876a58ce5db1778ec8cde1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5592bb2109b1367451f11bb876a58ce5db1778ed43411.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Eland'orr Soái tặc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a77f7161612f671e52b016ad6e176d05db1779f9d8fb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2a77f7161612f671e52b016ad6e176d05db1779faca701.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Eland'orr Học viện Carano",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9c18721e9856cb307b2b3383a27c3c865ed4c81071c231.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9c18721e9856cb307b2b3383a27c3c865ed4c810811f51.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Eland'orr Phi vụ thế kỷ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28a71d5d00272e77e50e4f17bbf1fe305fbcb86f8dd971.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28a71d5d00272e77e50e4f17bbf1fe305fbcb86f9d6341.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Eland'orr Siêu Thám Tử",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8458d266870cafbd3411eacdb519e14c61178ff6402b71.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8458d266870cafbd3411eacdb519e14c61178ff69dd211.png"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Eland'orr Chú ong bay cao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/73e68eba326e926ed5c75b03d8763bea65964dee720231.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/73e68eba326e926ed5c75b03d8763bea65964dee79bbb1-e1718876798375.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Eland'orr-Tuxedo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4e099533425d22f1a9896a185600089365964e3a27d361.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4e099533425d22f1a9896a185600089365964e3a2f1531-e1718876788133.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Eland'orr Uyên Ương Mộng Điệp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19907.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19907-1.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Eland'orr Mộng giới thần chủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19908.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301998head.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Eland'oor S-Quang vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19909.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301999head.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Eland'orr Lãnh Chúa Độc Hành",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/19910.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/3019910head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Tinh linh ấn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/051bd10a7513ca6230f15ad7e7bd06c15db175df3b43d1.png",
+      "description": "Nội tại: Eland'orr đánh thường sẽ cộng dồn ấn ký lên mục tiêu, đủ 3 ấn ký sẽ bùng nổ một lần gây sát thương phép lên các kẻ địch trong phạm vi. Eland'orr sau khi tung chiêu có thể kích hoạt lại để trở về vị trí đèn tinh linh; khi không cầm đèn tinh linh Eland'orr được tăng tốc chạy"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Phi điệp",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/554bb47307190c11b26618df48f1b44a5db1768c0479d1.png",
+      "description": "Eland'orr lướt theo hướng chỉ định, đèn tinh linh được thức tỉnh vẫn lưu tại chỗ cũ"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Điệp vũ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5487eed16ae93743f14b9edc0f83847d5db1770df15f01.png",
+      "description": "Eland'orr thức tỉnh đèn tinh linh khiến thứ này biến thành hồ điệp bay quanh bản thân và tạo 2 lần sát thương lên mục tiêu trong phạm vi, gây sát thương phép lên địch trong phạm vi."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Phá kén",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/72e446ddf742b9e01586cdfc00c5f0655db17700f0a121.png",
+      "description": "Eland'orr thức tỉnh đèn tinh linh đẩy lùi kẻ địch gây sát thương phép sau đó linh hồn trong đèn phá kén bay thẳng tiếp theo hướng đánh"
+    }
+  ]
+}

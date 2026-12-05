@@ -1,0 +1,119 @@
+{
+  "id": "trieu-van",
+  "name": "Triệu Vân",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/trieu-van/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7088075d6e144e11f476782718320865d256521539c41.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Triệu Vân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ee0ca6c7839effd7b244bbe29f50a9e5d256414a590a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ee0ca6c7839effd7b244bbe29f50a9e5d256414acc441.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Triệu Vân Đoạt mệnh thương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7885cfef577fdfda6d4b3d012dde5441589a93743d34c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7885cfef577fdfda6d4b3d012dde5441589a93745ad9d1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Triệu Vân Quý Công Tử",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7bf7bbd37ba2a804e94da65ae0168f465ef5b50f8ecd71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7bf7bbd37ba2a804e94da65ae0168f465ef5b50f9d9161.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Triệu Vân Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7342b00ec05faf09f815c74ce8306eb59d1ad95a449a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7342b00ec05faf09f815c74ce8306eb59d1ad95b55051.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Triệu Vân Dũng Sĩ Đồ Long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c3845aa6836b92ca1e3ac2c793526205a1544dcbe02b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c3845aa6836b92ca1e3ac2c793526205a1544dcd070b1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Triệu Vân Chiến tướng mùa đông",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c6c1fae81ea54a8bac046a4f55dab4925cc133961a2cc1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c6c1fae81ea54a8bac046a4f55dab4925cc13396219411.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Triệu Vân Kỵ sĩ tận thế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c5ad09bed1c868d83dc4d2cf6a467a195ec2051dd4bbb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c5ad09bed1c868d83dc4d2cf6a467a195ec2051de5a1a1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Triệu Vân Cẩm y vệ: Hỏa Long",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a579d6594f26dc9109c86428176967706116b85654d341.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a579d6594f26dc9109c86428176967706116b8565ba8f1.png"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Triệu Vân Thần Tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2b3f6fd83602be5b6d7c4b7c080e9be165966fd23d2041.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2b3f6fd83602be5b6d7c4b7c080e9be165966fd24495e1-e1718879814531.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Triệu Vân Minh Chung Long Đế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12912.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12912-1.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Triệu Vân Tiến sĩ thiên tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12901.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301291head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Triệu Vân Chiến thần vô song",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12913.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3012913head.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Triệu Vân Phá ma thương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/12915.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3012915head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Long tướng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c4c30e2bbb92f6451616aad727d7e4f6583f91b76395c1.png",
+      "description": "\"Nội tại: Mỗi điểm hạ hoặc phụ tăng cho Triệu Vân một ít công vật lý. Cộng dồn 20 lần.\n\nMỗi một điểm hạ hoặc phụ hồi cho Triệu Vân 5% máu tối đa\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Long huyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b423b60ace8fa24f232e0ea0b93139c2583f91dbc16a21.png",
+      "description": "Triệu Vân cường hóa bản thân giúp loại bỏ mọi trạng thái bất lợi đang gánh chịu, đồng thời tăng 80% tốc chạy trong thời gian ngắn. Đòn đánh thường kế tiếp sẽ được cường hóa, gây thêm sát thương vật lý lên những kẻ địch lân cận, khiến chúng bị làm chậm 50% tốc chạy trong thời gian ngắn."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Long Hống",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a926a11ef79ed1dceb0cba3b8a492a72583f91f585a131.png",
+      "description": "Triệu Vân quét thương, gây sát thương vật lý lên những kẻ địch lân cận, đồng thời giúp hắn tăng tốc đánh và hút máu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Long kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/df3478164b28aa86cd357861f3bce209583f9214701d31.png",
+      "description": "\"Triệu Vân nện thương lên mục tiêu, gây sát thương chuẩn kèm hiệu ứng hất văng thoáng chốc.\n\nNgoài ra Triệu Vân còn nhận miễn thương, đặc biệt các đòn đánh thường gây thêm sát thương chuẩn. \n\nHiệu ứng kéo dài 5 giây.\""
+    }
+  ]
+}

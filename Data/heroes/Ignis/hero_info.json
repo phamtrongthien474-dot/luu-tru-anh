@@ -1,0 +1,89 @@
+{
+  "id": "ignis",
+  "name": "Ignis",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ignis/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a2c0e8ef7742c926f9bb10fbab12b03d5970da7009dc11.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Ignis",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/93ef18ffc1f43ef4966ef996bbf1aca65970de686b8c71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/93ef18ffc1f43ef4966ef996bbf1aca65970de687d53c1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Ignis Hỏa Thuật Sư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/813d13b400642dcc6d907693007539eb5970de810148c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/813d13b400642dcc6d907693007539eb5970de81101b31.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Ignis Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0f7e933960dcf034ad5c90513ec0c2fe5cadcc2b355631.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0f7e933960dcf034ad5c90513ec0c2fe5cadcc2b3c42a1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Ignis Bắc băng vương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/880588f39f798c2dcc4defdb258420925db5897d4559e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/880588f39f798c2dcc4defdb258420925db5897d54c421.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Ignis Thầy tế mặt trời",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9de53ce4b796caf146f01d7f03c472e46596628b7d7cd1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9de53ce4b796caf146f01d7f03c472e46596628b8537a1-e1718878797579.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Ignis Thần mặt trời",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c7395390920b91b00cc0ac428fdb1da0659662e773bcb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c7395390920b91b00cc0ac428fdb1da0659662e77b81e1-e1718878783117.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Ignis Nguyệt lão",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12406.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12406-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Ignis Vì sao con khóc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12407.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301247head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Hỏa Hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f779d04ee7bf9941cdb7b844ceccc3825970dd41a513d1.png",
+      "description": "Nội tại: Hoả cầu trúng đích khiến các nạn nhân phải gánh chịu hiệu ứng Hỏa hồn, hiệu ứng kéo dài 2.5 giây. Chiêu thức tiếp theo của Ignis nếu kích phát Hỏa hồn sẽ được cường hóa và hồi máu cho Ignis."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Hỏa Cầu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0077baf3281acf1f5f7f4c6e9ac222e45970dd8d3234b1.png",
+      "description": "Ignis tung cầu lửa vào mục tiêu đầu tiên, thứ sẽ phát nổ theo hình nón lên những kẻ địch phía sau, gây sát thương phép, đồng thời tăng tốc chạy trong 1 giây. Nếu mục tiêu trúng chiêu đang dính phải hiệu ứng Hỏa hồn, Ignis sẽ nhận một lá chắn giúp chặn sát thương trong 2 giây."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Hỏa Hoạn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/775babab1959d630492799db3fdda1e95970ddc9c80971.png",
+      "description": "Ignis triệu hồi một cơn mưa lửa trong 3 giây tại điểm chỉ định, gây sát thương phép mỗi giây, và làm chậm  tốc chạy của nạn nhân trong 2 giây. Nếu mục tiêu đang bị dính Hỏa hồn, sẽ bị choáng trong 0.75 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Hỏa Trận",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/df40e86b54272541af06fa2918b66b105970de097e1101.png",
+      "description": "Ignis vẽ ra một pháp trận rực cháy, thoáng chốc sau đó những kẻ địch trong vùng ảnh hưởng sẽ phải chịu sát thương phép. Nếu mục tiêu trúng chiêu đang dính phải hiệu ứng Hỏa hồn, nạn nhân sẽ chịu sát thương chuẩn."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "violet",
+  "name": "Violet",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/violet/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f91d8c95b3b0c11c6fe5b8ac20e48cbd5d25650254d571.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Violet",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ed92932b8d6258aec8ac2cf8fbe571675d2564bb257571.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ed92932b8d6258aec8ac2cf8fbe571675d2564bb2c84e1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Violet Thứ nguyên vệ thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5a230c283bc53d65263a2767c4d5aa695d47db1ec7d731.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ca852c1408a4ae2a7d234ea246556725d47db1f381ca1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Violet Nữ đặc cảnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea8e80b2aceeb0045f6ba21c7f139fc858462ef33b4b61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea8e80b2aceeb0045f6ba21c7f139fc858462ef3570d31.png"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Violet Nữ Hoàng Pháo Hoa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d8b09710ebceb2d01dd1f79a79ae0a92590c02a01a1611.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d8b09710ebceb2d01dd1f79a79ae0a92590c02a0362fd1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Violet Mèo Siêu Quậy",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1e1035bc47f3d80054dd554d5dc9b2735a1be3e1b8c5b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1e1035bc47f3d80054dd554d5dc9b2735a1be3e1c862e1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Violet Phi Công Trẻ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c4f043968a2d8ca50c6815e75d172c715a66f08a2e5e71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c4f043968a2d8ca50c6815e75d172c715a66f08a3e4081.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Violet Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/25c05f91f9d63ab927938064af43ad8c5b3d8a39bdeaf1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7743459a98787c5d4d7468dc0c78e7ed5b3d8a3a322661-e1718879713798.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Violet Phó học tập",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/63ea421032602e81b207aa7a3822c60c5c0def7ea82fc1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/63ea421032602e81b207aa7a3822c60c5c0def7eb08061.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Violet Pháo hoa Neon Tuyệt sắc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/101cc6d1d768baa1c7c2d3cc030bdae55c4ed09b701111.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/101cc6d1d768baa1c7c2d3cc030bdae55c4ed09b771381.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Violet Vợ người ta",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c3e64aed1b62e81570e9e8e88839b4d85e413ae86c7cb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c3e64aed1b62e81570e9e8e88839b4d85e413ae8784a01.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Violet Đặc dị",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/111216db1369b3c62923569cf8d5743f5e4b566b877cf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/111216db1369b3c62923569cf8d5743f5e4b566b962b51.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Violet Lam Tước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c344b9c557d32499b14380d6e4076a8b6116c5eeba7021.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/87c1d1d72fbfcb91a87524fbf36fb2606116c5ef476711.png"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Violet Thần long tỷ tỷ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02534fce0313852530dc149fc2940b6765951742c742e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02534fce0313852530dc149fc2940b6765951742cef9d1.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Violet DJ câu hồn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e2e18e86e69d01f2d8bcea4d51fb55f65951756d2e341.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e2e18e86e69d01f2d8bcea4d51fb55f65951756da69f1.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Violet Vọng nguyệt Long Cơ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c026845cdd6414fbd6c1bcb9fc70628660396d3c7f931.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0c026845cdd6414fbd6c1bcb9fc70628660396d3d15bd1.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Violet Nobara Kugisaki",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11120.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11120-1.jpg"
+    },
+    {
+      "id": "heroSkin-17",
+      "name": "Violet Tay súng siêu phàm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11111.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011111head.jpg"
+    },
+    {
+      "id": "heroSkin-18",
+      "name": "Violet Huy chương Vàng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11112.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011112head.jpg"
+    },
+    {
+      "id": "heroSkin-19",
+      "name": "Violet Huyết ma thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11113.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011113head.jpg"
+    },
+    {
+      "id": "heroSkin-20",
+      "name": "Violet Hoa thủy tiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11117.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011117head.jpg"
+    },
+    {
+      "id": "heroSkin-21",
+      "name": "Violet ECHO",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/11122.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3011122head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Nạp đạn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6d9085b5467e44716e7a765f728522aa583f9beede5c91.png",
+      "description": "Nội tại: Đánh thường và chiêu 2, chiêu 3 trúng tướng địch giảm 0,5 s hồi chiêu của Đạn Xuyên Thấu"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đạn xuyên thấu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/522f042f716be264659132a46985900b583f9c136cfab1.png",
+      "description": "\"Violet lộn về phía trước, cường hóa hóa đòn đánh thường tiếp theo, gây sát thương vật lý lên những kẻ địch đứng theo đường thẳng, đồng thời giúp gia tăng tầm đánh trong thoáng chốc.\n\nLộn về phía kẻ địch sẽ được tăng 50% tốc chạy trong 2 giây.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Lựu đạn nổ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/445011d5eafb60f7618e27bc3a3299b9583f9c36bf0f21.png",
+      "description": "Violet ném lựu đạn vào những kẻ thù trong phạm vi, gây sát thương vật lý và làm chậm tốc chạy của chúng trong 1 giây."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Pháo đại",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8e79f7702f1972e063a7e1f2b1c257ff583f9c4f499e21.png",
+      "description": "Violet tấn công những kẻ thù trong phạm vi với phát pháo cực đại, gây sát thương kèm theo 12% máu đã mất của kẻ địch sát thương vật lý."
+    }
+  ]
+}

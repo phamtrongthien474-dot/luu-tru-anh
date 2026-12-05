@@ -1,0 +1,65 @@
+{
+  "id": "billow",
+  "name": "Billow",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/billow/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59900-2.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Billow",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59900-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59900-1-1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Billow Thiên Tướng - Độ Ách",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59901.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59901-1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Billow T-Rex Bất Bại",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59902.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/305992head.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Billow Okarun",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59903.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/305993head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Cuồng thú săn mồi",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/SeaTalk_IMG_20250124_115334.png",
+      "description": "Billow gây thêm sát thương chuẩn lên những mục tiêu máu thấp"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Độn thủy tiềm hành",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/SeaTalk_IMG_20250124_115341.png",
+      "description": "Billow lướt về phía trước và nhảy xuống nước. Suốt thời gian này tướng nhận được hiệu ứng tăng tốc chạy đồng thời tăng thêm tốc chạy khi xung quanh có mục tiêu thấp máu.\n\nTrong vùng sông, trạng thái Hải quái không giới hạn thời gian.\n\nTrạng thái Hải quái: Lướt theo hướng chỉ định và gây sát thương."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Cuồng bạo truy kích",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/SeaTalk_IMG_20250124_115345.png",
+      "description": "Billow tấn công mục tiêu lân cận gây sát thương, khi trúng đích sẽ nhận được dấu ấn và cường hóa đòn đánh thường cùng hồi máu. Ngoài ra còn sử dụng dấu ấn để truy kích kẻ địch đồng thời hồi máu.\n\nTrạng thái Hải quái: Lướt về hướng chỉ định và gây sát thương"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Nộ hải sa ngư",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/SeaTalk_IMG_20250124_115350.png",
+      "description": "Billow làm chậm mục tiêu rồi lướt về phía trước đẩy lùi kẻ địch đến điểm cuối đồng thời gây sát thương.\n\nTrạng thái Hải quái: Lập tức lướt về phía trước và đẩy lùi nạn nhân kèm theo gây sát thương"
+    }
+  ]
+}

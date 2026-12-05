@@ -1,0 +1,137 @@
+{
+  "id": "ilumia",
+  "name": "Ilumia",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ilumia/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ae8bcd437d0787c9f3bb9aa54907ede5ef5e858aff141.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Ilumia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/36f894796b86becd37dd6a8ad804a7bd5ef5ba26128291.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/36f894796b86becd37dd6a8ad804a7bd5ef5ba2620e391.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Ilumia Nữ Chúa Tuyết",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7851de6d120997cc96c8d00325b28ce5902bf7e115261.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7851de6d120997cc96c8d00325b28ce5902bf7e2d0b21.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Ilumia Hồng Hoa Hậu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4941fbb10e17aaffdeb0b7443662bb295a069414e317f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8598bde77c508d55b2f4b769f9a2e6215a0694150191a1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Ilumia Thiên nữ áo dài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a00a3904e66fa82c4824a34eae1de6965bc5a839529291.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a00a3904e66fa82c4824a34eae1de6965bc5a8395a3151.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Ilumia Nữ hoàng khí giới",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46760f889ac3ae0fa2f76dddedb6fc725ecdf57d58b521.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46760f889ac3ae0fa2f76dddedb6fc725ecdf57d6978b1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Ilumia Quý cô Nhà hát",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bac27fd36d61415c4c9a6e809c95411d6593dd3febae71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bac27fd36d61415c4c9a6e809c95411d6593dd3ff2c891-e1718879102859.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Ilumia Ngược dòng thời gian",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c3e89d0a63d66f01e35e3681c3f1f2bc6593de14d602b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c3e89d0a63d66f01e35e3681c3f1f2bc6593de14dd4051-e1718879090833.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Ilumia Khải Huyền Thiên Hậu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/06e34c1c325abade82e2d7f2e93cb2a76593de70dc6801.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/06e34c1c325abade82e2d7f2e93cb2a76593de70e41541-e1718879075143.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Ilumia Thần mặt trời",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8d5df40b5336ce8ab3a48c916f4e6cb06593def6aced51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8d5df40b5336ce8ab3a48c916f4e6cb06593def6b4ab51-e1718879065116.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Ilumia Diva nổi loạn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a0b4e05073baf28154e301e27f2232246593e2ce7bda11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52dc84f0dd4fdc6e8127a7ef330e091f6593e2df46c2f1-e1718879055563.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Ilumia Trọng tài",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c0c1e350b48ff00987ab41ff8b6e839f66039832f14501.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ed9b8928b25231834da2f1a80a075b4e6603983304dec1-e1718879044457.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Ilumia Nộ hải Thiên ngư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13612.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13612s.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Ilumia Thụy Mộc liên hoa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13611.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13611-1.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Ilumia Lưỡng Nghi Long Hậu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13613.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13613-1.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Ilumia Hải nữ Oán linh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13614.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013614head.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Ilumia Shuna",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/13615.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/11/3013615head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thần lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/765b060be45199ee3a2d5ae0c246bfc35902c5608447d1.png",
+      "description": "\"Nội tại: Quả cầu ánh sáng sẽ lập tức được làm mới thời gian hồi, đồng thời được cường hóa\n\ntrong vòng 3 giây tiếp theo sau mỗi khi Ilumia tung 2 chiêu bất kỳ.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Quả cầu ánh sáng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6a0be6816a1d3ca9887f6fb738e724a55902c5c6394b61.png",
+      "description": "\"Ilumia tung quả cầu năng lượng theo hướng chỉ định, phát nổ khi bay hết tầm hoặc trúng phải mục tiêu, gây sát thương phép.\n\nKhi được cường hóa bởi nội tại, Quả cầu ánh sáng sẽ gây thêm nhiều sát thương trên đường bay, tăng tối đa nếu ở điểm cuối và hất văng các nạn nhân trúng chiêu.\n\nNhững nạn nhân bị hất văng khi chạm đất sẽ bị choáng và làm chậm.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Trục xuất",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/243331147c585656dac4f406a98faa375902c5be154631.png",
+      "description": "Ilumia đẩy lùi mọi kẻ địch lân cận, gây sát thương phép. Nếu có nạn nhân trúng chiêu, chúng sẽ bị làm chậm và khiến Ilumia được tăng tốc chạy."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thần trận",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6c19a40b93ffb1153f05d84fae59665d5902c6513069e1.png",
+      "description": "Ilumia triệu hồi pháp trận chứa đầy sức mạnh thần thánh ngay vị trí hiện tại của tất cả tướng địch, làm hiện hình chúng trong thời gian ngắn, gây sát thương phép và làm choáng các nạn nhân."
+    }
+  ]
+}

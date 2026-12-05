@@ -1,0 +1,47 @@
+{
+  "id": "evita",
+  "name": "Evita",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/evita/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/200x200.jpeg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Evita",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/SeaTalk_IMG_20261014_172710-1.jpeg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/avt.jpeg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ma lực hắc ám",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/SeaTalk_IMG_20261014_172717-1.png",
+      "description": "Evita sẽ chuyển hóa Ma lực hắc ám theo thời gian. Khi tích đầy ma lực, lần kế tiếp tung chiêu trúng mục tiêu sẽ tiêu hao toàn bộ ma lực khiến Ma vật hỗn mang lao tới mục tiêu gây sát thương phép đồng thời giúp bản thân nhận lá chắn"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Bộc phá hắc ám",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/SeaTalk_IMG_20261014_172732.png",
+      "description": "Evita thả Ma vật hỗn mang hướng về phía chỉ định. Khi trúng kẻ địch hoặc bay đến vị trí xa nhất, nó sẽ phát nổ và bắn các đạn năng lượng ra xung quanh gây sát thương"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Quyền lực hắc ám",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/SeaTalk_IMG_20261014_172728-2.png",
+      "description": "Evita triệu hồi Vết nứt bản nguyên trên mặt đất. Sau một khoảng trễ ngắn, Ma lực hắc ám bùng phát, gây sát thương và làm chậm kẻ địch. Nạn nhân ở vùng trung tâm còn phải chịu sát thương cao hơn kèm bị hất tung."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Triệu hồi hắc ám",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/SeaTalk_IMG_20261014_172724.png",
+      "description": "Evita nhận lá chắn và triệu hồi Ma vật hỗn mang tạo thành một lần Ma vật xung kích gây hiệu ứng làm chậm cho kẻ địch. Sau đó, Ma vật sẽ tiến vào trạng thái tự tìm mục tiêu để tấn công. Trong thời gian này, tốc độ chuyển hóa Ma lực hắc ám tăng mạnh; mỗi lần Ma vật hỗn mang chạm vào kẻ địch, nó sẽ gây sát thương và giảm giáp phép mục tiêu đồng thời mang đến lá chắn cho Evita."
+    }
+  ]
+}

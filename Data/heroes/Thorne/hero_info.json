@@ -1,0 +1,89 @@
+{
+  "id": "thorne",
+  "name": "Thorne",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/thorne/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dd8031b80a4fc5978cdd4886a65a6eb35f5070fd5d0221.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Thorne",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02d261484bcffc9e2df47a9a0e9fa4995fbcbc6f479781.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02d261484bcffc9e2df47a9a0e9fa4995fbcbc6f53a441.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Thorne Cận vệ hoàng gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/21d72ab954826a2b174e09ef493086975fbcbc83035f51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/21d72ab954826a2b174e09ef493086975fbcbc8313dd71.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Thorne Giả kim thuật sư",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8c1eb6a81c0021af791724d1ea1f29116117962cd70a11.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6e3bffc0f351b851cd4c0487b4fb91ed6117962d4b78c1.png"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Thorne Quán quân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a3fd6ce41ed73cf666db8ff41c33331f6597bc1c544f11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a3fd6ce41ed73cf666db8ff41c33331f6597bc1c5bc1d1-e1718876197445.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Thorne Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e7df22167800abe4cb2d8979343f51146597bc26783721.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e7df22167800abe4cb2d8979343f51146597bc2680acb1-e1718876188719.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Thorne Ước nguyện giáng sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53205.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53205-1.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Thorne Thám tử trung học",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53207.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305327head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Thorne Thủy thủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53206.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305326head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Điều Luật Ma Súng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13f4e4231c42f79891f4c55c34d12d9f610006c20421b1.png",
+      "description": "Chiêu của Thorne không bị ảnh hưởng bởi giảm hồi chiêu mà mỗi 1% giảm hồi chiêu sẽ chuyển thành 4 công vật lý."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đạn ma năng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59e4d767e21346fd1cc27d01a603dba7610007dedf5601.png",
+      "description": "Thorne chọn 1 trong 3 loại ma đạn nạp vào súng để cường hóa đòn đánh thường thành kế.  Đạn tím: Gây thêm máu hiện tại của mục tiêu thành sát thương phép  Đạn vàng: Khiến mục tiêu bị làm chậm  Đạn xanh: Gây sát thương nổ trong phạm vi"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Ma súng nhập hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a32183ab88f248cad2ff57945abdec8f61000888b9a451.png",
+      "description": "Thorne lướt về phía trước và cường hóa đòn đánh thường trong 3 giây kế thành ma đạn công kích.  Đạn tím: bắn trúng mục tiêu gây thêm sát thương chuẩn dựa trên lượng máu mục tiêu đã mất  Đạn vàng: bắn trúng mục tiêu gây choáng  Đạn xanh: bắn trúng mục tiêu gây nổ"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ma súng phán quyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/306ffc0357c3704743973c1cb597b070610009c6795b91.png",
+      "description": "horne tụ lực 1 giây rồi gây 300 (+1.25 công vật lý) sát thương vật lý lên các mục tiêu trong phạm vi. Kẻ địch đứng trong trung tâm khu vực bị công kích sẽ phải chịu gấp đôi sát thương."
+    }
+  ]
+}

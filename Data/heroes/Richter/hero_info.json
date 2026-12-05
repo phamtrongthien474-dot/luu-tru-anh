@@ -1,0 +1,89 @@
+{
+  "id": "richter",
+  "name": "Richter",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/richter/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e6e08d2cc322676442cf420e4aefb6d85bd7d7620754b1.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Richter",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/774475336079e3d014b6e462e419cba85bd7d95d6ebbb1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/774475336079e3d014b6e462e419cba85bd7d95d75a431.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Richter Bá tước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1cc4d961597fff4e117793da6165308d5ef60cc4b45f41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/57b51eb03ef8f5043b47f0226d00f0815bd7d98b2d4d71.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Richter Thống soái kháng chiến",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/927b5fd080471afbfb9dbb51212b27d65cd950eaa22641.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/927b5fd080471afbfb9dbb51212b27d65cd950eaa94c51.png"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Richter Dạ hội",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/721e561c34e7558d1be4f79b14e52cdd5ec8fd0ac50c11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dda3b964c654ef39420f3b6e842de82b5e4534d20544f1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Richter Quang vinh 2.0",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4c0ec43f961c80626ae7d098104d7f2165977c6e020591.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4c0ec43f961c80626ae7d098104d7f2165977c6e092571-e1718877901398.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Richter Kiếm thần Susanoo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e179f831b08782f4031695b47904822565977cc7be8711.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e179f831b08782f4031695b47904822565977cc7c63851-e1718877892925.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Richter Cứu hộ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/51508.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/51508s.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Richter Tổng Lãnh thiên thần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51509.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305159head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Thanh gươm biến ảo",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a3e2659879688bfca5656b6b5e6ecece5bd7d7ee3035e1.png",
+      "description": "Ở các môi trường khác nhau hơn 1.5 giây sẽ giúp cơ thể thích nghi và cường hoá bản thân. Mỗi lần chuyển trạng thái sẽ giúp Richter tăng tốc trong thoáng chốc.\n\nBụi cỏ: Tăng tốc đánh\n\nDưới sông: Tăng tốc chạy\n\nTrên đường: Tăng miễn thương."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Chặt & chém",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/919271153d1246d766acde4dbe1bc9aa5bd7d84e6c1121.png",
+      "description": "Richter lướt về phía trước gâysát thương vật lý, đồng thời gây hiệu ứng tuỳ theo màu gươm hiện có\n\nGươm xanh lá: hất tung mục tiêu\n\nGươm xanh: tăng tầm lướt và gây làm chậm\n\nGươm đỏ: Hất tung và gây máu tối đa của kẻ địch \n\nChưa hết, Richter vung gươm chém tiếp gây sát thương vật lý, rồi biến đòn đánh kế tiếp gây sát thương phép\n\nNếu chiêu thức trúng kẻ địch sẽ được hồi lại ngay lập tức. Hiệu ứng này chỉ xảy ra mỗi 4 giây một lần."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Chiêu_3",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/313ff250121ea48bd74b4ed4fa1306575bd7d895b1bf81.png",
+      "description": "Richter huơ gươm phòng thủ giúp bản thân miễn nhiễm mọi trạng thái khống chế và sát thương trong 0.75 giây (có thể di chuyển bình thường). Vừa hết thời gian, Richter lập tức tấn công gây sát thương vật lý. Tích trữ tối đa 2 cộng dồn Nếu Richter đang có Gươm vàng và chặn thành công một hiệu ứng khống chế thì hắn sẽ gây choáng mục tiêu 1 giây"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Vùng diệt quỷ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/53aa742633412d7f3d765fe2ccab4f065bd7d8cfcf6121.png",
+      "description": "Richter tung chiêu, khắc dấu ấn diệt quỷ lên kẻ địch lân cận, đồng thời tạo ra một vùng gây sát thương chuẩn và làm chậm mỗi 0.5 giây trong 5 giây. Các nạn nhân trúng dấu ấn nếu chịu 5 đợt sát thương từ chiêu thức này sẽ nhận sát thương chuẩn, đồng thời bị câm lặng 1 giây."
+    }
+  ]
+}

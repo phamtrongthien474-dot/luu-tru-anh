@@ -1,0 +1,95 @@
+{
+  "id": "zata",
+  "name": "Zata",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/zata/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fcd5c439a7cc37896ab98d568b662bec5ec66637da75d1.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Zata",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de6c9c3fd4c4a6faa9d49124d72d0a145ec66697a07151.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de6c9c3fd4c4a6faa9d49124d72d0a145ec66697b312c1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Zata Tư lệnh viễn chinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2caa9143a657fbd05f7fb07ce6b551875ec666c016b811.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2caa9143a657fbd05f7fb07ce6b551875ec666c0279111.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Zata Sứ giả tinh hệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae1b08764831edbdba17445d4963253c6117951c53e421.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ae1b08764831edbdba17445d4963253c6117951cb90c11.png"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Zata Chí tôn Tà Phượng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/645cddaf233d0c9dc865942b7f2c01fb65976ffd8f5ec1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/645cddaf233d0c9dc865942b7f2c01fb65976ffd96da31-e1718876352761.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Zata Tác gia đương đại",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fc32fadb77438fa8fd337507485d6195659770694bd7e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fc32fadb77438fa8fd337507485d619565977069532a51-e1718876337777.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Zata Khiêu chiến",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/06d2ececdfdf8c9ad32f3ce46bfb3a556597749418c831.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/06d2ececdfdf8c9ad32f3ce46bfb3a55659774942014d1-e1718876321403.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Zata Thần mặt trời",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/674c36b9ecaa9a87f8ce248c9921522a65977505e4d131.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/674c36b9ecaa9a87f8ce248c9921522a65977505ec9711-e1718876304284.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Zata Xích Huyết Bá Tước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51307.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51307-2.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Zata Idol Giáng Sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51308-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/305138head-1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Phong sát",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0a7662d6f8220512ee843b6973c673065ec666f3bebde1.png",
+      "description": "Nội tại Phong sát gây sát thương lên mục tiêu giúp Zata giảm hồi chiêu cuối."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Ưng gào",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/096608fb0eea9765b25f2a24fd28d6de5ec66717f3e641.png",
+      "description": "Zata bắn ra một phi đạn giảm dần tốc độ, gây sát thương phép. Nếu bay đến vị trí xa nhất, phi đạn sẽ nổ tung gây sát thương phép thuật lần nữa."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Vòi rồng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bea9e3951d2aa5341b03f986e74834855ec6673b349321.png",
+      "description": "Zata tạo một cơn lốc tại điểm chỉ định gây sát thương phép và làm chậm địch. Cơn lốc sau khi sinh ra sẽ quay về vị trí Zata đang đứng ở thời điểm tung chiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thiên dực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b9a58128a61ec62acd7f2bf48552d215ec6677d416231.png",
+      "description": "Zata lướt về phía trước gây sát thương phép lên những kẻ địch trên đường lướt. Nếu trong quá trình lướt gặp phải các chiêu khác của bản thân hoặc kẻ địch, trong 3 giây kế Zata sẽ được sử dụng nút di chuyển để tiến hành xung kích. Nếu Zata hoàn tất đủ 3 lần xung kích, hắn sẽ kích hoạt nội tại, không bị chọn làm mục tiêu và gây sát thương phép liên tục lên tướng địch ở gần."
+    }
+  ]
+}

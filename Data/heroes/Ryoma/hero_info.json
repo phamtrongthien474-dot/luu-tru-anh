@@ -1,0 +1,125 @@
+{
+  "id": "ryoma",
+  "name": "Ryoma",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/ryoma/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f3fe854b98e664415c024a1e9f0396259d9b9ddb39921.jpg",
+  "roles": [
+    "Đấu sĩ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Ryoma",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d6387bf2921a4e035684e94bdb92b66859d9beed58d161.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d6387bf2921a4e035684e94bdb92b66859d9beed6992f1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Ryoma Thợ Săn Tiền Thưởng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/393fbab80d0999d82b90b0137cc05f5059d9bf0756b691.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/393fbab80d0999d82b90b0137cc05f5059d9bf076868d1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Ryoma Đại Tướng Nguyệt Tộc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2e4ce6fbc15eaa41fdbb119c35cf04215ae1711f08a031.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2e4ce6fbc15eaa41fdbb119c35cf04215ae1711f104aa1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Ryoma Thanh long bang chủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ec92981d7760cc9d473a33d6c78ea735be1117cd9e081.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ec92981d7760cc9d473a33d6c78ea735be1117ce0ee41.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Ryoma Samurai Huyền thoại",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b1a3864a554067fd8581d50a6cbd20755d5545baeb2b01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b1a3864a554067fd8581d50a6cbd20755d5545baf27191.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Ryoma Dạ hội",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/43b7b7eba6d40cb1bd857c0a171bd9865ec8fd13763581.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e31c211bddd93eda132178bb511a4c355e4534e1316891.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Ryoma Chiến binh Cyborg",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d0229d0ea8977b503fadfe35fb1da215fa386f50892c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d0229d0ea8977b503fadfe35fb1da215fa386f5174fb1.png"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Ryoma Ultraman",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/df73495281ed4d019cd7e45127b4ec475fbcc143c0c601.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/df73495281ed4d019cd7e45127b4ec475fbcc143cd50e1.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Ryoma Khiêu chiến",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c873acd098c64d387cff7d242472072a659507c02c7921.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c873acd098c64d387cff7d242472072a659507c0340611-e1718878640449.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Ryoma Đặc nhiệm Giáng sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/20d0c2532e62e4f1f9176d94100f309a65950849560fd1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/20d0c2532e62e4f1f9176d94100f309a659508495de2a1-e1718878631576.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Ryoma Ailing Samurai",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/16310.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/16310s.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Ryoma Maple Frost",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/16311.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/16311s.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Ryoma Thống lãnh quỷ binh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16313.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3016313head.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Ryoma Bá Tước Rừng Đen",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/16314.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3016314head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Kiếm Quyết",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bd8668ab8fb1ce4e7029f569c7de2d7f59d9bbe1372731.png",
+      "description": "Nội tại: Sau mỗi 5 giây, đòn đánh kế của Ryoma sẽ phóng ra kiếm khí gây sát thương vật lý đồng thời giàm tốc chạy của những kẻ địch trúng chiêu. Nạn nhân trúng rìa chiêu sẽ phải chịu thêm sát thương."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Thần Hành Bách Biến",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0479c7521aaed4e2661250b328959e6d59d9bcc4dd7931.png",
+      "description": "Ryoma nhảy lùi lại để tung một đường kiếm cực mạnh, gây sát thương vật lý lên kẻ địch lân cận. Nếu chiêu thức sát thương tướng địch sẽ khiến thời gian hồi chiêu của Thần hành bách biến được giảm đi. Hiệu ứng không cộng dồn."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Nhất Kích Tất Sát",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6dea11a5e20d8a5708d50882be0ed26a59d9be1fd08ce1.png",
+      "description": "Ryoma rút kiếm chớp nhoáng gây sát thương vật lý lên kẻ địch đầu tiên trúng phải, và 1 phần sát thương đó lên các mục tiêu sau. Các nạn nhân trúng rìa chiêu sẽ bị choáng."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Loạn Trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/922bbe6fc66c4ca836b04448bba7896859d9beb8472db1.png",
+      "description": "\"Ryoma đâm kiếm liên tục 4 lần, mỗi đợt gây sát thương vật lý. Mỗi cú đâm trúng tướng địch giúp Ryoma hồi máu. Đâm nhiều tướng địch không khiến máu hồi nhiều hơn (chiêu thức gây nửa hiệu lực với các đơn vị không phải tướng).\n\n\""
+    }
+  ]
+}

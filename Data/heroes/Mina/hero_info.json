@@ -1,0 +1,113 @@
+{
+  "id": "mina",
+  "name": "Mina",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/mina/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/09d93eb47007482254115f99686694d25847d3e83fdf41.png",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Mina",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bb5c20dee5d6cd3a3c849064b9cfef405b345b1ac2e1e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/63671026c0e03766c31176d07b56c364583ff15c728d21.png"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Mina Tiểu thư đoạt hồn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2010b7e41dd78615e8b3a2f35b09ff7f589a8bd78c5b01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2010b7e41dd78615e8b3a2f35b09ff7f589a8bd7ac1411.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Mina Tiệc Bánh Kẹo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4d45a450e664e8c3dfb8aee1c67f7a225983e749201bf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4d45a450e664e8c3dfb8aee1c67f7a225983e749393051.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Mina Kẹo hay ghẹo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/43e6184eb19b84585d159ab84372cc065ef5b795f3dbd1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e5b2a62c3d6dab8066f8040a7a61f7005ef5b7960eb7b1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Mina Lưỡi hái hoàng kim",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ae00618e6c53d73db10be8453dddf895e413bd192bd11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6ae00618e6c53d73db10be8453dddf895e413bd1a1c151.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Mina Chị đại lắm chiêu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e9681210a8caf1f0f70e88c14f9078b965951ba1f07b31.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0af785717f8cb345a03a312178f9ba465951ba2042341.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Mina Đào tạo siêu sao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f66b92b518c314fd86dcafaddcf249d065951baed28981.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f66b92b518c314fd86dcafaddcf249d065951baeda3a21.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Mina Nữ thần Ai Cập",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b9741a8c2931770a5803033a8d702bf65951bba48da01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b9741a8c2931770a5803033a8d702bf65951bba505fe1.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Mina Linh Xà yêu vũ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/41b2916cfb901608e88de28b65b4921565951bc606c381.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/41b2916cfb901608e88de28b65b4921565951bc60e6d41.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Mina Xích Huyết Diễm Quỷ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12011.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12011-1.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Mina Cẩm y vệ Kim Ô",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12012.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3012012head.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Mina Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12013.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3012013head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Lưỡi hái phục hận",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ede8901cd8ad08da6e9d727aab721b30583ea19737b621.png",
+      "description": "Mina có tỷ lệ xoay lưỡi hái mỗi khi gánh chịu sát thương, gây sát thương vật lý lên những kẻ địch lân cận."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Vũ Điệu Lưỡi Hái",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8e489944300fe5bad8bad805fed38a14583ea1e805fd51.png",
+      "description": "Mina vung lưỡi hái gây sát thương vật lý lên những kẻ địch lân cận dựa trên máu tối đa của chúng."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Lưỡi hái tử thần",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0e6e0ee90d9b39ec1d12c1e2189333575840ec769b3b41.png",
+      "description": "Mina xoay lưỡi hái của cô, gây sát thương vật lý và đồng thời kéo kẻ thù lại gần, làm chậm 50% tốc chạy."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ma lực bóng tối",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/23cc07dc227dc8e80a2f506c00ca87525840ec99405da1.png",
+      "description": "\"Mina khiêu khích những kẻ thù gần đó, làm cho chúng tấn công cô trong 2 giây.\n\nSát thương gây ra bởi những kẻ thù bị khiêu khích lên Mina giảm đi đáng kể.\""
+    }
+  ]
+}

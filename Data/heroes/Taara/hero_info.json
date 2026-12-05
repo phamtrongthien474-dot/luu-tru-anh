@@ -1,0 +1,101 @@
+{
+  "id": "taara",
+  "name": "Taara",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/taara/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f69423f533b12cbcd8ab15a7127e1e445e79e0b77e4ec1.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Taara",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f277ef736ed11c5cafa8c9a03624d15d5e4531fb5cc2d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f277ef736ed11c5cafa8c9a03624d15d5e4531fb6c0721.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Taara Đại tù trưởng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/454657ba0b11387f88d0b58132180d3358bd147559a9e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/454657ba0b11387f88d0b58132180d3358bd14757b83a1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Taara Hỏa Ngọc Nữ Đế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/57bd995d4de5a2b87a5162a74f750c685aa8f5024a9c61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/57bd995d4de5a2b87a5162a74f750c685aa8f5025b23c1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Taara Tiệc bãi biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6d6d1246ed90c3f1178e7670f03b529e5b3d8b6ea43f11.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd0a1a8e38c9917548383fac8980f1965b3d8b6f162981.png"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Taara Hồng môn đường chủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/a25530a02bf4bc8f5b230b2a146928ae5ec912acedcc5.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/090399faca1c60e1b646e4198ac25cae5ec912ae118651.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Taara Tư lệnh hải âu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d5be77b0bc34966e780ff3d45dc76f25ee5e26fb5ded1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d5be77b0bc34966e780ff3d45dc76f25ee5e26fc5e701.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Taara Lam Hải chiến nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/afa1c8db133c989a0a620ad312a679f96594d7d2a613a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/afa1c8db133c989a0a620ad312a679f96594d7d2ad91b1-e1718879550390.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Taara Thần chiến tranh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14411.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14411s.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Taara Shion",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14412.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3014412head.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Taara Huyết nộ cấm vệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/14413.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3014413head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Chiến ý",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f5fbd9c0377aff8cfad1fa66443bab905840e7300d82e1.png",
+      "description": "\"Nội tại: Mỗi 1% máu tối đa bị mất được thêm công vật lý.\n\nKhi sử dụng chiêu thức/chiêu cuối sẽ tiêu hao 4%/8% máu hiện tại và hồi lại 6% máu đã mất trong 3 giây.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Trăn trối",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/93b2c58aade2134597019530aecf192559706f88d9f831.png",
+      "description": "Taara nhảy lên và sử dụng cây búa nặng nề của cô đập lún mặt đất, gây sát thương vật lý và làm chậm tốc chạy của nạn nhân trúng chiêu."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Đập tan",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bdaeeab0844fbddc7c40493b0659932a59706f9bee6fe1.png",
+      "description": "Taara vung búa xoay tròn gây hai lượt sát thương vật lý lên kẻ địch lân cận."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thân thể thép",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cd3129805ce41ebfd3a5e298eb2d78cc5840e7201f8591.png",
+      "description": "Taara sử dụng hết tiềm năng của mình giúp phục hồi 8% máu tối đa mỗi giây trong 1 thời gian, đồng thời tăng tốc chạy bản thân."
+    }
+  ]
+}

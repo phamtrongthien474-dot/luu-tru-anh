@@ -1,0 +1,155 @@
+{
+  "id": "butterfly",
+  "name": "Butterfly",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/butterfly/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/769a9fe6cb9b9725127a094bb6dd36545f0ed6543592e1.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Butterfly",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/594f025c153d363cb992cd9d6f77d3905f0ed5818ffe61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/594f025c153d363cb992cd9d6f77d3905f0ed5819ffd61.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Butterfly Thủy thủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ac8137f34f98d5fa6989b05e8b91ce6a583ff89ec9ae21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ac8137f34f98d5fa6989b05e8b91ce6a583ff89eeb0f91.png"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Butterfly Xuân nữ ngổ ngáo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cbfdca52f37f668169031f9b72d90444589a8b76818411.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cbfdca52f37f668169031f9b72d90444589a8b76a140e1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Butterfly Teen Nữ Công Nghệ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f8f91308600416c688cb8c8f5c5ca814593248e79c1721.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f8f91308600416c688cb8c8f5c5ca814593248e7abb421.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Butterfly Nữ Quái Nổi Loạn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d9ca037a21225003e44e2e40879c034598d7ed0140111.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d9ca037a21225003e44e2e40879c034598d7ed0266871.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Butterfly Quận Chúa Đế Chế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c984eab1c61d28d4aa4aaddf2dc4940f5b0289336b7a81.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c984eab1c61d28d4aa4aaddf2dc4940f5b028933ca3f31.png"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Butterfly Đông êm đềm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3444426a9505e36a7b51632fdca0aa6f5c1c7f34a8ad61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3444426a9505e36a7b51632fdca0aa6f5c1c7f34ae41e1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Butterfly Phượng Cửu Thiên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c192c05d24cefe6ad9bb61ef8e5ab5ca5e4530f0d4ad51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c192c05d24cefe6ad9bb61ef8e5ab5ca5e4530f0e03d11.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Butterfly Cẩm y vệ: Chu Tước",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3dcab39c87d77193a8d7e6ab710d459a5ec2770772cf91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3dcab39c87d77193a8d7e6ab710d459a5ec27707823111.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Butterfly Asuna Tia chớp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/92bee19cd0b8558cd39a9c53582309a25f0843f4c45271.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/92bee19cd0b8558cd39a9c53582309a25f0843f4d40b81.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Butterfly Stacia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7e734b8abc966d91a4dc371878546ed56116c8d4dc6391.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/26a93a7274df275cc2ffc46cc0386bfa6116c8d54157c1.png"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Butterfly Thánh nữ khởi nguyên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5fcca4d14f5b72792fc2fe6aa9d7a7626593c70303ae21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5fcca4d14f5b72792fc2fe6aa9d7a7626593c7030b0801-e1718879696662.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Butterfly Kim ngư thần nữ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/71d73cb5cf37c2a9d1a9deb312acf77d6593c832108d21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/71d73cb5cf37c2a9d1a9deb312acf77d6593c83217f9f1-e1718879686996.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Butterfly Gánh anh đến cùng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8413f6df372c373cedccd79101c44a4c6593c8ef935c11.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8413f6df372c373cedccd79101c44a4c6593c8ef9a3e41-e1718879677602.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Butterfly Tình yêu nổi loạn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/98697ce1b773086bb925643c4ec8512165b380344da281.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/98697ce1b773086bb925643c4ec8512165b38034554261-e1718879666486.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Butterfly Rockgirl Siêu Đẳng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11619.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11619s.jpg"
+    },
+    {
+      "id": "heroSkin-17",
+      "name": "Butterfly Bình minh tận thế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11620.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11620-1.jpg"
+    },
+    {
+      "id": "heroSkin-18",
+      "name": "Butterfly Ninh Tần",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11621.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011621head.jpg"
+    },
+    {
+      "id": "heroSkin-19",
+      "name": "Butterfly Thỏ may mắn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11622.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3011622head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Sát Thủ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/77c4fc2fecb4f45937a67e219fbc0f81583f9b70370fd1.png",
+      "description": "Hạ hoặc phụ sẽ làm mới toàn bộ thời gian hồi chiêu"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Quét Kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/539eac97d51df1d9b8cbd53b4f504f28583f9b96065981.png",
+      "description": "Butterfly quét kiếm, gây sát thương vật lý, xoá làm chậm đang phải gánh chịu, đồng thời tăng tốc chạy bản thân."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Phi Kiếm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e36b5b93879dd38e763ad069e0421b80583f9bb00362b1.png",
+      "description": "Butterfly phóng kiếm chớp nhoáng gây sát thương vật lý lên những nạn nhân trúng đòn theo đường thẳng. Đồng thời, Butterfly được tăng tốc đánh."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ám Sát",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6678d992aeba66041ec7d4980756df7d583f9bcc06a9e1.png",
+      "description": "Butterfly xuất hiện phía sau kẻ địch có lượng máu thấp nhất (ưu tiên tướng) và ám sát nạn nhân, gây sát thương vật lý. Đồng thời, Butterfly được tăng miễn thương trong và mục tiêu sẽ bị đánh dấu. Khi kết thúc đánh dấu hoặc mục tiêu đã chết, một phần sát thương mà mục tiêu đã chịu sẽ chuyển thành trị liệu cho bản thân. \n\nBa đòn đánh kế tiếp sẽ chuyển thành lao tới kẻ địch (cự ly vừa). Nếu như đó là tướng thì giảm thêm 0.5 giây hồi chiêu của Quét kiếm."
+    }
+  ]
+}

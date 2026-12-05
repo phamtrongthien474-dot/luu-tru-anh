@@ -1,0 +1,89 @@
+{
+  "id": "celica",
+  "name": "Celica",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/celica/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/194741793e21d4392965d4d63515e78b5d6fa738d07e61.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Celica",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5c7448ebdafee8605d0006eb3045c0845d6fa7633f2d91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5c7448ebdafee8605d0006eb3045c0845d6fa763462c11.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Celica Nữ cao bồi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7861440ff10d0e01a085e35afdb849fb5d6fa77477f031.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7861440ff10d0e01a085e35afdb849fb5d6fa7747ef271.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Celica Đếm cừu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/204f87408ca9c8e354417f176c9430fe659534da33d271.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/204f87408ca9c8e354417f176c9430fe659534da3b8d61-e1718876957245.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Celica Tâm hồn trà sữa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81f780023dc8e8017d6442eefdb4fa9b659539b7d1ae61.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81f780023dc8e8017d6442eefdb4fa9b659539b7d8f461-e1718876944295.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Celica Băng lam pháo thủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cd7b507f8f2963ef798659de68209b4765953a53c48591.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cd7b507f8f2963ef798659de68209b4765953a53cc2a51-e1718876935478.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Celica S-Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/19203.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/19203s.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Celica Vịt lướt bọt biển",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19206.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19206-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Celica Ảo thuật gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/19207.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301927head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Bắn dồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/09f05c2c3ad8e2f5380d531d0814ed225d6fa7a0535021.png",
+      "description": "Celia đánh thường trúng địch được tăng chí mạng và công vật lý, cộng dồn 5 lần."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Bùng nổ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cfb9a50483cbd1ed76709f81b4c2ae9f5d6fa7d61ea011.png",
+      "description": "Celia tăng tốc chạy (giảm dần theo thời gian) đồng thời có thể hủy trạng thái pháo giàn.\n\nNội tại: Tăng công vật lý"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Mìn định vị",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/65af06dac6ea888cc0326d43b15d88465d6fa81d5d0a11.png",
+      "description": "Celia bắn mìn định vị theo hướng chỉ định đồng thời nhìn rõ phạm vi xung quanh mìn. Nếu chạm phải mìn sẽ chịu sát thương vật lý; nếu tướng địch chạm phải sẽ bị làm chậm và chịu thêm giảm giáp.\n\nĐồng thời Celia được nhận lá chắn miễn sát thương. Tối đa Celia tích lũy được 2 mìn định vị."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Pháo thần công",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b897a4073f69695d5018c472e5d4c6965d6fa88110b851.png",
+      "description": "Celia mở trạng thái pháo giàn, tăng giáp và giáp phép nhưng không thể di chuyển. Mỗi đòn bắn thường lên địch trong trung tâm phạm vi gây sát thương vật lý, tổng cộng có thể bắn 7 lần. Kích hoạt lại chiêu sẽ hủy trạng thái pháo giàn."
+    }
+  ]
+}

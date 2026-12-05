@@ -1,0 +1,95 @@
+{
+  "id": "mganga",
+  "name": "Mganga",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/mganga/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/053654897539713c86a745376bc8e8125d25652cf33f01.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Mganga",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/956abd3fa2d1e8ac9dd80970323d22f45d25634f484341.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/956abd3fa2d1e8ac9dd80970323d22f45d25634f558b71.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Mganga Hề cung đình",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d042bfff5dcbe4a23bb6f71e89e8c537589a931a2e8711.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d042bfff5dcbe4a23bb6f71e89e8c537589a931a4d4df1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Mganga Tiệc Bánh Kẹo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/21fa954fe61c4fd13766848f8dcb8acd597b5f694d9841.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/21fa954fe61c4fd13766848f8dcb8acd597b5f695e84b1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Mganga Pháp sư mèo",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/03da8313ea748f038bb9b7ccd8685f045ee5e2858af951.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/03da8313ea748f038bb9b7ccd8685f045ee5e2859a7571.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Mganga Nhà hóa học",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a499a6da7fb904028574f60a3f38054a659519871acc91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a499a6da7fb904028574f60a3f38054a65951987224441.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Mganga Độc toàn thân",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e0bd667fe1126dfd2183d4bb43f2b95a65951996627261.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e0bd667fe1126dfd2183d4bb43f2b95a65951996699f21.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Mganga Quái tặc không gian",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2e3fc2be1ccb164d2a72f41b7d97d7fd660397461daba1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2e3fc2be1ccb164d2a72f41b7d97d7fd66039746254a61.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Mganga Đèn Thần Hậu Đậu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11907.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11907-1.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Mganga Doombot hủy diệt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11908.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301198head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Tà thuật",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7f606055e10fb99d854d5f19884104fd5a2a4ecca4d811.png",
+      "description": "Nội tại: Các đòn đánh thường và kỹ năng đều kèm theo hiệu ứng độc gây sát thương phép và cộng dồn 1 Ấn Tà Thuật, tối đa 5 Ấn và gây 5 lần sát thương."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Độc khí",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/106028c9d9a959b62d58ef789829ce945a2a501db67301.png",
+      "description": "Mganga tạo ra một luồng khói độc tại vùng chỉ định trong 4 giây. Làn khói này dần lan rộng ra gây sát thương phép kèm hiệu ứng làm chậm tốc chạy. Sau một thời gian, Mganga lại dự trữ thêm 1 lọ thuốc độc."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Độc tố",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1b26da06352c048891cd5f8e9aa41d275a2a4f3e5f4df1.png",
+      "description": "Mganga phóng tà vật theo hướng chỉ định gây sát thương phép lên những kẻ địch trúng chiêu, đồng thời hồi cho bản thân một lượng máu. Nếu mục tiêu là tướng đồng minh, họ sẽ được yểm dấu ấn giúp hồi máu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Độc Dược",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8f8bcd98cbc147e2db8a3c86c8411530583f900623aeb1.png",
+      "description": "Mganga kích nổ tất cả dấu ấn lân cận gây sát thương phép lên kẻ địch và hồi máu cho tướng đồng minh. Mỗi dấu ấn cộng dồn gây thêm sát thương phép và tăng thêm 50% hiệu lực hồi phục."
+    }
+  ]
+}

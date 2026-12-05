@@ -1,0 +1,83 @@
+{
+  "id": "cresht",
+  "name": "Cresht",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/cresht/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04b0a1140d89b8ef0cd4a655753bbb895c4938662bc9f1.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Cresht",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/795198870c5e6cfb68023c3fd65eb3bd5c4938766fb281.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/795198870c5e6cfb68023c3fd65eb3bd5c49387676fe21.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Cresht Thợ sửa cáp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c5632348776f7df6f8cf5efc299dec3158997870df87e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1e69b5b59bf63865b011ec3fe292870e589978710997f1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Cresht Cá Cắn Cáp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ebf259faf4b75e3f6afe32c92fcdc725a815deb8e67e1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ebf259faf4b75e3f6afe32c92fcdc725a815deb9c9a21.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Cresht Đại sư sushi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b30d1fd91f3e6a9b4ee6f76baa6a092f5c85dd851ef5b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b30d1fd91f3e6a9b4ee6f76baa6a092f5c85dd8525ffe1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Cresht Caesar bão tố",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17107.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17107-1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Cresht Bách tướng Lão tam",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17106.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301716head.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Cresht Eren Jaegar",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/17108-1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/301718head-1.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Đại dương thịnh nộ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/632fe18945adcc178b0ad8e180867c805886bb7dced341.png",
+      "description": "\"Nội tại: Các đòn đánh thường của Cresht giúp tích lũy Nộ. Khi đạt mốc tối đa hắn có thể hóa thành Thủy thần với quyền năng làm chậm kẻ địch xung quanh đi mỗi khi tung chiêu.\n\nĐồng thời, hắn đánh thường được tăng thêm công vật lý.\""
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đinh ba thủy thần",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c01567e29ba17f34c33c6b39e341609b5886bba96b8101.png",
+      "description": "\"Cresht vung cây đinh ba khổng lồ đập vào các kẻ định xung quanh, gây sát thương vật lý đồng thời giúp tăng Nộ.\n\nKhi hóa thành Thủy thần, hắn điên cuồng tấn công vào kẻ địch trước mặt gây sát thương vật lý.\""
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Bọt bong bóng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bc35a5306c61ada7f16ec781336ff6de5886bbc2571a51.png",
+      "description": "\"Cresht nhảy tới điểm chỉ định tạo ra một cơn sóng giúp bảo vệ tướng đồng minh và tăng Nộ cho bản thân.\n\nKhi ở trạng thái Thủy thần, Cresht nhảy tới địa điểm chỉ định, gây sát thương vật lý lên kẻ địch trong phạm vi ảnh hưởng.\""
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Thủy thần",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2777a5439a03995f4ec18587bbf7eeae5886bbe451c711.png",
+      "description": "\"Khi đạt đủ Nộ, Cresht có thể hóa thành bản thể Thủy thần giúp nhận một lớp bảo hộ hùng mạnh, đồng thời tạo ra một cơn đại hồng thủy đẩy lùi kẻ địch và gây sát thương vật lý. \n\nKhi lướt trên cơn sóng này, hắn được tăng tốc độ di chuyển.\""
+    }
+  ]
+}

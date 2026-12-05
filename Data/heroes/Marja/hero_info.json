@@ -1,0 +1,95 @@
+{
+  "id": "marja",
+  "name": "Marja",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/marja/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1303e95b29e784888ae02d97848aed775b2b84e0372771.jpg",
+  "roles": [
+    "Pháp sư"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Marja",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56dc9927ba2066213596079eb4e2a0ac5b2b86f3972b91.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04335712825428af4e516041ef603a2b5b2b85df83ba91.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Marja Linh Xà Tư Tế",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9e989524deee557b1441b4dd83f0a8fe5b2b87887dbda1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9e989524deee557b1441b4dd83f0a8fe5b2b87888574f1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Marja Hỏa ngọc nữ vương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8c1cdd2efdd7ed177acce80e6f8d7df05d4d8f03cc3a01.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8c1cdd2efdd7ed177acce80e6f8d7df05d4d8f03d3b631.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Marja Lam Hải yêu hậu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e88c46d2476cef1cf7685667600ce0e4659634fa3734a1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e88c46d2476cef1cf7685667600ce0e4659634fa3e8791-e1718878100370.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Marja Yêu nữ săn mồi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1c966ea266bb6b3843f853729172dca659638087e9291.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1c966ea266bb6b3843f853729172dca6596380885db51.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Marja Chủ hôn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0af6853d70df88cf0ca09431648f6e7865b380d5b0e1b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0af6853d70df88cf0ca09431648f6e7865b380d5b8b801-e1718878086745.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Marja Phù Quang Mạc Ảnh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12106.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12106-1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Marja Hi Phi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12107.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301217head.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Marja Huyết mẫu tà linh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12108.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301218head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Hồn chú",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e249f63354b9561a4bc47e0b2dbd49255b2a1a08025d71.png",
+      "description": "Marja tung chiêu sẽ triệu hồi nô bộc hắc ám tự động tấn công kẻ địch lân cận gây sát thương và hồi máu cho bản thân"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Sóng thống khổ",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/034ba564162452cd1e774f4582693d725b2a1a3843b771.png",
+      "description": "Marja gây sát thương cho kẻ địch trên đường đi. Khi tung chiêu lần nữa, Marja sẽ lướt đến điểm năng lượng và gây sát thương cho kẻ địch xung quanh"
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Phệ hồn trùng",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de303578817f474c5c6c39ba263d05085b2a1a64076671.png",
+      "description": "Marja kết nối với kẻ địch đầu tiên bị trúng chiêu, gây sát thương làm chậm cho chúng và rút công vật lý cùng công phép đồng thời hồi phục máu cho bản thân"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ác hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/06a960d2ce2c338df790364d743aabbb5b2a1a867e2d61.png",
+      "description": "Marja trở nên không bị chọn làm mục tiêu, xóa mọi trạng thái tiêu cực và nhận hiệu ứng tăng tốc. Khi kích hoạt và hủy trạng thái này, tướng sẽ gây sát thương cho kẻ địch lân cận"
+    }
+  ]
+}

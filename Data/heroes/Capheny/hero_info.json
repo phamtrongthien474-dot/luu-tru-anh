@@ -1,0 +1,137 @@
+{
+  "id": "capheny",
+  "name": "Capheny",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/capheny/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5c3212f3d7a6f95ad04a309d4d1f340a5ca5c222bda911.jpg",
+  "roles": [
+    "Xạ thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Capheny",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3c1c5a6dfdc7610f57568f84b7075d85ca5c237e25871.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3c1c5a6dfdc7610f57568f84b7075d85ca5c237e77991.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Capheny Hầu gái",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b4c86ba8f3227429dbd5d3a183afbe85ca5c248ba4161.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9b4c86ba8f3227429dbd5d3a183afbe85ca5c248c0d4b1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Capheny Thần tượng âm nhạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b008d50dc05d0a17a9f7e840189f8625d3829f215ab71.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8b008d50dc05d0a17a9f7e840189f8625d3829f21d1471.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Capheny Kimono",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/47884f2fd34e454ad1ea0fdf0f9581955ed0939e0fd091.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/47884f2fd34e454ad1ea0fdf0f9581955ed0939e171c11.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Capheny Toán Hóa Sinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/09c6cee937fac5c09c27de1c342982225fbcb8ac959081.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/09c6cee937fac5c09c27de1c342982225fbcb8aca4cbb1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Capheny Phi hành gia",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1a70a67485b6cb5309724064e5d71c3d6597b9703fb451.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1a70a67485b6cb5309724064e5d71c3d6597b970472ef1-e1718877458949.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Capheny Tử đinh hương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/150f37a4c7410e6885a79ebb1781a01c6597b813181521.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/150f37a4c7410e6885a79ebb1781a01c6597b8131f48a1-e1718877396382.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Capheny Quân Nhạc Mildar",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8a3c76c258dde74d3cc777534b1177a06597b85f083bf1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8a3c76c258dde74d3cc777534b1177a06597b85f0f6c51-e1718877380635.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Capheny Harley Quinn",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8a012a1c9a9391d526181fef1a3e3c7b6597b8d0abd3c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8a012a1c9a9391d526181fef1a3e3c7b6597b8d0b39151-e1718877369545.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Capheny Siêu cấp tin tặc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a587f8c54aace9a3f2d0aa510dadd0376597b9b700b231.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/55bcdbd779246c682ad8bda5f6d840596597b9b7087c81-e1718877358142.jpg"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Capheny S-Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52efd4c01316c54f5d34278686d1265165b37edc475201.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52efd4c01316c54f5d34278686d1265165b37edc4f1631-e1718877340810.jpg"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Capheny Vua trò chơi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/296720ecdca5f4cd6d60065e1d0b1bd1660397a50ebda1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/296720ecdca5f4cd6d60065e1d0b1bd1660397a51677a1-e1718877327183.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Capheny Càn Nguyên Điện Chủ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52414.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52414-1.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Capheny Bugcat Assemble",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/52415.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3052415head.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Capheny Hoa Linh Lan",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/52416.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3052416head.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Capheny ECHO",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/52417.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/3052417head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Pháo tự động",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aa1eb37c6e9eb4dedf5049e3aa199dd55ca5c27836dab1.png",
+      "description": "Nội tại: Khẩu pháo tự động siêu tối tân \"Đệ tứ\" cho phép Capheny có thể vừa di chuyển vừa tấn công, chưa hết nó còn sở hữu 2 cơ chế bắn: \"Đại liên\" và \"Đại bác\", bù lại Capheny gây giảm sát thương lên quái rừng (tăng dần trở lại bình thường theo cấp tướng). Ngoài ra tất cả tốc đánh nhận từ trang bị sẽ được chuyển hóa sang công vật lý."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Đại bác / Đại liên",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6a4f22122f4c272310193afdd298f225ca5c5a3338261.png",
+      "description": "Đại bác: Capheny tăng tầm đánh, tiêu hao năng lượng mỗi lần tấn công (tự động chuyển về Đại liên khi hết năng lượng) và bắn xuyên mục tiêu, gây sát thương vật lý. Ngoài ra do súng nặng, và sức giật cao nên Capheny bị giảm tốc chạy. \n\nĐại liên: Capheny được hồi năng lượng, càng nhiều nếu tấn công lên kẻ địch. Cô nàng sẽ bắn hai viên liên tục, gây sát thương vật lý."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Pha phản lực / Pha động lực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c5bc1f812046f712e7a0a28bf41d66ba5ca5c8606dbb51.png",
+      "description": "Pha phản lực: Capheny lướt về phía trước và làm mới hoạt ảnh tấn công. Đồng thời, mỗi đòn đánh của cô sẽ tạo bùa chí mạng tăng tỷ lệ chí mạng, cộng dồn 10 lần. Xuất hiện ở trạng thái Đại bác.\n\nPha động lực: Capheny xoá hiệu ứng làm chậm đang chịu, tăng tốc chạy, đồng thời nhận bùa xuyên giáp, cộng dồn 10 lần. Xuất hiện ở trạng thái Đại liên, Bùa xuyên giáp và bùa chí mạng sẽ chuyển hoá toàn bộ thành bùa tương ứng khi Capheny đổi dạng súng"
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Mưa liên thanh",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e7274ee9583f2f80e7545611af8fa795ca5c8fe28dec1.png",
+      "description": "Capheny xả 15 đợt mưa đạn liên tục theo hình nón phía trước gây sát thương vật lý. Kẻ địch trúng chiêu sẽ bị giảm giáp; hiệu ứng có cộng dồn. Suốt thời gian này Capheny vẫn có thể di chuyển, bù lại bị giảm tốc chạy."
+    }
+  ]
+}

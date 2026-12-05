@@ -1,0 +1,95 @@
+{
+  "id": "toro",
+  "name": "Toro",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/toro/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ffd2c29391b67831e97a0b16534a65d45ef5921c2bcb41.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Toro",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b7b9e1d6feade741ed789349815ddabc5ef592310c8611.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b7b9e1d6feade741ed789349815ddabc5ef592311b28c1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Toro Đặc cảnh NYPD",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/134e0d0f72e41584ba3e263ab5128ef7583ffb23e6e581-scaled.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/af54d8a843bef7631fc44b7e13b62eb6583ffb2427a061.png"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Toro Trung Phong Cắm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59201b4f48a4fbdf0a68102fd7ff44f25a5ddac53934c1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/59201b4f48a4fbdf0a68102fd7ff44f25a5ddac54a04c1.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Toro Thần thoại Hy Lạp",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81c16a1437fca09c04078f6f4801636b6593f358850da1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4b5a4241baad8c8df5cafd51537888f16593f2b8da7a81.png"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Toro Bạch mao Ngưu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/cbaae3d6f1a7cce36bc4f15e35a415396593f2d8826a4-2.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6a94aa2d13547384d2441d01b30eb24f6593f2da485e51.png"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Toro Ngưu hải vương",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7c6f10356cbf4263c8535aa87637927a65b381d55329f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7c6f10356cbf4263c8535aa87637927a65b381d55b0201.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Toro Tử Lôi Thần Ngưu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10506.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10506s.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Toro Hiểm họa hỗn mang",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10507.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301057head.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Toro Trâu siêu tốc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10508.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301058head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Mình đồng da sắt",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7b1f82597089ffdc9b4b2d66b6689173583f96b00b9b51.png",
+      "description": "Ngoài tung chiêu được miễn khống thì khi vào giao tranh, Toro còn tăng dần chiến ý giúp nhận miễn thương. Chiến ý đầy thanh sẽ giúp bản thân tăng tốc đánh. Rời khỏi giao tranh chiến ý giảm dần và chuyển thành hồi máu"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Sừng trâu",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/432486becfdb9d6b687ca11d36effbe5583f96c9da1fe1.png",
+      "description": "Toro húc tới trước gây sát thương vật lý lên kẻ địch trên đường lướt và hất tung\n\nNội tại chiêu: Mỗi đòn đánh thường thứ 3 sẽ gây thêm sát thương vật lý tương đương 3% máu tối đa bản thân."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Dư chấn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/143e04008cfacbf91b933957d9690f14583f96e08f3141.png",
+      "description": "Toro tụ lực trên mặt đất và nhận lá chắn. Sau 1 giây hắn gây sát thương vật lý, càng gần trung tâm thì sát thương càng cao.\n\nNếu trong phạm vi có kẻ địch sẽ làm mới S1 đồng thời khiến chúng bị giảm tốc chạy và đơn vị không phải tướng sẽ bị kéo về trung tâm phạm vi. Suốt thời gian tung chiêu vẫn có thể dùng các chiêu khác."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Đại địa chấn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3006b635a01445334829a9c83c6e9a87583f96f9957a61.png",
+      "description": "Toro nhảy đến vị trí chỉ định và liên tục tung chiêu 3 lần gây chấn động đại địa.\n\nLần 1 và 2: Gây sát thương vật lý cùng làm chậm địch gây thêm sát thương vật lý ở vùng trung tâm.\n\nLần 3: Gây sát thương vật lý và hất. Trong khi tung chiêu có thể dùng S1.\n\nTrong khi tung chiêu có thể dùng S1."
+    }
+  ]
+}

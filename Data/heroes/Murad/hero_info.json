@@ -1,0 +1,161 @@
+{
+  "id": "murad",
+  "name": "Murad",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/murad/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7dba55e7f433ab78ac6bd2cdfeec13495983e122346461.jpg",
+  "roles": [
+    "Sát thủ"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Murad",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e3db6ff94f1becebd8f742e611ed285f5983e664388801.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e3db6ff94f1becebd8f742e611ed285f5983e6644743f1.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Murad Thợ Săn Tiền Thưởng",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/836770165ef5132ef5a3a8e00decbf1a5983e6e00531f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/836770165ef5132ef5a3a8e00decbf1a5983e6e014e801.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Murad M-TP Thần Tượng Học Đường",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e775f1787d59bc3ee6adc4316c05ecf5a698f791b57f1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e775f1787d59bc3ee6adc4316c05ecf5a698f792b3921.jpg"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Murad Thiên Tài Sân Cỏ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6fa48dd609d6de3a3754ec6efdddcbc5b1f9fd4174061.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6fa48dd609d6de3a3754ec6efdddcbc5b1f9fd41faed1.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Murad Siêu việt",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/090d96a5955687155dc3e4c46d0e383f5b86850280f191.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/090d96a5955687155dc3e4c46d0e383f5b8685028621f1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Murad Đồ thần đao",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/36379b68b423edb123a34627655face35c3dac44457b51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/36379b68b423edb123a34627655face35c3dac444c5a61.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Murad Đặc dị",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a54de8115e57ad1eae9781745c75f97b5d6f9bad13e931.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a54de8115e57ad1eae9781745c75f97b5d6f9bad1b8dc1.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Murad Siêu việt 2.0",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3142fb33cdfa08dd47ec01619a8342c85d9d596e9a20d1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3142fb33cdfa08dd47ec01619a8342c85d9d596ea13471.jpg"
+    },
+    {
+      "id": "heroSkin-9",
+      "name": "Murad Điệp viên Anubis",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eb6a9ff760343c00c0c3bb3b51afb1835ed4a993e08f21.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eb6a9ff760343c00c0c3bb3b51afb1835ed4a993f012f1.jpg"
+    },
+    {
+      "id": "heroSkin-10",
+      "name": "Murad Chí tôn thần kiếm",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/462617b2dddcf398dec4dff23fd057d65fa8b99e440be1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/462617b2dddcf398dec4dff23fd057d65fa8b99e541451.png"
+    },
+    {
+      "id": "heroSkin-11",
+      "name": "Murad Dược Sĩ Tình yêu",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/099ed26499404aa419c213b825232091611761978c0ec1.png",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/05d3bbad7a6afe013a84ae58ca363eba61176198055911.png"
+    },
+    {
+      "id": "heroSkin-12",
+      "name": "Murad Byakuya Kuchiki",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a3291e54b603a398b410190b615583ee659674b3b3b171.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a3291e54b603a398b410190b615583ee659674b3baec81-e1718878768677.jpg"
+    },
+    {
+      "id": "heroSkin-13",
+      "name": "Murad Zenitsu Agatsuma",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15b0d63209fbf18adfe34129bc7c68a9659675044a9f41.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15b0d63209fbf18adfe34129bc7c68a9659675045183e1-e1718878760733.jpg"
+    },
+    {
+      "id": "heroSkin-14",
+      "name": "Murad Thích Khách Sa Mạc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56edd407bfe8d0698467a89910d7d635659675460b19b1.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/56edd407bfe8d0698467a89910d7d63565967546128de1-e1718878752482.jpg"
+    },
+    {
+      "id": "heroSkin-15",
+      "name": "Murad S-Quang Vinh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4cc6830244bd77a6b4f4ab433ce8aba86596759de58151.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4cc6830244bd77a6b4f4ab433ce8aba86596759decd391-e1718878740960.jpg"
+    },
+    {
+      "id": "heroSkin-16",
+      "name": "Murad Huyết hỏa cuồng đồ",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1a227951e0ac92a5b37516bf122905b765967aa477d761.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1a227951e0ac92a5b37516bf122905b765967aa47f27d1-e1718878731362.jpg"
+    },
+    {
+      "id": "heroSkin-17",
+      "name": "Murad Tuyệt thế thần binh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b67fae0650f4953d38b853cbbf6815865967b0549bc51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b67fae0650f4953d38b853cbbf6815865967b05513961-e1718878722513.jpg"
+    },
+    {
+      "id": "heroSkin-18",
+      "name": "Murad Chiến binh đồ chơi",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13117.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13117s-e1723720858545.jpg"
+    },
+    {
+      "id": "heroSkin-19",
+      "name": "Murad Thiên Luân Kiếm Thánh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13118.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13118-1.jpg"
+    },
+    {
+      "id": "heroSkin-20",
+      "name": "Murad Thần Pháo hoa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13119.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3013119head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Ảnh Hồn",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/863f1aba1f10c9a64ac30680540653a05983e1c9496ea1.png",
+      "description": "Nội tại: Mỗi đòn đánh thường trúng đích giúp Murad cộng dồn 1 Ảnh hồn và tăng xuyên giáp. Đủ 4 cộng dồn sẽ phá phong ấn của Ảo ảnh trảm trong 5 giây."
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Tàn Ảnh Đao",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/314a4d54b1110b401c608bb567c489f35983e237e3bff1.png",
+      "description": "Murad lướt đi gây sát thương vật lý và làm choáng lên những nạn nhân trúng chiêu. Chiêu thức có thể tung ra 3 lần, đặc biệt ở lần thứ ba Murad sẽ quay trở về vị trí ban đầu của bản thân."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Vô Ảnh Vực",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8640f2d55ca4720d721db33c196690905983e5d69d99f1.png",
+      "description": "Murad tạo ra một vùng không gian gây sát thương vật lý lên tất cả nạn nhân bên trong phạm vi ảnh hưởng. Những kẻ địch dại dột chạm phải biên giới vùng không gian này sẽ phải chịu thêm sát thương vật lý, và bị làm chậm tốc chạy trong 2 giây, kèm giảm giáp trong 3 giây. Ngay thời điểm kích hoạt chiêu thức Murad sẽ trở nên không thể bị tấn công hoặc chọn làm mục tiêu."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Ảo Ảnh Trảm",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4095e69eb302efb640d9c20759eaeac65983e63a25d431.png",
+      "description": "\"Murad tấn công liên tục 5 đòn đánh lên mọi kẻ địch trong vùng ảnh hưởng, gây sát thương vật lý mỗi đòn. Suốt thời gian tung chiêu, Murad không thể bị tấn công hoặc chọn làm mục tiêu.\n\nNếu như có nhiều hơn một tướng địch trong vùng ảnh hưởng sẽ làm giảm sát thương và tối đa giảm 20%.\""
+    }
+  ]
+}

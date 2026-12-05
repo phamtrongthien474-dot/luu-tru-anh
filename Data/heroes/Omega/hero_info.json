@@ -1,0 +1,89 @@
+{
+  "id": "omega",
+  "name": "Omega",
+  "url": "https://lienquan.garena.vn/hoc-vien/tuong-skin/d/omega/",
+  "avatar_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cb7b811e7978882aefac079de6c93daf5fbcc5716f8ad1.jpg",
+  "roles": [
+    "Đỡ đòn"
+  ],
+  "skins": [
+    {
+      "id": "heroSkin-1",
+      "name": "Omega",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1e85e21c964a18bba0550510c4ec18995fbcbaf76aa391.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1e85e21c964a18bba0550510c4ec18995fbcbaf77ba161.jpg"
+    },
+    {
+      "id": "heroSkin-2",
+      "name": "Omega Người máy xanh",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e051f8beef38df6a20d12e5d9d04b9025fbcbff261ac51.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e051f8beef38df6a20d12e5d9d04b9025fbcbff2752ee1.jpg"
+    },
+    {
+      "id": "heroSkin-3",
+      "name": "Omega Cỗ Máy Siêu Tốc",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/026348b63a2a3fefe6da16cd5831f0aa6116b94e627791.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/026348b63a2a3fefe6da16cd5831f0aa6116b94e69bbc1.png"
+    },
+    {
+      "id": "heroSkin-4",
+      "name": "Omega Hộ vệ ba bích",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6266da708e50e8b2c96ce8c47ec1a0916593c621d1c931.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6266da708e50e8b2c96ce8c47ec1a0916593c621d98691-e1718879800452.jpg"
+    },
+    {
+      "id": "heroSkin-5",
+      "name": "Omega Hộ vệ Carano",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11405.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11405-1.jpg"
+    },
+    {
+      "id": "heroSkin-6",
+      "name": "Omega Sứ Thanh Hoa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11406.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301146head.jpg"
+    },
+    {
+      "id": "heroSkin-7",
+      "name": "Omega Samurai cơ hóa",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/11407.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/301147head.jpg"
+    },
+    {
+      "id": "heroSkin-8",
+      "name": "Omega Khởi nguyên",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/11408.jpg",
+      "thumb_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/301148head.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "id": "heroSkill-1",
+      "type": "Nội tại",
+      "name": "Chế độ phá hoại",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2793706eb605b6c46e84b9c781324d475b30b70597bcf1.png",
+      "description": "Nội tại: Các kĩ năng của Omega gây sát thương chuẩn lên công trình"
+    },
+    {
+      "id": "heroSkill-2",
+      "type": "Chiêu 1",
+      "name": "Chế độ xung phong",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e41502909ea0eab2494f6511f537259e583f926571d1d1.png",
+      "description": "Sau khi kích hoạt, Omega tạo khiên chắn hấp thụ sát thương và tăng tốc chạy trong 3 giây. Đòn đánh thường tiếp theo của hắn sẽ gây thêm sát thương vật lý và hất tung mục tiêu cùng nạn nhân lân cận."
+    },
+    {
+      "id": "heroSkill-3",
+      "type": "Chiêu 2",
+      "name": "Chế độ nghiền nát",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/138572737910e863881f1d150fd6360f583f92837bad41.png",
+      "description": "Omega xông tới những kẻ thù trong phạm vi, gây sát thương vật lý và làm choáng chúng."
+    },
+    {
+      "id": "heroSkill-4",
+      "type": "Chiêu 3 (Chiêu cuối)",
+      "name": "Chế độ huỷ diệt",
+      "icon_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7335d47f572b8741da6cbc124def537d583f92a544c171.png",
+      "description": "Omega mở rộng hai cánh tay, liên tục tấn công những kẻ thù gần đó và gây sát thương vật lý mỗi lượt đồng thời đẩy lui chúng."
+    }
+  ]
+}
