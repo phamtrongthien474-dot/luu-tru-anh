@@ -58,7 +58,7 @@ h3{font-size:16px;font-weight:700;margin:22px 0 10px}
 .grid h3:first-child{margin-top:0}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;margin-bottom:8px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-size:13px}
-.card img{width:64px;height:64px;object-fit:contain;display:block;margin:0 auto 8px}
+.card img{width:64px;height:64px;object-fit:contain;display:block;margin:0 auto 8px}.card img.image-missing{font-size:10px;color:var(--muted);border:1px dashed var(--line);padding:5px}
 .empty{padding:40px;color:var(--muted)}
 .cp{cursor:copy}
 #stage .cap{pointer-events:none}#stage .cap .btn{pointer-events:auto}
@@ -183,7 +183,20 @@ function view(v){
 
 const CAT={A:['Tấn công','#e5714f'],B:['Phép thuật','#6aa3ff'],C:['Phòng thủ','#d6a94d'],D:['Di chuyển','#5fc3a5'],E:['Đi rừng','#b58cf0'],G:['Ngọc','#e86fa6']};
 const TIER={1:'Cấp 1',2:'Cấp 2',3:'Cấp 3'};
-const eurl=e=>url('Data/equipments/'+enc(e.f.replace(/\.webp$/,'.png')));
+const assetUrl=(folder,file,ext)=>url(folder+'/'+enc(file.replace(/\.[^.]+$/,ext)));
+const eurl=e=>assetUrl('Data/equipments',e.f,'.png');
+function fallbackImage(img,folder,file){
+ const original=file.match(/\.[^.]+$/)?.[0]?.toLowerCase()||'';
+ const order=[...new Set([original,'.png','.webp','.jpg','.jpeg'])];
+ let index=0;
+ img.onerror=()=>{
+  index++;
+  if(index>=order.length){img.onerror=null;img.classList.add('image-missing');img.alt='Không tìm thấy ảnh: '+file;return;}
+  img.src=assetUrl(folder,file,order[index]);
+ };
+ return img;
+}
+const assetImg=(folder,file,copyUrl,props={})=>fallbackImage(cimg(copyUrl,{...props,src:assetUrl(folder,file,'.png')}),folder,file);
 function equip(){
  const q=norm(st.q);
  const all=D.e.map(e=>({...e,g:e.f[0],t:e.f[1],c:e.f.split('_')[0]}));
@@ -194,16 +207,17 @@ function equip(){
  const bar=E('div',{className:'toolbar'},
   E('div',{className:'chips'},chip('all','Tất cả',all.length),...Object.keys(CAT).map(g=>chip(g,CAT[g][0],all.filter(e=>e.g===g).length,CAT[g][1]))),
   E('div',{className:'bar'},vbtn('card','Dạng thẻ'),vbtn('table','Dạng bảng'),cbtn(()=>list.map(e=>e.k+'='+eurl(e)).join('\n'),'Sao chép key=link ('+list.length+' món)'),E('button',{type:'button',className:'btn',onclick:dl},'Tải items.txt')));
- const cards=items=>E('div',{className:'cards'},...items.map(e=>E('div',{className:'card',title:e.f},cimg(()=>eurl(e),{src:'Data/equipments/'+enc(e.f),loading:'lazy',alt:''}),E('small',{className:'orig'},e.c),E('code',{},e.k),E('small',{className:'orig'},eqName(e.f)),E('br'),cbtn(()=>eurl(e),'Link'),' ',cbtn(()=>e.k,'Key','Đã sao chép key'))));
- const tbl=items=>E('div',{className:'tw'},E('table',{className:'tbl'},E('thead',{},E('tr',{},...['Mã','Ảnh','Key','Tên gốc','File gốc','Sao chép'].map(h=>E('th',{},h)))),E('tbody',{},...items.map(e=>E('tr',{},E('td',{},e.c),E('td',{},cimg(()=>eurl(e),{src:'Data/equipments/'+enc(e.f),loading:'lazy',alt:''})),E('td',{},E('code',{},e.k)),E('td',{},eqName(e.f)),E('td',{className:'mono'},e.f),E('td',{},cbtn(()=>eurl(e),'Link'),' ',cbtn(()=>e.k,'Key','Đã sao chép key')))))));
+ const cards=items=>E('div',{className:'cards'},...items.map(e=>E('div',{className:'card',title:e.f},assetImg('Data/equipments',e.f,()=>eurl(e),{loading:'lazy',alt:''}),E('small',{className:'orig'},e.c),E('code',{},e.k),E('small',{className:'orig'},eqName(e.f)),E('br'),cbtn(()=>eurl(e),'Link'),' ',cbtn(()=>e.k,'Key','Đã sao chép key'))));
+ const tbl=items=>E('div',{className:'tw'},E('table',{className:'tbl'},E('thead',{},E('tr',{},...['Mã','Ảnh','Key','Tên gốc','File gốc','Sao chép'].map(h=>E('th',{},h)))),E('tbody',{},...items.map(e=>E('tr',{},E('td',{},e.c),E('td',{},assetImg('Data/equipments',e.f,()=>eurl(e),{loading:'lazy',alt:''})),E('td',{},E('code',{},e.k)),E('td',{},eqName(e.f)),E('td',{className:'mono'},e.f),E('td',{},cbtn(()=>eurl(e),'Link'),' ',cbtn(()=>e.k,'Key','Đã sao chép key')))))));
  const secs=[];
  for(const g of Object.keys(CAT))for(const t of ['1','2','3']){const it=list.filter(e=>e.g===g&&e.t===t);if(it.length)secs.push(E('h3',{className:'sec',style:'border-color:'+CAT[g][1]},g+' · '+CAT[g][0],E('small',{},TIER[t]+' · '+it.length+' món')),st.view==='table'?tbl(it):cards(it))}
  return E('div',{className:'grid'},bar,...(secs.length?secs:[E('p',{className:'empty'},'Không có trang bị nào khớp "'+st.q+'".')]))}
 
 function talents(){const q=norm(st.q);
  const l=D.t.filter(f=>norm(lab(f)).includes(q));
+ const turl=f=>assetUrl('Data/talents',f,'.png');
  if(!l.length)return E('p',{className:'empty'},'Không có phép bổ trợ nào khớp "'+st.q+'".');
- return E('div',{className:'grid'},E('div',{className:'bar'},cbtn(()=>JSON.stringify(Object.fromEntries(D.t.map(f=>[lab(f),url('Data/talents/'+enc(f.replace(/\.webp$/,'.png')))])),null,2),'Sao chép link tất cả phép bổ trợ (JSON)')),E('div',{className:'cards'},...l.map(f=>E('div',{className:'card'},cimg(()=>url('Data/talents/'+enc(f.replace(/\.webp$/,'.png'))),{src:'Data/talents/'+enc(f),alt:''}),lab(f).replace(/^Talent\d+_?/,''),E('br'),cbtn(()=>url('Data/talents/'+enc(f.replace(/\.webp$/,'.png'))),'Sao chép link')))))}
+ return E('div',{className:'grid'},E('div',{className:'bar'},cbtn(()=>JSON.stringify(Object.fromEntries(D.t.map(f=>[lab(f),turl(f)])),null,2),'Sao chép link tất cả phép bổ trợ (JSON)')),E('div',{className:'cards'},...l.map(f=>E('div',{className:'card'},assetImg('Data/talents',f,()=>turl(f),{alt:''}),lab(f).replace(/^Talent\d+_?/,''),E('br'),cbtn(()=>turl(f),'Sao chép link')))))}
 
 $('#q').addEventListener('input',e=>{st.q=e.target.value;st.tab==='h'?roster():draw()});
 addEventListener('keydown',e=>{if(st.tab!=='h'||e.target.tagName==='INPUT')return;const n=st.hero.ki.length;if(n>1&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){st.skin=(st.skin+(e.key==='ArrowRight'?1:-1)+n)%n;detail()}});
