@@ -181,6 +181,28 @@ const url=r=>base.value.trim().replace(/\/*$/,'/')+r;
 let tt,toastHide;const toast=m=>{const x=$('#toast');x.textContent=m;x.hidden=false;x.classList.remove('toast-out');requestAnimationFrame(()=>x.classList.add('toast-in'));clearTimeout(tt);clearTimeout(toastHide);tt=setTimeout(()=>{x.classList.remove('toast-in');x.classList.add('toast-out');toastHide=setTimeout(()=>{x.hidden=true;x.classList.remove('toast-out')},260)},2200)};
 async function copy(txt,m){try{await navigator.clipboard.writeText(txt)}catch(e){const a=E('textarea',{value:txt});document.body.append(a);a.select();document.execCommand('copy');a.remove()}toast(m||'Đã sao chép link')}
 function downloadText(name,content,message){const blob=new Blob([content],{type:'text/plain;charset=utf-8'});const href=URL.createObjectURL(blob);const a=E('a',{href,download:name});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),1200);toast(message||'Đã tải '+name)}
+function crc32(data){let c=0xffffffff;for(let i=0;i<data.length;i++){c^=data[i];for(let j=0;j<8;j++)c=(c>>>1)^((c&1)?0xedb88320:0)}return(c^0xffffffff)>>>0}
+function zipDownload(items,name,message){
+ if(!items.length){toast('Không có ảnh để tải');return}
+ (async()=>{
+  try{
+   toast('Đang chuẩn bị '+items.length+' ảnh...');
+   const enc8=new TextEncoder(),parts=[],central=[];let offset=0,done=0;
+   const u16=n=>[n&255,(n>>>8)&255],u32=n=>[n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255];
+   for(const item of items){
+    const res=await fetch(url(item.path));if(!res.ok)throw new Error('Không tải được: '+item.path);
+    const data=new Uint8Array(await res.arrayBuffer()),filename=enc8.encode(item.name),crc=crc32(data);
+    const local=new Uint8Array([...u32(0x04034b50),...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0),...u32(crc),...u32(data.length),...u32(data.length),...u16(filename.length),...u16(0),...filename]);
+    parts.push(local,data);
+    const cd=new Uint8Array([...u32(0x02014b50),...u16(20),...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0),...u32(crc),...u32(data.length),...u32(data.length),...u16(filename.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(offset),...filename]);
+    central.push(cd);offset+=local.length+data.length;done++;if(done%20===0)toast('Đang đóng gói ảnh: '+done+'/'+items.length);
+   }
+   const centralSize=central.reduce((n,x)=>n+x.length,0),end=new Uint8Array([...u32(0x06054b50),...u16(0),...u16(0),...u16(items.length),...u16(items.length),...u32(centralSize),...u32(offset),...u16(0)]);
+   const blob=new Blob([...parts,...central,end],{type:'application/zip'}),href=URL.createObjectURL(blob),a=E('a',{href,download:name});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),5000);toast(message+' ('+done+' ảnh)');
+  }catch(e){console.error(e);toast('Tải ZIP thất bại: '+(e.message||'lỗi kết nối'))}
+ })()
+}
+
 function exportPanel(title,description,itemsContent,linksContent){return E('section',{className:'export-panel'},E('div',{className:'export-copy'},E('div',{className:'export-title'},title),E('div',{className:'export-sub'},description)),E('div',{className:'export-actions'},E('button',{type:'button',className:'btn primary',onclick:()=>downloadText('items.txt',itemsContent,'Đã tải danh sách items.txt')},'↓  Tải items.txt'),E('button',{type:'button',className:'btn secondary',onclick:()=>downloadText('links.txt',linksContent,'Đã tải danh sách links.txt')},'↗  Tải links.txt')))}
 const cimg=(fn,p)=>E('img',{...p,className:'cp',title:'Bấm để sao chép link ảnh',onclick:ev=>{ev.stopPropagation();copy(fn(),'Đã sao chép link ảnh')}});
 const cbtn=(fn,label,m)=>E('button',{type:'button',className:'btn',onclick:ev=>{ev.stopPropagation();copy(fn(),m)}},label);
@@ -197,6 +219,33 @@ function roster(){const r=$('#roster');const q=norm(st.q);
  if(!list.length){r.replaceChildren(E('p',{className:'empty'},'Không có tướng nào tên "'+st.q+'".'));return}
  r.replaceChildren(...list.map(h=>E('button',{type:'button',title:h.n,'aria-current':h===st.hero,onclick:()=>{st.hero=h;st.skin=0;roster();detail();$('#detail').scrollTop=0}},E('img',{src:hp(h,h.av),loading:'lazy',alt:''}),h.n)))}
 
+function heroExportPanel(){
+ const lines=['LIÊN QUÂN MOBILE - DANH SÁCH LINK KỸ NĂNG TƯỚNG','Tổng số tướng trong dữ liệu: '+D.h.length,'Nguồn: '+base.value.trim(),'Ghi chú: Xuất toàn bộ file trong mục skills. Các file trùng số chiêu được ghi riêng là biến thể/biến đổi.','='.repeat(78),''];
+ const links=[];
+ D.h.forEach((h,i)=>{
+  lines.push('['+String(i+1).padStart(3,'0')+'] '+h.n);
+  const seen={};
+  h.sk.forEach(f=>{
+   const slot=(f.match(/^(\\d+)_/)||[])[1]||'';
+   seen[slot]=(seen[slot]||0)+1;
+   const label=({'01':'Nội tại','02':'Chiêu 1','03':'Chiêu 2','04':'Chiêu 3'})[slot]||'Kỹ năng';
+   const link=url(hp(h,'skills',f));
+   links.push(link);
+   lines.push(label+(seen[slot]>1?' - Biến thể/biến đổi':'')+': '+link);
+  });
+  lines.push('');
+ });
+ const content=lines.join('\\n');
+ return E('section',{className:'export-panel'},
+  E('div',{className:'export-copy'},
+   E('div',{className:'export-title'},'Xuất danh sách kỹ năng toàn bộ tướng'),
+   E('div',{className:'export-sub'},D.h.length+' tướng · Nội tại, 3 chiêu và các file biến thể/biến đổi · TXT')),
+  E('div',{className:'export-actions'},
+   E('button',{type:'button',className:'btn primary',onclick:()=>downloadText('ALL_HERO_SKILLS.txt',content,'Đã tải danh sách kỹ năng tướng')},'↓ Tải TXT tổng hợp'),
+   E('button',{type:'button',className:'btn secondary',onclick:()=>downloadText('ALL_HERO_SKILL_LINKS.txt',links.join('\n')+'\n','Đã tải danh sách link')},'↗ Chỉ tải link'),
+   E('button',{type:'button',className:'btn primary',onclick:()=>zipDownload(D.h.flatMap(h=>h.ki.map(k=>({path:hp(h,'skins',k),name:'Skins/'+norm(h.n).replace(/[^a-z0-9]+/g,'_')+'/'+k}))), 'ALL_HERO_SKINS.zip','Đã tải toàn bộ skin tướng')},'↓ Tải toàn bộ skin (.ZIP)'),
+   E('button',{type:'button',className:'btn secondary',onclick:()=>zipDownload(D.h.map(h=>({path:hp(h,h.av),name:'Avatars/'+norm(h.n).replace(/[^a-z0-9]+/g,'_')+'/'+h.av})), 'ALL_HERO_AVATARS.zip','Đã tải toàn bộ avatar tướng')},'↓ Tải toàn bộ avatar (.ZIP)')));
+}
 function detail(){const h=st.hero,d=$('#detail');if(!h)return;
  const ks=h.ki,i=st.skin;
  const go=n=>{st.skin=(st.skin+n+ks.length)%ks.length;detail()};
@@ -210,7 +259,7 @@ function detail(){const h=st.hero,d=$('#detail');if(!h)return;
  const info=E('div',{id:'info'},E('p',{className:'note'},'Đang tải thông tin tướng...'));
  const links=heroLinks(h),allHeroLinks=[links.avatar,...links.skills,...links.skins];
  const acts=E('div',{className:'bar'},cbtn(()=>url(hp(h,h.av)),'Sao chép link avatar'),E('button',{type:'button',className:'btn primary',onclick:()=>downloadText('links_'+norm(h.n).replace(/[^a-z0-9]+/g,'_')+'.txt',allHeroLinks.join('\n'),'Đã tải danh sách link ảnh của '+h.n)},'↓  Tải links ảnh'));
- d.replaceChildren(stage,thumbs,acts,E('h3',{},'Kỹ năng'),skills,E('h3',{},'Thông tin'),info);
+ d.replaceChildren(heroExportPanel(),stage,thumbs,acts,E('h3',{},'Kỹ năng'),skills,E('h3',{},'Thông tin'),info);
  loadInfo(h,info)}
 
 async function loadInfo(h,box){
