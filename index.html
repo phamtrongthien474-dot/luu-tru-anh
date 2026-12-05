@@ -239,10 +239,11 @@ function heroExportPanel(){
  return E('section',{className:'export-panel'},
   E('div',{className:'export-copy'},
    E('div',{className:'export-title'},'Xuất danh sách kỹ năng toàn bộ tướng'),
-   E('div',{className:'export-sub'},D.h.length+' tướng · Nội tại, 3 chiêu và các file biến thể/biến đổi · TXT')),
+   E('div',{className:'export-sub'},D.h.length+' tướng · Tải riêng toàn bộ skill, avatar và skin dưới dạng ZIP; có thêm TXT danh sách link skill')),
   E('div',{className:'export-actions'},
    E('button',{type:'button',className:'btn primary',onclick:()=>downloadText('ALL_HERO_SKILLS.txt',content,'Đã tải danh sách kỹ năng tướng')},'↓ Tải TXT tổng hợp'),
    E('button',{type:'button',className:'btn secondary',onclick:()=>downloadText('ALL_HERO_SKILL_LINKS.txt',links.join('\n')+'\n','Đã tải danh sách link')},'↗ Chỉ tải link'),
+   E('button',{type:'button',className:'btn primary',onclick:()=>zipDownload(D.h.flatMap(h=>h.sk.map(f=>({path:hp(h,'skills',f),name:'Skills/'+norm(h.n).replace(/[^a-z0-9]+/g,'_')+'/'+f}))), 'ALL_HERO_SKILLS.zip','Đã tải toàn bộ kỹ năng tướng')},'↓ Tải toàn bộ skill (.ZIP)'),
    E('button',{type:'button',className:'btn primary',onclick:()=>zipDownload(D.h.flatMap(h=>h.ki.map(k=>({path:hp(h,'skins',k),name:'Skins/'+norm(h.n).replace(/[^a-z0-9]+/g,'_')+'/'+k}))), 'ALL_HERO_SKINS.zip','Đã tải toàn bộ skin tướng')},'↓ Tải toàn bộ skin (.ZIP)'),
    E('button',{type:'button',className:'btn secondary',onclick:()=>zipDownload(D.h.map(h=>({path:hp(h,h.av),name:'Avatars/'+norm(h.n).replace(/[^a-z0-9]+/g,'_')+'/'+h.av})), 'ALL_HERO_AVATARS.zip','Đã tải toàn bộ avatar tướng')},'↓ Tải toàn bộ avatar (.ZIP)')));
 }
