@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IFix .bytes ⇄ Lua</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f1ecf7;
+  --panel: #fbf9fe;
+  --ink: #2b2140;
+  --ink-soft: #6b6082;
+  --line: #d9d0e8;
+  --pink: #d63f8c;
+  --pink-ink: #ffffff;
+  --blue: #3d6fd8;
+  --ok: #1d7f52;
+  --bad: #c2352f;
+  --seg-prefix: #9c93b4;
+  --seg-main: #d63f8c;
+  --seg-strings: #8f7bd9;
+  --seg-tail: #b9b1cc;
+  --field: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1629;
+    --panel: #261e38;
+    --ink: #efe9fa;
+    --ink-soft: #a99fc4;
+    --line: #3d3256;
+    --pink: #f06aaa;
+    --pink-ink: #2a0f1e;
+    --blue: #7ea2f2;
+    --ok: #5ccf9a;
+    --bad: #ff8a84;
+    --seg-prefix: #5d5379;
+    --seg-main: #f06aaa;
+    --seg-strings: #8f7bd9;
+    --seg-tail: #4a4066;
+    --field: #1c1629;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.5 ui-sans-serif, "Segoe UI", system-ui, sans-serif;
+  padding: 28px 20px 60px;
+}
+main { max-width: 980px; margin: 0 auto; }
+h1 { font-size: 1.7rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+.sub { color: var(--ink-soft); margin: 0 0 22px; max-width: 64ch; }
+code, .mono { font-family: ui-monospace, Consolas, "Cascadia Mono", monospace; font-size: 0.92em; }
+
+.drop {
+  border: 2px dashed var(--line);
+  border-radius: 14px;
+  padding: 26px 18px;
+  text-align: center;
+  background: var(--panel);
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.drop:hover, .drop.over { border-color: var(--pink); }
+.drop strong { display: block; font-size: 1.05rem; }
+.drop span { color: var(--ink-soft); }
+.toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 6px; align-items: center; }
+.toolbar .spacer { flex: 1; }
+
+button, select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 7px 13px;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--pink); }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button.primary { background: var(--pink); color: var(--pink-ink); border-color: var(--pink); font-weight: 600; }
+button.primary:hover:not(:disabled) { filter: brightness(1.06); }
+button:focus-visible, select:focus-visible, textarea:focus-visible, .drop:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 18px 16px;
+  margin-top: 18px;
+}
+.card.over { border-color: var(--pink); }
+.head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.head h2 { margin: 0; font-size: 1.15rem; }
+.head .size { color: var(--ink-soft); }
+.head .x { margin-left: auto; padding: 3px 10px; }
+.badge { font-size: .85rem; padding: 2px 9px; border-radius: 99px; border: 1px solid currentColor; }
+.badge.ok { color: var(--ok); }
+.badge.bad { color: var(--bad); }
+.err { color: var(--bad); margin: 10px 0 0; }
+
+.bar { display: flex; height: 22px; border-radius: 7px; overflow: hidden; margin: 14px 0 4px; background: var(--line); }
+.bar i { display: block; min-width: 3px; }
+.bar i.prefix { background: var(--seg-prefix); }
+.bar i.main { background: var(--seg-main); }
+.bar i.strings { background: var(--seg-strings); }
+.bar i.tail { background: var(--seg-tail); }
+.barlabel { color: var(--ink-soft); font-size: .85rem; margin: 10px 0 0; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: .85rem; color: var(--ink-soft); margin: 8px 0 12px; }
+.legend b { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 6px 18px; margin: 8px 0 12px; }
+.facts div span { display: block; color: var(--ink-soft); font-size: .85rem; }
+
+details { margin: 10px 0; }
+summary { cursor: pointer; color: var(--ink-soft); }
+table { border-collapse: collapse; width: 100%; margin-top: 8px; font-size: .88rem; }
+th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.n, th.n { text-align: right; }
+td.pv { max-width: 420px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 10px 0; }
+.row label { color: var(--ink-soft); }
+textarea {
+  width: 100%;
+  min-height: 300px;
+  resize: vertical;
+  font: 13px/1.45 ui-monospace, Consolas, "Cascadia Mono", monospace;
+  color: var(--ink);
+  background: var(--field);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 10px;
+  tab-size: 4;
+  white-space: pre;
+  overflow: auto;
+}
+.checks { list-style: none; margin: 8px 0 0; padding: 0; }
+.checks li { padding: 1px 0; }
+.checks li.ok::before { content: "✓ "; color: var(--ok); font-weight: 700; }
+.checks li.bad::before { content: "✗ "; color: var(--bad); font-weight: 700; }
+.note { color: var(--ink-soft); font-size: .88rem; margin: 6px 0 0; }
+.log { margin-top: 24px; color: var(--ink-soft); font-size: .88rem; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>IFix .bytes ⇄ Lua</h1>
+  <p class="sub">Unpack the Lua string out of <code>HeroSkin_*.bytes</code>, edit it, and repack it with 7-bit length headers. Everything runs in this page; your files are never uploaded, and the originals are never overwritten.</p>
+
+  <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose .bytes files">
+    <strong>Drop HeroSkin_1.bytes and HeroSkin_4.bytes here</strong>
+    <span>or click to choose files (several at once is fine)</span>
+    <input id="picker" type="file" accept=".bytes,*/*" multiple hidden>
+  </div>
+
+  <div class="toolbar">
+    <button id="allZip" class="primary" disabled>Repack all and download .zip</button>
+    <span class="note" id="allNote">Repacks every loaded file using its current editor text.</span>
+  </div>
+
+  <div id="cards"></div>
+</main>
+
+<script>
+/*CORE_START*/
+const TD = new TextDecoder('utf-8', { fatal: true });
+const TE = new TextEncoder();
+
+function decode7(buf, pos) {
+  let val = 0, shift = 0, n = 0;
+  for (;;) {
+    if (pos >= buf.length) throw new Error('ran out of data reading a 7-bit length at offset ' + pos);
+    const b = buf[pos++];
+    val += (b & 0x7f) * Math.pow(2, shift);
+    if (!(b & 0x80)) break;
+    shift += 7;
+    if (++n >= 5) throw new Error('7-bit length longer than 5 bytes');
+  }
+  return [val, pos];
+}
+
+function encode7(val) {
+  if (!(val >= 0)) throw new Error('string length cannot be negative');
+  const out = [];
+  while (val >= 0x80) { out.push((val % 0x80) | 0x80); val = Math.floor(val / 0x80); }
+  out.push(val);
+  return Uint8Array.from(out);
+}
+
+function indexOfBytes(hay, needle, from) {
+  const first = needle[0];
+  let i = hay.indexOf(first, from || 0);
+  while (i !== -1) {
+    let ok = true;
+    for (let j = 1; j < needle.length; j++) if (hay[i + j] !== needle[j]) { ok = false; break; }
+    if (ok) return i;
+    i = hay.indexOf(first, i + 1);
+  }
+  return -1;
+}
+
+function utf8Ok(bytes) { try { return TD.decode(bytes); } catch (e) { return null; } }
+
+const MAIN_MARKERS = ['VitduckCheckToR15', '-- Local receipt ledger'];
+const SCAN_MARKERS = ['-- Local receipt ledger', 'VitduckCheckToR15', 'VitVangR2007Canvas'];
+const isMainString = (s, slen) => (s.includes('VitduckCheckToR15') || s.includes('-- Local receipt ledger')) && slen > 10000;
+
+function findBounds(data) {
+  let markerPos = -1;
+  for (const mk of SCAN_MARKERS) {
+    const idx = indexOfBytes(data, TE.encode(mk), 0);
+    if (idx !== -1) { markerPos = idx; break; }
+  }
+  if (markerPos === -1) throw new Error('No Lua source block found in this .bytes file.');
+
+  let luaEntryPos = -1;
+  for (let back = 1; back < 6; back++) {
+    const cand = markerPos - back;
+    if (cand < 0) continue;
+    try {
+      const [slen, next] = decode7(data, cand);
+      if (next <= markerPos && markerPos < next + slen && slen > 10000 &&
+          next + slen <= data.length && utf8Ok(data.subarray(next, next + slen)) !== null) {
+        luaEntryPos = cand; break;
+      }
+    } catch (e) { /* try next */ }
+  }
+  if (luaEntryPos === -1) throw new Error('Could not locate the 7-bit header of the Lua string.');
+
+  let stStart = luaEntryPos;
+  while (stStart > 2) {
+    let found = false;
+    for (let back = 1; back < 5; back++) {
+      const cand = stStart - back;
+      if (cand < 0) continue;
+      try {
+        const [slen, next] = decode7(data, cand);
+        if (next + slen === stStart && slen > 0 && utf8Ok(data.subarray(next, next + slen)) !== null) {
+          stStart = cand; found = true; break;
+        }
+      } catch (e) { /* try next */ }
+    }
+    if (!found) break;
+  }
+
+  const entries = [];
+  let pos = stStart;
+  while (pos < data.length) {
+    try {
+      const [slen, next] = decode7(data, pos);
+      if (slen <= 0 || next + slen > data.length) break;
+      const s = utf8Ok(data.subarray(next, next + slen));
+      if (s === null) break;
+      entries.push({ pos, next, slen, end: next + slen, s });
+      pos = next + slen;
+    } catch (e) { break; }
+  }
+  return { stStart, stEnd: pos, entries };
+}
+
+const BLOCKS = {
+  src:  { open: 'local src=[==[',  file: '_addon_src.lua'  },
+  src2: { open: 'local src2=[==[', file: '_addon_src2.lua' },
+};
+
+function extractBlock(s, open) {
+  const idx = s.indexOf(open);
+  if (idx === -1) return null;
+  const end = s.indexOf(']==]', idx);
+  if (end === -1) return null;
+  return { idx, end, text: s.slice(idx + open.length, end) };
+}
+
+function parseBytes(data) {
+  const { stStart, stEnd, entries } = findBounds(data);
+  const mainIdx = entries.findIndex(e => isMainString(e.s, e.slen));
+  if (mainIdx === -1) throw new Error('Main Lua string not found in the string table.');
+  const mainLua = entries[mainIdx].s;
+  const blocks = { full: mainLua, src: null, src2: null };
+  for (const k of ['src', 'src2']) {
+    const b = extractBlock(mainLua, BLOCKS[k].open);
+    blocks[k] = b ? b.text : null;
+  }
+  return { stStart, stEnd, entries, mainIdx, mainLua, blocks, size: data.length };
+}
+
+function detectMode(code) {
+  if (code.includes('VitduckCheckToR15') || code.includes('-- Local receipt ledger')) return 'full';
+  if (code.includes('-- Vit Vang UI R3000') || code.includes('-- Vit Vang UI R3100') || code.includes('local CFG={')) return 'src2';
+  return 'src';
+}
+
+function newMainString(info, mode, payload) {
+  if (mode === 'full') return payload;
+  const s = info.mainLua;
+  const spec = BLOCKS[mode];
+  if (!spec) throw new Error('Unknown mode ' + mode);
+  const b = extractBlock(s, spec.open);
+  if (!b) throw new Error('This .bytes has no "' + spec.open + ' ... ]==]" block.');
+  if (payload.includes(']==]')) throw new Error('New Lua contains "]==]", which would break the long-bracket string.');
+  return s.slice(0, b.idx + spec.open.length) + payload + s.slice(b.end);
+}
+
+function repackBytes(data, info, mode, payload) {
+  const mainStr = newMainString(info, mode, payload);
+  const parts = [data.subarray(0, info.stStart)];
+  info.entries.forEach((e, i) => {
+    if (i === info.mainIdx) {
+      const raw = TE.encode(mainStr);
+      parts.push(encode7(raw.length), raw);
+    } else {
+      parts.push(data.subarray(e.pos, e.end)); // untouched entries keep their original bytes
+    }
+  });
+  parts.push(data.subarray(info.stEnd));
+  let total = 0; for (const p of parts) total += p.length;
+  const out = new Uint8Array(total);
+  let o = 0; for (const p of parts) { out.set(p, o); o += p.length; }
+  return { out, mainStr };
+}
+
+function bytesEqual(a, b) {
+  if (a.length !== b.length) return false;
+  for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
+  return true;
+}
+
+function verifyRepack(origData, origInfo, out, expectedMain) {
+  const checks = [];
+  const add = (ok, msg) => checks.push({ ok, msg });
+  let ni;
+  try { ni = parseBytes(out); } catch (e) { add(false, 'Output does not parse: ' + e.message); return checks; }
+  add(true, 'Output parses and the string table is found again');
+  add(ni.entries.length === origInfo.entries.length, 'String count matches (' + ni.entries.length + ' vs ' + origInfo.entries.length + ')');
+  add(ni.mainIdx === origInfo.mainIdx, 'Main Lua string is at the same index');
+  add(ni.mainLua === expectedMain, 'Main Lua reads back exactly as intended');
+  add(ni.stStart === origInfo.stStart && bytesEqual(out.subarray(0, ni.stStart), origData.subarray(0, origInfo.stStart)), 'Bytes before the string table are unchanged');
+  add(bytesEqual(out.subarray(ni.stEnd), origData.subarray(origInfo.stEnd)), 'Bytes after the string table are unchanged');
+  let others = true;
+  ni.entries.forEach((e, i) => {
+    if (i === ni.mainIdx) return;
+    const oe = origInfo.entries[i];
+    if (!oe || !bytesEqual(out.subarray(e.pos, e.end), origData.subarray(oe.pos, oe.end))) others = false;
+  });
+  add(others, 'Every other string is byte-identical');
+  return checks;
+}
+
+function crc32(bytes) {
+  if (!crc32.t) {
+    crc32.t = new Uint32Array(256);
+    for (let n = 0; n < 256; n++) {
+      let c = n;
+      for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+      crc32.t[n] = c >>> 0;
+    }
+  }
+  let c = 0xffffffff;
+  for (let i = 0; i < bytes.length; i++) c = crc32.t[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+  return (c ^ 0xffffffff) >>> 0;
+}
+
+function makeZip(files) { // store-only zip
+  const d = new Date();
+  const dosTime = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1);
+  const dosDate = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
+  const chunks = [], central = [];
+  let offset = 0;
+  for (const f of files) {
+    const name = TE.encode(f.name), crc = crc32(f.data), size = f.data.length;
+    const lh = new DataView(new ArrayBuffer(30));
+    lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true);
+    lh.setUint16(8, 0, true); lh.setUint16(10, dosTime, true); lh.setUint16(12, dosDate, true);
+    lh.setUint32(14, crc, true); lh.setUint32(18, size, true); lh.setUint32(22, size, true);
+    lh.setUint16(26, name.length, true); lh.setUint16(28, 0, true);
+    chunks.push(new Uint8Array(lh.buffer), name, f.data);
+    const ch = new DataView(new ArrayBuffer(46));
+    ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true);
+    ch.setUint16(8, 0x0800, true); ch.setUint16(10, 0, true); ch.setUint16(12, dosTime, true); ch.setUint16(14, dosDate, true);
+    ch.setUint32(16, crc, true); ch.setUint32(20, size, true); ch.setUint32(24, size, true);
+    ch.setUint16(28, name.length, true); ch.setUint32(42, offset, true);
+    central.push(new Uint8Array(ch.buffer), name);
+    offset += 30 + name.length + size;
+  }
+  let cdSize = 0; for (const c of central) cdSize += c.length;
+  const end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
+  end.setUint32(12, cdSize, true); end.setUint32(16, offset, true);
+  const all = [...chunks, ...central, new Uint8Array(end.buffer)];
+  let total = 0; for (const p of all) total += p.length;
+  const out = new Uint8Array(total);
+  let o = 0; for (const p of all) { out.set(p, o); o += p.length; }
+  return out;
+}
+
+const normNL = s => s.replace(/\r\n?/g, '\n');
+/*CORE_END*/
+
+/* ---------- UI ---------- */
+const $ = id => document.getElementById(id);
+const fmt = n => n.toLocaleString('en-US');
+const cards = [];
+let seq = 0;
+
+function h(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === 'class') e.className = v;
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) e.setAttribute(k, v === true ? '' : v);
+  }
+  for (const c of kids.flat()) {
+    if (c == null || c === false) continue;
+    e.append(c.nodeType ? c : document.createTextNode(String(c)));
+  }
+  return e;
+}
+
+function save(name, data, type) {
+  const url = URL.createObjectURL(new Blob([data], { type: type || 'application/octet-stream' }));
+  const a = h('a', { href: url, download: name });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+
+const baseName = n => n.replace(/\.[^.]*$/, '');
+
+function layout(info) {
+  const m = info.entries[info.mainIdx];
+  const main = m.end - m.pos;
+  const strings = (info.stEnd - info.stStart) - main;
+  return [
+    { cls: 'prefix', label: 'before string table', n: info.stStart },
+    { cls: 'main', label: 'Lua string', n: main },
+    { cls: 'strings', label: 'other strings', n: strings },
+    { cls: 'tail', label: 'after string table', n: info.size - info.stEnd },
+  ];
+}
+
+function barEl(segs) {
+  const total = segs.reduce((a, s) => a + s.n, 0) || 1;
+  return h('div', { class: 'bar', role: 'img', 'aria-label': segs.map(s => s.label + ' ' + fmt(s.n) + ' bytes').join(', ') },
+    segs.map(s => h('i', { class: s.cls, style: 'width:' + (s.n / total * 100) + '%', title: s.label + ': ' + fmt(s.n) + ' bytes' })));
+}
+
+function addFile(name, data) {
+  const c = { id: ++seq, name, data, out: null, drafts: {}, target: 'full' };
+  cards.push(c);
+  const root = h('section', { class: 'card' });
+  c.el = root;
+  c.parts = {};
+  try {
+    c.info = parseBytes(data);
+    const rt = repackBytes(data, c.info, 'full', c.info.mainLua).out;
+    c.roundtrip = bytesEqual(rt, data);
+  } catch (e) { c.error = e.message; }
+
+  const closeBtn = h('button', { class: 'x', 'aria-label': 'Remove ' + name, onclick: () => { cards.splice(cards.indexOf(c), 1); root.remove(); refreshAll(); } }, 'Remove');
+  const head = h('div', { class: 'head' },
+    h('h2', {}, name), h('span', { class: 'size mono' }, fmt(data.length) + ' bytes'),
+    c.error ? h('span', { class: 'badge bad' }, 'not recognised') : h('span', { class: 'badge ok' }, 'parsed'),
+    c.info ? h('span', { class: 'badge ' + (c.roundtrip ? 'ok' : 'bad') }, c.roundtrip ? 'unchanged repack is byte-identical' : 'unchanged repack differs') : null,
+    closeBtn);
+  root.append(head);
+
+  if (c.error) { root.append(h('p', { class: 'err' }, c.error)); refreshAll(); $('cards').append(root); return; }
+
+  const info = c.info, m = info.entries[info.mainIdx];
+  root.append(
+    barEl(layout(info)),
+    h('div', { class: 'legend' }, [['prefix', 'before string table'], ['main', 'Lua string'], ['strings', 'other strings'], ['tail', 'after string table']]
+      .map(([k, t]) => h('span', {}, h('b', { style: 'background:var(--seg-' + k + ')' }), t))),
+    h('div', { class: 'facts' },
+      h('div', {}, h('span', {}, 'String table'), h('b', { class: 'mono' }, fmt(info.stStart) + ' → ' + fmt(info.stEnd))),
+      h('div', {}, h('span', {}, 'Strings'), h('b', {}, info.entries.length)),
+      h('div', {}, h('span', {}, 'Lua string'), h('b', { class: 'mono' }, fmt(m.slen) + ' bytes, ' + fmt(info.mainLua.length) + ' chars')),
+      h('div', {}, h('span', {}, 'Bytes after the table'), h('b', { class: 'mono' }, fmt(info.size - info.stEnd)))));
+
+  root.append(h('details', {},
+    h('summary', {}, 'All ' + info.entries.length + ' strings in the table'),
+    h('table', {},
+      h('thead', {}, h('tr', {}, h('th', { class: 'n' }, '#'), h('th', { class: 'n' }, 'offset'), h('th', { class: 'n' }, 'bytes'), h('th', {}, 'start of string'))),
+      h('tbody', {}, info.entries.map((e, i) => h('tr', {},
+        h('td', { class: 'n' }, i), h('td', { class: 'n mono' }, fmt(e.pos)), h('td', { class: 'n mono' }, fmt(e.slen)),
+        h('td', { class: 'pv mono' }, JSON.stringify(e.s.slice(0, 70)).slice(1, -1) + (i === info.mainIdx ? '   ← Lua' : ''))))))));
+
+  // unpack downloads
+  const dl = h('div', { class: 'row' }, h('label', {}, 'Unpack:'));
+  dl.append(h('button', { onclick: () => save(baseName(name) + '_full.lua', info.blocks.full, 'text/plain;charset=utf-8') }, baseName(name) + '_full.lua'));
+  for (const k of ['src', 'src2']) {
+    if (info.blocks[k] != null)
+      dl.append(h('button', { onclick: () => save(baseName(name) + BLOCKS[k].file, info.blocks[k], 'text/plain;charset=utf-8') }, baseName(name) + BLOCKS[k].file));
+  }
+  root.append(dl);
+  if (info.blocks.src == null && info.blocks.src2 == null)
+    root.append(h('p', { class: 'note' }, 'No local src=[==[ or src2=[==[ addon blocks exist in this file, so only the full Lua is available.'));
+
+  // editor
+  const sel = h('select', { 'aria-label': 'Edit target' },
+    h('option', { value: 'full' }, 'Full Lua'),
+    h('option', { value: 'src', disabled: info.blocks.src == null }, 'Addon 1 (src)'),
+    h('option', { value: 'src2', disabled: info.blocks.src2 == null }, 'Addon 2 (src2)'));
+  const ta = h('textarea', { spellcheck: 'false', 'aria-label': 'Lua source for ' + name });
+  ta.value = info.blocks.full;
+  c.parts = { sel, ta };
+  c.drafts.full = info.blocks.full;
+  sel.addEventListener('change', () => {
+    c.drafts[c.target] = ta.value;
+    c.target = sel.value;
+    ta.value = c.drafts[c.target] != null ? c.drafts[c.target] : info.blocks[c.target];
+  });
+
+  const picker = h('input', { type: 'file', accept: '.lua,.txt,*/*', hidden: true });
+  picker.addEventListener('change', async () => { if (picker.files[0]) await loadLua(c, picker.files[0]); picker.value = ''; });
+
+  const msg = h('div', {});
+  c.parts.msg = msg;
+  const repackBtn = h('button', { class: 'primary', onclick: () => doRepack(c, true) }, 'Repack → .bytes');
+  root.append(
+    h('div', { class: 'row' }, h('label', {}, 'Edit:'), sel,
+      h('button', { onclick: () => picker.click() }, 'Open .lua…'),
+      h('button', { onclick: () => { ta.value = info.blocks[c.target]; c.drafts[c.target] = ta.value; } }, 'Reset text'),
+      h('button', { onclick: () => save(baseName(name) + (c.target === 'full' ? '_full.lua' : BLOCKS[c.target].file), ta.value, 'text/plain;charset=utf-8') }, 'Save editor text'),
+      picker),
+    ta,
+    h('div', { class: 'row' }, repackBtn),
+    msg);
+
+  // drop a .lua onto the card
+  root.addEventListener('dragover', e => { e.preventDefault(); e.stopPropagation(); root.classList.add('over'); });
+  root.addEventListener('dragleave', () => root.classList.remove('over'));
+  root.addEventListener('drop', async e => {
+    e.preventDefault(); e.stopPropagation(); root.classList.remove('over');
+    const f = [...e.dataTransfer.files].find(x => /\.(lua|txt)$/i.test(x.name));
+    if (f) await loadLua(c, f);
+  });
+
+  $('cards').append(root);
+  refreshAll();
+}
+
+async function loadLua(c, file) {
+  const text = normNL(TD.decode(new Uint8Array(await file.arrayBuffer())));
+  let mode = detectMode(text);
+  if (mode !== 'full' && c.info.blocks[mode] == null) {
+    c.parts.msg.replaceChildren(h('p', { class: 'err' }, 'That file looks like an addon block (' + mode + '), but this .bytes has no such block, so nothing was loaded.'));
+    return;
+  }
+  c.drafts[c.target] = c.parts.ta.value;
+  c.target = mode;
+  c.parts.sel.value = mode;
+  c.drafts[mode] = text;
+  c.parts.ta.value = text;
+  c.parts.msg.replaceChildren(h('p', { class: 'note' }, 'Loaded ' + file.name + ' as ' + mode + '. Press Repack when ready.'));
+}
+
+function buildOutput(c) {
+  const t = c.target;
+  c.drafts[t] = c.parts.ta.value;
+  const norm = normNL(c.drafts[t]);
+  const orig = c.info.blocks[t];
+  const payload = (orig != null && norm === normNL(orig)) ? orig : norm; // untouched text keeps its exact original bytes
+  const { out, mainStr } = repackBytes(c.data, c.info, t, payload);
+  return { out, mainStr, checks: verifyRepack(c.data, c.info, out, mainStr) };
+}
+
+function doRepack(c, download) {
+  const msg = c.parts.msg;
+  try {
+    const r = buildOutput(c);
+    c.out = r.out;
+    const allOk = r.checks.every(x => x.ok);
+    const newInfo = allOk ? parseBytes(r.out) : null;
+    msg.replaceChildren(
+      h('div', { class: 'barlabel' }, 'Repacked layout (' + fmt(c.data.length) + ' → ' + fmt(r.out.length) + ' bytes)'),
+      newInfo ? barEl(layout(newInfo)) : null,
+      h('ul', { class: 'checks' }, r.checks.map(x => h('li', { class: x.ok ? 'ok' : 'bad' }, x.msg))),
+      h('p', { class: 'note' }, 'These checks prove the file is well-formed and carries your text. They cannot prove the game accepts it; that needs a run in the client.'),
+      h('div', { class: 'row' }, h('button', { class: 'primary', disabled: !allOk, onclick: () => save(c.name, c.out) }, 'Download ' + c.name)));
+    if (download && allOk) save(c.name, c.out);
+    return allOk ? r.out : null;
+  } catch (e) {
+    msg.replaceChildren(h('p', { class: 'err' }, 'Repack failed: ' + e.message));
+    return null;
+  }
+}
+
+function refreshAll() {
+  const ok = cards.filter(c => c.info);
+  $('allZip').disabled = ok.length === 0;
+}
+
+$('allZip').addEventListener('click', () => {
+  const files = [];
+  for (const c of cards.filter(x => x.info)) {
+    const out = doRepack(c, false);
+    if (!out) return; // the failing card shows its own error
+    files.push({ name: c.name, data: out });
+  }
+  if (files.length) save('repacked_bytes.zip', makeZip(files), 'application/zip');
+});
+
+async function takeFiles(list) {
+  for (const f of list) {
+    if (/\.(lua|txt)$/i.test(f.name)) continue;
+    addFile(f.name, new Uint8Array(await f.arrayBuffer()));
+  }
+}
+
+const drop = $('drop'), picker = $('picker');
+drop.addEventListener('click', () => picker.click());
+drop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); picker.click(); } });
+picker.addEventListener('change', async () => { await takeFiles(picker.files); picker.value = ''; });
+['dragenter', 'dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', async e => { await takeFiles(e.dataTransfer.files); });
+window.addEventListener('dragover', e => e.preventDefault());
+window.addEventListener('drop', e => e.preventDefault());
+</script>
+</body>
+</html>
